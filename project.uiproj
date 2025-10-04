@@ -1,0 +1,6 @@
+{
+  "Name": "psConvertir",
+  "ProjectType": "Process",
+  "Description": "Conversor Inteligente de Formatos con RPA/IA",
+  "MainFile": "Main.xaml"
+}

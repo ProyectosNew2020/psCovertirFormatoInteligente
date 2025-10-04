@@ -1,0 +1,75 @@
+﻿{
+  "Metadata": {
+    "Id": "b143353c-0993-4c7a-a9bb-619f15fa456f",
+    "Kind": "FormIo"
+  },
+  "DesignProperties": {
+    "Title": "formConversor",
+    "Theme": "Cosmo",
+    "ShowInTaskbar": true,
+    "ShowMargin": true,
+    "CustomStyle": ""
+  },
+  "Data": {
+    "components": [
+      {
+        "label": "Selecciona formato a Convertir",
+        "widget": "choicesjs",
+        "tableView": true,
+        "data": {
+          "values": [
+            {
+              "label": "xlsx",
+              "value": "xlsx"
+            },
+            {
+              "label": "csv",
+              "value": "csv"
+            },
+            {
+              "label": "txt",
+              "value": "txt"
+            },
+            {
+              "label": "json",
+              "value": "json"
+            }
+          ]
+        },
+        "key": "select",
+        "conditional": {
+          "when": "submit"
+        },
+        "type": "select",
+        "action": "submit",
+        "fieldKey": "formatoArchivo",
+        "options": [
+          "xlsx",
+          "csv",
+          "txt",
+          "json"
+        ],
+        "input": true,
+        "keyModified": true,
+        "overlay": {
+          "WindowStartLocation": "CenterScreen",
+          "FormFieldsOutput": "[formOutput]"
+        },
+        "size": "md",
+        "block": false,
+        "disableOnInvalid": false,
+        "theme": "primary"
+      },
+      {
+        "type": "button",
+        "label": "Convertir",
+        "key": "submit",
+        "disableOnInvalid": true,
+        "input": true,
+        "tableView": false,
+        "WindowStartLocation": "CenterScreen",
+        "keyModified": true
+      }
+    ]
+  }
+}

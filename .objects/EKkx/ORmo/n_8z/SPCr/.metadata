@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click Event Trigger",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "SPCrL43or0KpgFkSCIxjrQ",
+  "Reference": "Ku6UDECC40awjBxDvvOD0A/SPCrL43or0KpgFkSCIxjrQ",
+  "ParentRef": "Ku6UDECC40awjBxDvvOD0A/n_8z5mwpvU2rbCrwB9bd9w",
+  "Created": "2025-09-15T18:13:55.5828558Z",
+  "Updated": "2025-09-15T18:13:55.5828558Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome ChatGPT(3)",
+  "Type": "Screen",
+  "Id": "jS5CQUPCZUufnuctfbT7mA",
+  "Reference": "Ku6UDECC40awjBxDvvOD0A/jS5CQUPCZUufnuctfbT7mA",
+  "ParentRef": "Ku6UDECC40awjBxDvvOD0A/I7fIVzhTUkW5rk71WQy2_A",
+  "Created": "2025-09-21T19:42:44.4214444Z",
+  "Updated": "2025-09-21T19:42:44.4214444Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.15.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

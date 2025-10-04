@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="MsJjkS-fRE2X2X0Mr7V74Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="chatgpt.com/c/68cf61e5-5488-8326-992a-8be3844d343c" CVScreenId="12efc935-6046-48b9-a21c-1962cd82aa77" CvElementArea="639, 649, 134, 40" CvTextArea="671, 661, 66, 18" CvTextArgument="Guardar" CvType="Button" DesignTimeRectangle="641, 652, 132, 39" ElementType="Button" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Guardar' /&gt;" Guid="31dd8e6c-3967-4888-9994-4ccd90d4c62d" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Guardar como' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="aaa1b4e2e268962d65a9add57aa0d0a5.png" xmlns="">05WYQKzv9kU2HUvJarL99Qw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

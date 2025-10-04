@@ -1,0 +1,25 @@
+﻿{
+  "Metadata": {
+    "Id": "df483ab0-31a3-47eb-8b34-3bf1cb4dc121",
+    "Kind": "FormIo"
+  },
+  "DesignProperties": {
+    "Title": "formCoversor",
+    "Theme": "Default",
+    "ShowInTaskbar": true,
+    "ShowMargin": true,
+    "CustomStyle": ""
+  },
+  "Data": {
+    "components": [
+      {
+        "type": "button",
+        "label": "Submit",
+        "key": "submit",
+        "disableOnInvalid": true,
+        "input": true,
+        "tableView": false
+      }
+    ]
+  }
+}
