@@ -1,0 +1,358 @@
+﻿2025-09-29 12:00:28 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-29 12:00:28 -- Archivo no existe en la ruta:C:\Users\Dell\Documents\UiPath\psConvertir\input--Valida Modulo:Entrada de archivo
+2025-09-29 12:05:10 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-29 12:05:10 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-29 12:05:38 --  Finalza con éxito moduloUI Selección Formato
+2025-09-29 12:05:38 --  Finalza con éxitoDeserialize JSON UI
+2025-09-29 12:05:38 --  Finalza con éxitoResultado Selección UI
+2025-09-29 12:05:45 --  Finalza con éxitomsj formato Duplicado
+2025-09-29 12:05:45 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-29 12:05:45 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-29 12:06:25 --  Finalza con éxito moduloUI Selección Formato
+2025-09-29 12:06:25 --  Finalza con éxitoDeserialize JSON UI
+2025-09-29 12:06:25 --  Finalza con éxitoResultado Selección UI
+2025-09-29 12:06:25 --  Finalza con éxitoformat mensaje IA
+2025-09-29 12:06:25 --  Finalza con éxitoLimpiar ruta Ouput
+2025-09-29 12:10:40 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-29 12:10:40 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-29 12:10:46 --  Finalza con éxito moduloUI Selección Formato
+2025-09-29 12:10:46 --  Finalza con éxitoDeserialize JSON UI
+2025-09-29 12:10:46 --  Finalza con éxitoResultado Selección UI
+2025-09-29 12:10:46 --  Finalza con éxitoformat mensaje IA
+2025-09-29 12:10:46 --  Finalza con éxitoLimpiar ruta Ouput
+2025-09-29 12:12:14 --  Finalza con éxitologica ChatGPT
+2025-09-29 12:12:14 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-09-29 12:12:14 --  Finalza con éxitoLimpiar ruta input
+2025-09-29 12:16:41 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-29 12:16:41 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-29 12:16:47 --  Finalza con éxito moduloUI Selección Formato
+2025-09-29 12:16:47 --  Finalza con éxitoDeserialize JSON UI
+2025-09-29 12:16:48 --  Finalza con éxitoResultado Selección UI
+2025-09-29 12:16:51 --  Finalza con éxitomsj formato Duplicado
+2025-09-29 12:16:51 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-29 12:16:51 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-29 12:17:10 --  Finalza con éxito moduloUI Selección Formato
+2025-09-29 12:17:10 --  Finalza con éxitoDeserialize JSON UI
+2025-09-29 12:17:10 --  Finalza con éxitoResultado Selección UI
+2025-09-29 12:17:10 --  Finalza con éxitoformat mensaje IA
+2025-09-29 12:17:10 --  Finalza con éxitoLimpiar ruta Ouput
+2025-09-29 12:18:38 --  Finalza con éxitologica ChatGPT
+2025-09-29 12:18:38 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-09-29 12:18:38 --  Finalza con éxitoLimpiar ruta input
+2025-09-30 20:20:19 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 20:20:19 -- Archivo no existe en la ruta:C:\Users\Dell\Documents\UiPath\psConvertir\input--Valida Modulo:Entrada de archivo
+2025-09-30 20:22:43 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 20:22:43 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 20:22:53 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 20:22:53 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 20:22:53 --  Finalza con éxitoResultado Selección UI
+2025-09-30 20:22:53 --  Finalza con éxitoformat mensaje IA
+2025-09-30 20:22:53 --  Finalza con éxitoLimpiar ruta Ouput
+2025-09-30 20:24:20 --  Finalza con éxitologica ChatGPT
+2025-09-30 20:24:21 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-09-30 20:31:07 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 20:31:07 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 20:31:43 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 20:31:43 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 20:31:49 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 20:31:49 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 20:31:49 --  Finalza con éxitoResultado Selección UI
+2025-09-30 20:31:49 --  Finalza con éxitoformat mensaje IA
+2025-09-30 20:31:49 --  Finalza con éxitoLimpiar ruta Ouput
+2025-09-30 20:34:02 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 20:34:02 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 20:34:07 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 20:34:07 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 20:34:07 --  Finalza con éxitoResultado Selección UI
+2025-09-30 20:34:07 --  Finalza con éxitoformat mensaje IA
+2025-09-30 20:34:07 --  Finalza con éxitoLimpiar ruta Ouput
+2025-09-30 20:35:32 --  Finalza con éxitologica ChatGPT
+2025-09-30 20:35:32 --  Finalza con éxitoLimpiar ruta input
+2025-09-30 20:35:49 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-09-30 20:43:07 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 20:43:07 -- Archivo no existe en la ruta::C:\Users\Dell\Documents\UiPath\psConvertir\input--Valida Modulo:Entrada de archivo
+2025-09-30 20:52:01 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 20:52:01 -- Archivo no existe en la ruta::C:\Users\Dell\Documents\UiPath\psConvertir\input--Valida Modulo:Entrada de archivo
+2025-09-30 20:53:58 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 20:53:58 -- Archivo no existe en la ruta::C:\Users\Dell\Documents\UiPath\psConvertir\input--Valida Modulo:Entrada de archivo
+2025-09-30 20:54:32 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 20:54:32 -- Archivo no existe en la ruta::C:\Users\Dell\Documents\UiPath\psConvertir\input--Valida Modulo:Entrada de archivo
+2025-09-30 20:54:46 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 20:54:46 -- Archivo no existe en la ruta::C:\Users\Dell\Documents\UiPath\psConvertir\input--Valida Modulo:Entrada de archivo
+2025-09-30 20:56:54 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 20:56:54 -- Archivo no existe en la ruta::C:\Users\Dell\Documents\UiPath\psConvertir\input--Valida Modulo:Entrada de archivo
+2025-09-30 20:57:23 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 20:57:23 -- Archivo no existe en la ruta::C:\Users\Dell\Documents\UiPath\psConvertir\input--Valida Modulo:Entrada de archivo
+2025-09-30 20:58:10 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 20:58:10 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 20:58:15 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 20:58:16 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 20:58:16 --  Finalza con éxitoResultado Selección UI
+2025-09-30 20:58:16 --  Finalza con éxitoformat mensaje IA
+2025-09-30 20:58:16 --  Finalza con éxitoLimpiar ruta Ouput
+2025-09-30 21:03:51 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 21:03:51 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 21:04:01 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 21:04:01 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 21:04:01 --  Finalza con éxitoResultado Selección UI
+2025-09-30 21:04:05 --  Finalza con éxitomsj formato Duplicado
+2025-09-30 21:04:05 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 21:04:05 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 21:04:09 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 21:04:09 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 21:04:09 --  Finalza con éxitoResultado Selección UI
+2025-09-30 21:04:09 --  Finalza con éxitoformat mensaje IA
+2025-09-30 21:04:09 --  Finalza con éxitoLimpiar ruta Ouput
+2025-09-30 21:05:33 --  Finalza con éxitologica ChatGPT
+2025-09-30 21:11:10 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 21:11:10 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 21:11:14 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 21:11:14 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 21:11:14 --  Finalza con éxitoResultado Selección UI
+2025-09-30 21:11:14 --  Finalza con éxitoformat mensaje IA
+2025-09-30 21:11:14 --  Finalza con éxitoLimpiar ruta Ouput
+2025-09-30 21:12:45 --  Finalza con éxitologica ChatGPT
+2025-09-30 21:12:47 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-09-30 21:12:47 --  Finalza con éxitoLimpiar ruta input
+2025-09-30 21:15:34 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 21:15:34 -- Archivo no existe en la ruta::C:\Users\Dell\Documents\UiPath\psConvertir\input--Valida Modulo:Entrada de archivo
+2025-09-30 21:19:01 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 21:19:01 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 21:19:06 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 21:19:06 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 21:19:06 --  Finalza con éxitoResultado Selección UI
+2025-09-30 21:19:06 --  Finalza con éxitoformat mensaje IA
+2025-09-30 21:19:06 --  Finalza con éxitoLimpiar ruta Ouput
+2025-09-30 21:20:36 --  Finalza con éxitologica ChatGPT
+2025-09-30 21:20:38 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-09-30 21:27:01 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 21:27:01 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 21:27:06 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 21:27:06 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 21:27:07 --  Finalza con éxitoResultado Selección UI
+2025-09-30 21:27:07 --  Finalza con éxitoformat mensaje IA
+2025-09-30 21:27:07 --  Finalza con éxitoLimpiar ruta Ouput
+2025-09-30 21:28:38 --  Finalza con éxitologica ChatGPT
+2025-09-30 21:28:39 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-09-30 21:28:41 --  Finalza con éxitoLimpiar ruta input
+2025-09-30 21:28:41 --  Finalza con éxitoLimpiar ruta Ouput
+2025-09-30 21:33:20 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 21:33:20 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 21:33:25 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 21:33:25 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 21:33:25 --  Finalza con éxitoResultado Selección UI
+2025-09-30 21:33:25 --  Finalza con éxitoformat mensaje IA
+2025-09-30 21:34:18 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 21:34:18 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 21:34:25 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 21:34:25 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 21:34:25 --  Finalza con éxitoResultado Selección UI
+2025-09-30 21:34:25 --  Finalza con éxitoformat mensaje IA
+2025-09-30 21:34:52 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 21:34:52 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 21:34:55 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 21:34:55 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 21:34:55 --  Finalza con éxitoResultado Selección UI
+2025-09-30 21:34:55 --  Finalza con éxitoformat mensaje IA
+2025-09-30 21:35:17 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 21:35:17 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 21:35:21 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 21:35:21 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 21:35:21 --  Finalza con éxitoResultado Selección UI
+2025-09-30 21:35:21 --  Finalza con éxitoformat mensaje IA
+2025-09-30 21:35:21 --  Finalza con éxitoLimpiar ruta Ouput
+2025-09-30 21:37:56 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 21:37:56 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 21:38:04 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 21:38:04 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 21:38:04 --  Finalza con éxitoResultado Selección UI
+2025-09-30 21:38:04 --  Finalza con éxitoformat mensaje IA
+2025-09-30 21:42:27 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 21:42:27 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 21:42:37 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 21:42:37 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 21:42:37 --  Finalza con éxitoResultado Selección UI
+2025-09-30 21:42:38 --  Finalza con éxitoformat mensaje IA
+2025-09-30 21:44:12 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 21:44:12 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 21:44:16 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 21:44:16 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 21:44:16 --  Finalza con éxitoResultado Selección UI
+2025-09-30 21:44:16 --  Finalza con éxitoformat mensaje IA
+2025-09-30 21:44:16 --  Finalza con éxitoLimpiar ruta Ouput
+2025-09-30 21:47:01 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 21:47:01 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 21:47:06 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 21:47:06 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 21:47:06 --  Finalza con éxitoResultado Selección UI
+2025-09-30 21:47:06 --  Finalza con éxitoformat mensaje IA
+2025-09-30 21:50:02 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-09-30 21:50:02 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-09-30 21:50:06 --  Finalza con éxito moduloUI Selección Formato
+2025-09-30 21:50:06 --  Finalza con éxitoDeserialize JSON UI
+2025-09-30 21:50:06 --  Finalza con éxitoResultado Selección UI
+2025-09-30 21:50:06 --  Finalza con éxitoformat mensaje IA
+2025-09-30 21:50:06 --  Finalza con éxitoLimpiar ruta Ouput
+2025-09-30 21:51:36 --  Finalza con éxitologica ChatGPT
+2025-09-30 21:51:38 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-09-30 21:51:40 --  Finalza con éxitoLimpiar ruta input
+2025-09-30 21:51:40 --  Finalza con éxitoLimpiar ruta Ouput
+2025-10-01 08:18:26 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-01 08:18:26 -- Archivo no existe en la ruta::C:\Users\Dell\Documents\UiPath\psConvertir\input--Valida Modulo:Entrada de archivo
+2025-10-01 14:34:37 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-01 14:34:37 -- Archivo no existe en la ruta::C:\Users\Dell\Documents\UiPath\psConvertir\input--Valida Modulo:Entrada de archivo
+2025-10-01 16:52:15 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-01 16:52:15 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-01 16:52:31 --  Finalza con éxito moduloUI Selección Formato
+2025-10-01 16:52:31 --  Finalza con éxitoDeserialize JSON UI
+2025-10-01 16:52:31 --  Finalza con éxitoResultado Selección UI
+2025-10-01 16:52:37 --  Finalza con éxitomsj formato Duplicado
+2025-10-01 16:52:37 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-01 16:52:37 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-01 16:53:18 --  Finalza con éxito moduloUI Selección Formato
+2025-10-01 16:53:18 --  Finalza con éxitoDeserialize JSON UI
+2025-10-01 16:53:18 --  Finalza con éxitoResultado Selección UI
+2025-10-01 16:53:18 --  Finalza con éxitoformat mensaje IA
+2025-10-01 16:53:18 --  Finalza con éxitoLimpiar ruta Ouput
+2025-10-01 16:54:51 --  Finalza con éxitologica ChatGPT
+2025-10-01 16:54:52 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-10-01 16:54:54 --  Finalza con éxitoLimpiar ruta input
+2025-10-01 16:54:54 --  Finalza con éxitoLimpiar ruta Ouput
+2025-10-01 18:09:04 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-01 18:09:04 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-01 18:09:33 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-01 18:09:33 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-01 18:09:39 --  Finalza con éxito moduloUI Selección Formato
+2025-10-01 18:09:39 --  Finalza con éxitoDeserialize JSON UI
+2025-10-01 18:09:39 --  Finalza con éxitoResultado Selección UI
+2025-10-01 18:09:39 --  Finalza con éxitoformat mensaje IA
+2025-10-01 18:09:39 --  Finalza con éxitoLimpiar ruta Ouput
+2025-10-01 18:11:10 --  Finalza con éxitologica ChatGPT
+2025-10-01 18:11:10 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-10-01 18:11:12 --  Finalza con éxitoLimpiar ruta input
+2025-10-01 18:11:12 --  Finalza con éxitoLimpiar ruta Ouput
+2025-10-01 19:00:03 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-02 21:42:13 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-02 21:42:13 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-02 21:42:23 --  Finalza con éxito moduloUI Selección Formato
+2025-10-02 21:42:23 --  Finalza con éxitoDeserialize JSON UI
+2025-10-02 21:42:23 --  Finalza con éxitoResultado Selección UI
+2025-10-02 21:43:54 --  Finalza con éxitologica ChatGPT
+2025-10-02 21:43:55 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-10-02 21:43:58 --  Finalza con éxitoLimpiar ruta input
+2025-10-02 21:43:58 --  Finalza con éxitoLimpiar ruta Ouput
+2025-10-03 09:25:19 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 09:25:19 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-03 09:25:33 --  Finalza con éxito moduloUI Selección Formato
+2025-10-03 09:25:33 --  Finalza con éxitoDeserialize JSON UI
+2025-10-03 09:25:33 --  Finalza con éxitoResultado Selección UI
+2025-10-03 09:27:05 --  Finalza con éxitologica ChatGPT
+2025-10-03 09:27:05 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-10-03 09:27:08 --  Finalza con éxitoLimpiar ruta input
+2025-10-03 09:27:08 --  Finalza con éxitoLimpiar ruta Ouput
+2025-10-03 09:29:38 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 09:29:38 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-03 09:29:44 --  Finalza con éxito moduloUI Selección Formato
+2025-10-03 09:29:44 --  Finalza con éxitoDeserialize JSON UI
+2025-10-03 09:29:44 --  Finalza con éxitoResultado Selección UI
+2025-10-03 09:32:41 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 09:32:41 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-03 09:32:46 --  Finalza con éxito moduloUI Selección Formato
+2025-10-03 09:32:46 --  Finalza con éxitoDeserialize JSON UI
+2025-10-03 09:32:46 --  Finalza con éxitoResultado Selección UI
+2025-10-03 09:36:41 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 09:37:05 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-03 09:37:26 --  Finalza con éxito moduloUI Selección Formato
+2025-10-03 09:37:39 --  Finalza con éxitoDeserialize JSON UI
+2025-10-03 09:37:46 --  Finalza con éxitoResultado Selección UI
+2025-10-03 09:38:57 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 09:38:57 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-03 09:39:01 --  Finalza con éxito moduloUI Selección Formato
+2025-10-03 09:39:01 --  Finalza con éxitoDeserialize JSON UI
+2025-10-03 09:39:01 --  Finalza con éxitoResultado Selección UI
+2025-10-03 09:47:18 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 09:47:19 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-03 09:47:23 --  Finalza con éxito moduloUI Selección Formato
+2025-10-03 09:47:23 --  Finalza con éxitoDeserialize JSON UI
+2025-10-03 09:47:23 --  Finalza con éxitoResultado Selección UI
+2025-10-03 09:49:35 --  Finalza con éxitologica ChatGPT
+2025-10-03 09:49:35 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-10-03 09:49:38 --  Finalza con éxitoLimpiar ruta input
+2025-10-03 09:49:38 --  Finalza con éxitoLimpiar ruta Ouput
+2025-10-03 09:53:20 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 09:53:21 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-03 09:53:57 --  Finalza con éxito moduloUI Selección Formato
+2025-10-03 09:53:57 --  Finalza con éxitoDeserialize JSON UI
+2025-10-03 09:53:57 --  Finalza con éxitoResultado Selección UI
+2025-10-03 09:55:30 --  Finalza con éxitologica ChatGPT
+2025-10-03 09:55:30 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-10-03 09:55:33 --  Finalza con éxitoLimpiar ruta input
+2025-10-03 09:55:33 --  Finalza con éxitoLimpiar ruta Ouput
+2025-10-03 09:58:18 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 09:58:18 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-03 09:58:22 --  Finalza con éxito moduloUI Selección Formato
+2025-10-03 09:58:22 --  Finalza con éxitoDeserialize JSON UI
+2025-10-03 09:58:22 --  Finalza con éxitoResultado Selección UI
+2025-10-03 09:59:55 --  Finalza con éxitologica ChatGPT
+2025-10-03 09:59:55 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-10-03 09:59:58 --  Finalza con éxitoLimpiar ruta input
+2025-10-03 09:59:58 --  Finalza con éxitoLimpiar ruta Ouput
+2025-10-03 10:02:52 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 10:02:52 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-03 10:03:00 --  Finalza con éxito moduloUI Selección Formato
+2025-10-03 10:03:00 --  Finalza con éxitoDeserialize JSON UI
+2025-10-03 10:03:00 --  Finalza con éxitoResultado Selección UI
+2025-10-03 10:14:09 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 10:14:09 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-03 10:14:16 --  Finalza con éxito moduloUI Selección Formato
+2025-10-03 10:14:16 --  Finalza con éxitoDeserialize JSON UI
+2025-10-03 10:14:16 --  Finalza con éxitoResultado Selección UI
+2025-10-03 10:15:40 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 10:15:40 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-03 10:15:50 --  Finalza con éxito moduloUI Selección Formato
+2025-10-03 10:15:50 --  Finalza con éxitoDeserialize JSON UI
+2025-10-03 10:15:50 --  Finalza con éxitoResultado Selección UI
+2025-10-03 10:17:21 --  Finalza con éxitologica ChatGPT
+2025-10-03 10:17:21 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-10-03 10:17:24 --  Finalza con éxitoLimpiar ruta input
+2025-10-03 10:17:24 --  Finalza con éxitoLimpiar ruta Ouput
+2025-10-03 10:18:27 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 10:18:27 -- Archivo no existe en la ruta::C:\Users\Dell\Documents\UiPath\psConvertir\input--Valida Modulo:Entrada de archivo
+2025-10-03 10:19:20 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 10:19:20 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-03 10:19:26 --  Finalza con éxito moduloUI Selección Formato
+2025-10-03 10:19:27 --  Finalza con éxitoDeserialize JSON UI
+2025-10-03 10:19:27 --  Finalza con éxitoResultado Selección UI
+2025-10-03 10:19:27 --  Finalza con éxitoformat mensaje IA
+2025-10-03 10:20:57 --  Finalza con éxitologica ChatGPT
+2025-10-03 10:20:57 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-10-03 10:21:00 --  Finalza con éxitoLimpiar ruta input
+2025-10-03 10:21:00 --  Finalza con éxitoLimpiar ruta Ouput
+2025-10-03 10:23:28 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 10:23:28 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-03 10:23:32 --  Finalza con éxito moduloUI Selección Formato
+2025-10-03 10:23:32 --  Finalza con éxitoDeserialize JSON UI
+2025-10-03 10:23:32 --  Finalza con éxitoResultado Selección UI
+2025-10-03 10:23:32 --  Finalza con éxitoformat mensaje IA
+2025-10-03 10:25:03 --  Finalza con éxitologica ChatGPT
+2025-10-03 10:25:04 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-10-03 10:25:07 --  Finalza con éxitoLimpiar ruta input
+2025-10-03 10:25:07 --  Finalza con éxitoLimpiar ruta Ouput
+2025-10-03 10:38:27 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 10:38:27 -- Archivo no existe en la ruta::C:\Users\Dell\Documents\UiPath\psConvertir\input--Valida Modulo:Entrada de archivo
+2025-10-03 10:39:24 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 10:39:24 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-03 10:39:37 --  Finalza con éxito moduloUI Selección Formato
+2025-10-03 10:39:37 --  Finalza con éxitoDeserialize JSON UI
+2025-10-03 10:39:37 --  Finalza con éxitoResultado Selección UI
+2025-10-03 10:41:08 --  Finalza con éxitologica ChatGPT
+2025-10-03 10:41:08 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-10-03 10:45:25 -- Finalza con éxito.  Modulo -- Leer Variables
+2025-10-03 10:45:25 -- Finalza con éxito. ver Modulo -- Entrada de archivo
+2025-10-03 10:45:36 --  Finalza con éxito moduloUI Selección Formato
+2025-10-03 10:45:36 --  Finalza con éxitoDeserialize JSON UI
+2025-10-03 10:45:36 --  Finalza con éxitoResultado Selección UI
+2025-10-03 10:47:07 --  Finalza con éxitologica ChatGPT
+2025-10-03 10:47:08 --  Envio de correo con éxitoEnvio Correo Usuario Final
+2025-10-03 10:47:11 --  Finalza con éxitoLimpiar ruta input
+2025-10-03 10:47:11 --  Finalza con éxitoLimpiar ruta Ouput

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Agregar fotos y archivos",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "kHcJ0Pv5R0m79IorNK4DZw",
+  "Reference": "Ku6UDECC40awjBxDvvOD0A/kHcJ0Pv5R0m79IorNK4DZw",
+  "ParentRef": "Ku6UDECC40awjBxDvvOD0A/zw9yk0rHYUKIW-jKn8AcEg",
+  "Created": "2025-09-19T17:44:54.0072321Z",
+  "Updated": "2025-09-19T17:44:54.0072321Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

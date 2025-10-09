@@ -1,0 +1,29 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/operate",
+  "contentType": "Process",
+  "projectId": "9de96abd-6c05-4939-b4e4-6e0c73e08277",
+  "main": "Main.xaml",
+  "dependencies": {
+    "Microsoft.CodeAnalysis.Common": "4.5.0-2.22527.10",
+    "Microsoft.CodeAnalysis.CSharp": "4.5.0-2.22527.10",
+    "Microsoft.CodeAnalysis.CSharp.Scripting": "4.5.0-2.22527.10",
+    "UiPath.Excel.Activities": "[3.2.0-preview]",
+    "UiPath.Form.Activities": "2.0.7",
+    "UiPath.IntegrationService.Activities": "[1.18.0]",
+    "UiPath.Mail.Activities": "[2.3.0-preview]",
+    "UiPath.MicrosoftOffice365.Activities": "[3.4.10]",
+    "UiPath.Persistence.Activities": "[1.7.2]",
+    "UiPath.System.Activities.Runtime": "[25.10.0]",
+    "UiPath.UIAutomation.Activities.Runtime": "25.10.15-preview",
+    "UiPath.WebAPI.Activities.Runtime": "[2.3.0]"
+  },
+  "targetFramework": "Windows",
+  "runtimeOptions": {
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "robotVersion": "25.0.176"
+  },
+  "designOptions": {
+    "fileInfoCollection": []
+  }
+}

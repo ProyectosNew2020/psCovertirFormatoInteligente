@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="3FQtlU3qm0aRsObb7HvPLg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="chatgpt.com/c/68cd961c-02b0-8332-8040-e3e88b7246a3" CVScreenId="b489b627-fe32-4a5c-b3ea-840b8b413119" CvTextArea="686, 624, 206, 22" CvTextArgument="Agregar fotos y archivos" CvType="Text" DesignTimeRectangle="689, 619, 202, 27" ElementType="Text" FullSelectorArgument="&lt;webctrl aaname='Agregar fotos y archivos' class='truncate' tag='DIV' /&gt;" Guid="289ab667-d088-40f1-b059-4dcfcaa08b38" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Conversión de XLSX a CSV' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f32a3f8771df32fbc2e87b8f023c12f5.png" xmlns="">0j2zfVUhr8ke-TORPkJdDFg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

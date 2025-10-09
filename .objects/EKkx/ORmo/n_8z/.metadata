@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome ¿Quieres restaurar las páginas",
+  "Type": "Screen",
+  "Id": "n_8z5mwpvU2rbCrwB9bd9w",
+  "Reference": "Ku6UDECC40awjBxDvvOD0A/n_8z5mwpvU2rbCrwB9bd9w",
+  "ParentRef": "Ku6UDECC40awjBxDvvOD0A/ORmox02lUUKimlrU1AUEhA",
+  "Created": "2025-09-15T17:53:56.5863209Z",
+  "Updated": "2025-09-15T17:53:56.5863209Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

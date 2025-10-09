@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Conversión XLSX a CSV(1)",
+  "Type": "Screen",
+  "Id": "YqKQP3frw0aj32emV0yjQg",
+  "Reference": "Ku6UDECC40awjBxDvvOD0A/YqKQP3frw0aj32emV0yjQg",
+  "ParentRef": "Ku6UDECC40awjBxDvvOD0A/I7fIVzhTUkW5rk71WQy2_A",
+  "Created": "2025-09-22T01:32:38.2193983Z",
+  "Updated": "2025-09-22T01:32:38.2193983Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.15.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

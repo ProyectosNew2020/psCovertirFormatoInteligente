@@ -1,0 +1,32 @@
+┌────────────────────────────┐
+│ 1. Leer properties         │ ← Lee archivo (pla-config-iarpa.properties)
+└────────────┬───────────────┘
+             ↓
+┌────────────────────────────┐
+│ 2. Leer Variables          │ ← Lee Variables del archivo de propiedades (pla-config-iarpa.properties)
+└────────────┬───────────────┘
+             ↓
+┌────────────────────────────┐
+│ 3. Entrada de archivo      │ ← Detecta y valida archivos TXT, CSV, XLSX, JSON
+└────────────┬───────────────┘
+             ↓
+┌────────────────────────────┐
+│ 4. Validación de estructura│ ← ¿Tiene formato claro o ambiguo?
+└────┬───────────────┬───────┘
+     ↓               ↓
+┌────────────┐   ┌──────────────┐
+│ 5A. RPA    │   │ 5B. IA (GPT) │ ← Si el archivo es irregular
+│ Procesa-SI │   │ Interpreta-NO│
+└────┬───────┘   └────┬─────────┘
+     ↓                 ↓
+┌────────────────────────────┐
+│ 6. Conversión al formato   │ ← XLSX, CSV, TXT, JSON
+└────────────┬───────────────┘
+             ↓
+┌────────────────────────────┐
+│ 7. Personalización opcional│ ← Delimitadores, estructura, codificación
+└────────────┬───────────────┘
+             ↓
+┌────────────────────────────┐
+│ 8. Salida final            │ ← Guarda archivo, notifica al usuario
+└────────────────────────────┘

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Botón '&Guardar'",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "6ibYfDdhH02_GkK0qVS0Vg",
+  "Reference": "Ku6UDECC40awjBxDvvOD0A/6ibYfDdhH02_GkK0qVS0Vg",
+  "ParentRef": "Ku6UDECC40awjBxDvvOD0A/GQJ3BsO-C0SMIPAJwGoNXg",
+  "Created": "2025-09-21T02:26:41.7657083Z",
+  "Updated": "2025-09-21T02:26:41.7657083Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

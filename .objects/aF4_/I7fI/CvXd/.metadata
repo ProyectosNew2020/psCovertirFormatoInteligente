@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Regex para capturar URL",
+  "Type": "Screen",
+  "Id": "CvXd4w24T0WEvYfFZqPhqA",
+  "Reference": "Ku6UDECC40awjBxDvvOD0A/CvXd4w24T0WEvYfFZqPhqA",
+  "ParentRef": "Ku6UDECC40awjBxDvvOD0A/I7fIVzhTUkW5rk71WQy2_A",
+  "Created": "2025-09-15T17:23:10.088235Z",
+  "Updated": "2025-09-15T17:23:10.088235Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.13.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
