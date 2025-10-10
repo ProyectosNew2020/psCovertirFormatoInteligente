@@ -1,9 +1,0 @@
-String.Format(
-	"Hola soy ROBOTFormat, ." &  vbCrLf & vbCrLf &
-     "Quiero informarte que el proceso automático de conversión de archivos {0} a {1} se ha ejecutado correctamente. " & vbCrLf &  vbCrLf &
-    "-Archivo origen:{2}.{0}. " & vbCrLf &
-   "-Archivo convertido: SALIDA_RESULTADO_CONVERSION.{1}. " & vbCrLf &
-    "-Fecha fin ejecución:{3}."& vbCrLf & vbCrLf &
-	"Gracias vuelve pronto.",
-     var_DepurarCaracter,  var_salidaFormato, var_nombre_Archivo,Now.ToString("dd/MM/yyyy HH:mm:ss")
-)

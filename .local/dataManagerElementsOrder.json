@@ -4,6 +4,8 @@
       "Path": "Main.xaml",
       "SortBy": 0,
       "VariablesSectionElementsOrder": [
+        "var_ExisteFolder_1&Flowchart_1",
+        "var_FolderPath_1&Flowchart_1",
         "var_Pos&Flowchart_1",
         "var_selectedFormato&Sequence_50",
         "variable1&Sequence_50"

@@ -21,7 +21,7 @@
   "runtimeOptions": {
     "isAttended": false,
     "requiresUserInteraction": true,
-    "robotVersion": "25.0.176"
+    "robotVersion": "25.10.0"
   },
   "designOptions": {
     "fileInfoCollection": []

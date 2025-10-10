@@ -108,6 +108,7 @@
       <x:String>DocumentFormat.OpenXml</x:String>
       <x:String>UiPath.Core.Activities.Storage</x:String>
       <x:String>UiPath.Core.Activities.Orchestrator</x:String>
+      <x:String>System.Web.Services.Description</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -211,14 +212,15 @@
       <AssemblyReference>Microsoft.Exchange.WebServices</AssemblyReference>
       <AssemblyReference>DocumentFormat.OpenXml</AssemblyReference>
       <AssemblyReference>DocumentFormat.OpenXml.Framework</AssemblyReference>
+      <AssemblyReference>System.Web.Services.Description</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
   <sap:WorkflowViewStateService.ViewState>
     <scg:Dictionary x:TypeArguments="x:String, x:Object">
-      <x:Boolean x:Key="ShouldExpandAll">False</x:Boolean>
+      <x:Boolean x:Key="ShouldExpandAll">True</x:Boolean>
     </scg:Dictionary>
   </sap:WorkflowViewStateService.ViewState>
-  <Sequence sap:VirtualizedContainerService.HintSize="784,670.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_68">
+  <Sequence sap:VirtualizedContainerService.HintSize="858.6666666666666,670.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_68">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="var_escribirRuta" />
       <Variable x:TypeArguments="x:String" Name="var_buscarElementPrint" />
@@ -244,13 +246,21 @@
       <Variable x:TypeArguments="x:String" Name="var_delimitarFormatoCSV" />
       <Variable x:TypeArguments="x:String" Name="var_delimitarFormatoJSON" />
       <Variable x:TypeArguments="x:String" Name="var_delimitarFormatoTXT" />
+      <Variable x:TypeArguments="x:Int32" Name="var_contador" />
+      <Variable x:TypeArguments="x:String" Name="var_horaFin" />
+      <Variable x:TypeArguments="x:String" Name="var_FolderPathOutput" />
+      <Variable x:TypeArguments="x:Int32" Name="var_cantidadArchivoInput" />
+      <Variable x:TypeArguments="s:String[]" Name="var_rutaArchivosEntrada" />
+      <Variable x:TypeArguments="x:String" Name="var_horaReplace" />
+      <Variable x:TypeArguments="x:String" Name="var_buscarElementClick" />
+      <Variable x:TypeArguments="x:String" Name="var_Modulo_Proceso13" />
     </Sequence.Variables>
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Flowchart DisplayName="Main" sap:VirtualizedContainerService.HintSize="830.6666666666666,504.32333333333327" sap2010:WorkflowViewState.IdRef="Flowchart_1">
+    <Flowchart DisplayName="Main" sap:VirtualizedContainerService.HintSize="864.6666666666666,375.65666666666664" sap2010:WorkflowViewState.IdRef="Flowchart_1">
       <Flowchart.Variables>
         <Variable x:TypeArguments="x:Int32" Default="0" Name="var_Pos" />
         <Variable x:TypeArguments="x:String" Name="var_ContenidoArchivo" />
@@ -318,6 +328,15 @@
         <Variable x:TypeArguments="x:String" Name="var_emailPara" />
         <Variable x:TypeArguments="x:String" Name="var_emailCC" />
         <Variable x:TypeArguments="x:String" Name="var_bodyCorreo" />
+        <Variable x:TypeArguments="s:String[]" Name="var_FolderPath_1" />
+        <Variable x:TypeArguments="x:Int32" Default="0" Name="var_ExisteFolder_1" />
+        <Variable x:TypeArguments="s:String[]" Name="var_rutaArchivosSalida" />
+        <Variable x:TypeArguments="x:String" Name="var_resultArchivoEntrada" />
+        <Variable x:TypeArguments="x:String" Name="var_resultArchivoSalida" />
+        <Variable x:TypeArguments="x:String" Name="var_MensajefinProceso" />
+        <Variable x:TypeArguments="x:String" Name="var_buscarElementClick" />
+        <Variable x:TypeArguments="x:String" Name="var_rutaArchivoAdjuntoInput" />
+        <Variable x:TypeArguments="x:String" Name="var_ruta_ArchivoAdjuntoOuput" />
       </Flowchart.Variables>
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -330,19 +349,19 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
       <Flowchart.StartNode>
-        <x:Reference>__ReferenceID2</x:Reference>
+        <x:Reference>__ReferenceID14</x:Reference>
       </Flowchart.StartNode>
-      <FlowStep x:Name="__ReferenceID0" sap2010:WorkflowViewState.IdRef="FlowStep_2">
+      <FlowStep x:Name="__ReferenceID1" sap2010:WorkflowViewState.IdRef="FlowStep_2">
         <sap:WorkflowViewStateService.ViewState>
           <scg:Dictionary x:TypeArguments="x:String, x:Object">
             <av:Point x:Key="ShapeLocation">385,185</av:Point>
             <av:Size x:Key="ShapeSize">110,70</av:Size>
-            <av:PointCollection x:Key="ConnectorLocation">440,255 440,285</av:PointCollection>
+            <av:PointCollection x:Key="ConnectorLocation">440,255 440,275</av:PointCollection>
           </scg:Dictionary>
         </sap:WorkflowViewStateService.ViewState>
         <TryCatch DisplayName="Leer Variable" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="TryCatch_6">
           <TryCatch.Try>
-            <ui:MultipleAssign DisplayName="Leer Variables" sap:VirtualizedContainerService.HintSize="477.3333333333333,1313.3333333333333" sap2010:WorkflowViewState.IdRef="MultipleAssign_2">
+            <ui:MultipleAssign DisplayName="Leer Variables" sap:VirtualizedContainerService.HintSize="477.3333333333333,1344" sap2010:WorkflowViewState.IdRef="MultipleAssign_2">
               <ui:MultipleAssign.AssignOperations>
                 <scg:List x:TypeArguments="ui:AssignOperation" Capacity="64">
                   <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_2">
@@ -566,15 +585,7 @@
                       <OutArgument x:TypeArguments="x:String">[var_horaInicio]</OutArgument>
                     </ui:AssignOperation.To>
                     <ui:AssignOperation.Value>
-                      <InArgument x:TypeArguments="x:String">[Now.ToString("dd/MM/yyyy HH:mm:ss")]</InArgument>
-                    </ui:AssignOperation.Value>
-                  </ui:AssignOperation>
-                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_36">
-                    <ui:AssignOperation.To>
-                      <OutArgument x:TypeArguments="x:String">[var_Modulo_Proceso4]</OutArgument>
-                    </ui:AssignOperation.To>
-                    <ui:AssignOperation.Value>
-                      <InArgument x:TypeArguments="x:String" xml:space="preserve">[System.Text.RegularExpressions.Regex.Match(  var_ContenidoArchivo, "modulo\.proceso\.4=""([^""]+)""").Groups(1).Value]</InArgument>
+                      <InArgument x:TypeArguments="x:String">[Now.ToString("HH:mm:ss")]</InArgument>
                     </ui:AssignOperation.Value>
                   </ui:AssignOperation>
                   <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_37">
@@ -665,6 +676,22 @@
                       <InArgument x:TypeArguments="x:String" xml:space="preserve">[System.Text.RegularExpressions.Regex.Match(  var_ContenidoArchivo, "personalizar\.delimitador\.txt=""([^""]+)""").Groups(1).Value]</InArgument>
                     </ui:AssignOperation.Value>
                   </ui:AssignOperation>
+                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_49">
+                    <ui:AssignOperation.To>
+                      <OutArgument x:TypeArguments="x:String">[var_MensajefinProceso]</OutArgument>
+                    </ui:AssignOperation.To>
+                    <ui:AssignOperation.Value>
+                      <InArgument x:TypeArguments="x:String" xml:space="preserve">[System.Text.RegularExpressions.Regex.Match(  var_ContenidoArchivo, "proceso\.fin=""([^""]+)""").Groups(1).Value]</InArgument>
+                    </ui:AssignOperation.Value>
+                  </ui:AssignOperation>
+                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_50">
+                    <ui:AssignOperation.To>
+                      <OutArgument x:TypeArguments="x:String">[var_Modulo_Proceso13]</OutArgument>
+                    </ui:AssignOperation.To>
+                    <ui:AssignOperation.Value>
+                      <InArgument x:TypeArguments="x:String" xml:space="preserve">[System.Text.RegularExpressions.Regex.Match(  var_ContenidoArchivo, "modulo\.proceso\.13=""([^""]+)""").Groups(1).Value]</InArgument>
+                    </ui:AssignOperation.Value>
+                  </ui:AssignOperation>
                 </scg:List>
               </ui:MultipleAssign.AssignOperations>
               <sap:WorkflowViewStateService.ViewState>
@@ -686,7 +713,7 @@
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="443.3333333333333,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_10" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; -- &quot; &amp;  &quot;Falla validar proceso:Validar--&quot; &amp; &quot;Leer Variables&quot;]" UseDefaultEncoding="False" />
+                  <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="443.3333333333333,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_10" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt; &quot; &amp;  &quot;Falla validar proceso:&gt;Validar&quot; &amp; &quot;Leer Variables&quot;]" UseDefaultEncoding="False" />
                 </Sequence>
               </ActivityAction>
             </Catch>
@@ -698,184 +725,154 @@
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="443.3333333333333,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_11" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; -- &quot; &amp;  &quot;Finalza con éxito.  Modulo&quot; &amp; &quot; -- &quot; &amp; var_ModuloProceso2]" UseDefaultEncoding="False" />
+              <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="443.3333333333333,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_11" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt; &quot; &amp;  &quot;Finalza con éxito.  Modulo&quot; &amp; &quot; &gt; &quot; &amp; var_ModuloProceso2]" UseDefaultEncoding="False" />
             </Sequence>
           </TryCatch.Finally>
         </TryCatch>
         <FlowStep.Next>
-          <FlowStep x:Name="__ReferenceID1" sap2010:WorkflowViewState.IdRef="FlowStep_1">
+          <FlowStep x:Name="__ReferenceID11" sap2010:WorkflowViewState.IdRef="FlowStep_6">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                <av:Point x:Key="ShapeLocation">385,285</av:Point>
+                <av:Point x:Key="ShapeLocation">385,275</av:Point>
                 <av:Size x:Key="ShapeSize">110,70</av:Size>
-                <av:PointCollection x:Key="ConnectorLocation">440,355 440,375</av:PointCollection>
+                <av:PointCollection x:Key="ConnectorLocation">440,345 440,365</av:PointCollection>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <Sequence DisplayName="Entrada de archivo " sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_20">
+            <Sequence DisplayName="Validación de carpetas/Ext." sap:VirtualizedContainerService.HintSize="556,2746.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_250">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <Assign sap:VirtualizedContainerService.HintSize="528,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_4">
-                <Assign.To>
-                  <OutArgument x:TypeArguments="s:String[]">[var_FolderPath]</OutArgument>
-                </Assign.To>
-                <Assign.Value>
-                  <InArgument x:TypeArguments="s:String[]">[Directory.GetFiles( var_ruta_Input)]</InArgument>
-                </Assign.Value>
-              </Assign>
-              <Assign sap:VirtualizedContainerService.HintSize="528,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_6">
-                <Assign.To>
-                  <OutArgument x:TypeArguments="x:Int32">[var_ExisteFolder]</OutArgument>
-                </Assign.To>
-                <Assign.Value>
-                  <InArgument x:TypeArguments="x:Int32" xml:space="preserve">[String.Join(Environment.NewLine,  var_FolderPath).Count]</InArgument>
-                </Assign.Value>
-              </Assign>
-              <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="528,2710.6666666666665" sap2010:WorkflowViewState.IdRef="TryCatch_2">
-                <TryCatch.Finally>
-                  <Sequence DisplayName="Finalmente" sap:VirtualizedContainerService.HintSize="526,90.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_31">
-                    <sap:WorkflowViewStateService.ViewState>
-                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                      </scg:Dictionary>
-                    </sap:WorkflowViewStateService.ViewState>
-                  </Sequence>
-                </TryCatch.Finally>
-                <TryCatch.Try>
-                  <ui:IfElseIfV2 Condition="[var_ExisteFolder &gt; 0]" DisplayName="Else If" sap:VirtualizedContainerService.HintSize="526,2472" sap2010:WorkflowViewState.IdRef="IfElseIfV2_3">
-                    <ui:IfElseIfV2.Else>
-                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="486,343.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_29">
-                        <sap:WorkflowViewStateService.ViewState>
-                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                          </scg:Dictionary>
-                        </sap:WorkflowViewStateService.ViewState>
-                        <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; + var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="490,168.66666666666666" sap2010:WorkflowViewState.IdRef="AppendLine_1" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; -- &quot; &amp; var_MensajeFileNoExiste &amp; &quot;:&quot; &amp; var_ruta_Input  &amp; &quot;--&quot; &amp;   &quot;Valida Modulo:&quot; &amp; var_Modulo_Proceso3]" UseDefaultEncoding="False" />
-                        <TerminateWorkflow DisplayName="Terminate Workflow" Exception="[New Exception(&quot;Proceso abortado por validación&quot;)]" sap:VirtualizedContainerService.HintSize="490,114.66666666666667" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_7" Reason="[var_MensajeFileNoExiste  +  var_ruta_Input]" />
-                      </Sequence>
-                    </ui:IfElseIfV2.Else>
-                    <ui:IfElseIfV2.ElseIfs>
-                      <sc:BindingList x:TypeArguments="ui:IfElseIfBlock" AllowEdit="True" AllowNew="True" AllowRemove="True" RaiseListChangedEvents="True" />
-                    </ui:IfElseIfV2.ElseIfs>
-                    <sap:WorkflowViewStateService.ViewState>
-                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                      </scg:Dictionary>
-                    </sap:WorkflowViewStateService.ViewState>
-                    <ui:IfElseIfV2.Then>
-                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="524,1972.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_28">
-                        <sap:WorkflowViewStateService.ViewState>
-                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                          </scg:Dictionary>
-                        </sap:WorkflowViewStateService.ViewState>
-                        <Assign sap:VirtualizedContainerService.HintSize="490,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_12">
-                          <Assign.To>
-                            <OutArgument x:TypeArguments="x:String">[var_rutaRelativa]</OutArgument>
-                          </Assign.To>
-                          <Assign.Value>
-                            <InArgument x:TypeArguments="x:String">[System.IO.Directory.GetFiles(var_ruta_Input)(0)]</InArgument>
-                          </Assign.Value>
-                        </Assign>
-                        <Assign sap:VirtualizedContainerService.HintSize="490,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_13">
-                          <Assign.To>
-                            <OutArgument x:TypeArguments="x:String">[filePath]</OutArgument>
-                          </Assign.To>
-                          <Assign.Value>
-                            <InArgument x:TypeArguments="x:String">[System.IO.Path.GetExtension(var_rutaRelativa)]</InArgument>
-                          </Assign.Value>
-                        </Assign>
-                        <Assign sap:VirtualizedContainerService.HintSize="490,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_11">
-                          <Assign.To>
-                            <OutArgument x:TypeArguments="x:String">[var_DepurarCaracter]</OutArgument>
-                          </Assign.To>
-                          <Assign.Value>
-                            <InArgument x:TypeArguments="x:String">[System.Text.RegularExpressions.Regex.Replace(filePath, "\.", "")]</InArgument>
-                          </Assign.Value>
-                        </Assign>
-                        <If Condition="[var_Extensiones.Contains(var_DepurarCaracter)]" sap:VirtualizedContainerService.HintSize="490,1560.6666666666667" sap2010:WorkflowViewState.IdRef="If_2">
-                          <If.Then>
-                            <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="488,1064.6666666666667" sap2010:WorkflowViewState.IdRef="TryCatch_4">
-                              <TryCatch.Finally>
-                                <Sequence DisplayName="Finalmente" sap:VirtualizedContainerService.HintSize="486,90.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_42">
-                                  <sap:WorkflowViewStateService.ViewState>
-                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                    </scg:Dictionary>
-                                  </sap:WorkflowViewStateService.ViewState>
-                                </Sequence>
-                              </TryCatch.Finally>
-                              <TryCatch.Try>
-                                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="486,870.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_36">
-                                  <sap:WorkflowViewStateService.ViewState>
-                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                    </scg:Dictionary>
-                                  </sap:WorkflowViewStateService.ViewState>
-                                  <Assign sap:VirtualizedContainerService.HintSize="452,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_17">
-                                    <Assign.To>
-                                      <OutArgument x:TypeArguments="x:Int32">[var_CantidadArchivos]</OutArgument>
-                                    </Assign.To>
-                                    <Assign.Value>
-                                      <InArgument x:TypeArguments="x:Int32">[Directory.GetFiles(var_ruta_Input).Count]</InArgument>
-                                    </Assign.Value>
-                                  </Assign>
-                                  <If Condition="[var_CantidadArchivos = var_CantidadArchivoConvertir]" sap:VirtualizedContainerService.HintSize="452,693.3333333333334" sap2010:WorkflowViewState.IdRef="If_3">
-                                    <If.Then>
-                                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,219.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_43">
-                                        <sap:WorkflowViewStateService.ViewState>
-                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                          </scg:Dictionary>
-                                        </sap:WorkflowViewStateService.ViewState>
-                                        <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_4" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; -- &quot; &amp;  &quot;Finalza con éxito. ver Modulo&quot; &amp; &quot; -- &quot; &amp; var_Modulo_Proceso3]" UseDefaultEncoding="False" />
-                                      </Sequence>
-                                    </If.Then>
-                                    <If.Else>
-                                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,343.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_44">
-                                        <sap:WorkflowViewStateService.ViewState>
-                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                          </scg:Dictionary>
-                                        </sap:WorkflowViewStateService.ViewState>
-                                        <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,168.66666666666666" sap2010:WorkflowViewState.IdRef="AppendLine_6" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; -- &quot; &amp;&quot; En ruta por carpeta excede el limite por archivo debe ser: &quot; + var_CantidadArchivoConvertir.ToString +  &quot;---&quot; + &quot;Error en proceso:&quot; +var_Modulo_Proceso3]" UseDefaultEncoding="False" />
-                                        <TerminateWorkflow DisplayName="Terminate Workflow" Exception="[New Exception(&quot;Proceso abortado por validación&quot;)]" sap:VirtualizedContainerService.HintSize="416,114.66666666666667" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_9" Reason="[&quot;En ruta por carpeta excede el limite por archivo debe ser: &quot; + var_CantidadArchivoConvertir.ToString]" />
-                                      </Sequence>
-                                    </If.Else>
-                                  </If>
-                                </Sequence>
-                              </TryCatch.Try>
-                            </TryCatch>
-                          </If.Then>
-                          <If.Else>
-                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="488,343.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_37">
-                              <sap:WorkflowViewStateService.ViewState>
-                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                </scg:Dictionary>
-                              </sap:WorkflowViewStateService.ViewState>
-                              <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="454,168.66666666666666" sap2010:WorkflowViewState.IdRef="AppendLine_3" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; -- &quot; &amp;  var_MensajeDetectarextension  &amp; &quot;--&quot; &amp;   &quot;Valida Modulo:&quot; &amp; var_Modulo_Proceso3]" UseDefaultEncoding="False" />
-                              <TerminateWorkflow DisplayName="Terminate Workflow" Exception="[New Exception(&quot;Proceso abortado por validación&quot;)]" sap:VirtualizedContainerService.HintSize="454,114.66666666666667" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_8" Reason="[var_MensajeDetectarextension]" />
-                            </Sequence>
-                          </If.Else>
-                        </If>
-                      </Sequence>
-                    </ui:IfElseIfV2.Then>
-                  </ui:IfElseIfV2>
-                </TryCatch.Try>
-              </TryCatch>
-            </Sequence>
-            <FlowStep.Next>
-              <FlowStep x:Name="__ReferenceID3" sap2010:WorkflowViewState.IdRef="FlowStep_1">
+              <Sequence DisplayName="Entrada de archivo " sap:VirtualizedContainerService.HintSize="522,2686.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_251">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                    <av:Point x:Key="ShapeLocation">385,375</av:Point>
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <Assign sap:VirtualizedContainerService.HintSize="488,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_107">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="s:String[]">[var_FolderPath]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="s:String[]">[Directory.GetFiles( var_ruta_Input)]</InArgument>
+                  </Assign.Value>
+                </Assign>
+                <Assign sap:VirtualizedContainerService.HintSize="488,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_106">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="x:Int32">[var_cantidadArchivoInput]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="x:Int32" xml:space="preserve">[Directory.GetFiles(  var_ruta_Input, "*.*", SearchOption.TopDirectoryOnly).Length]</InArgument>
+                  </Assign.Value>
+                </Assign>
+                <If Condition="[var_cantidadArchivoInput&gt;0]" sap:VirtualizedContainerService.HintSize="488,574" sap2010:WorkflowViewState.IdRef="If_25">
+                  <If.Then>
+                    <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,90.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_252">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </Sequence>
+                  </If.Then>
+                  <If.Else>
+                    <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,343.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_253">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; + var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,168.66666666666666" sap2010:WorkflowViewState.IdRef="AppendLine_53" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt;&quot; &amp; var_MensajeFileNoExiste &amp; &quot;:&quot; &amp; var_ruta_Input  &amp; &quot;&gt;&quot; &amp;   &quot;Valida Modulo:&quot; &amp; var_Modulo_Proceso3]" UseDefaultEncoding="False" />
+                      <TerminateWorkflow DisplayName="Terminate Workflow" Exception="[New Exception(&quot;Proceso abortado por validación&quot;)]" sap:VirtualizedContainerService.HintSize="416,114.66666666666667" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_24" Reason="[var_MensajeFileNoExiste  +  var_ruta_Input]" />
+                    </Sequence>
+                  </If.Else>
+                </If>
+                <Assign sap:VirtualizedContainerService.HintSize="488,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_115">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="x:String">[var_rutaRelativa]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="x:String">[System.IO.Directory.GetFiles(var_ruta_Input)( var_Contador)]</InArgument>
+                  </Assign.Value>
+                </Assign>
+                <Assign sap:VirtualizedContainerService.HintSize="488,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_117">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="x:String">[filePath]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="x:String">[System.IO.Path.GetExtension(var_rutaRelativa)]</InArgument>
+                  </Assign.Value>
+                </Assign>
+                <Assign sap:VirtualizedContainerService.HintSize="488,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_119">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="x:String">[var_DepurarCaracter]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="x:String">[System.Text.RegularExpressions.Regex.Replace(filePath, "\.", "")]</InArgument>
+                  </Assign.Value>
+                </Assign>
+                <If Condition="[var_Extensiones.Contains(var_DepurarCaracter)]" sap:VirtualizedContainerService.HintSize="488,1146.6666666666667" sap2010:WorkflowViewState.IdRef="If_37">
+                  <If.Then>
+                    <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="486,672.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_327">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="452,612.6666666666666" sap2010:WorkflowViewState.IdRef="TryCatch_13">
+                        <TryCatch.Finally>
+                          <Sequence DisplayName="Finalmente" sap:VirtualizedContainerService.HintSize="450,90.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_288">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                          </Sequence>
+                        </TryCatch.Finally>
+                        <TryCatch.Try>
+                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,396" sap2010:WorkflowViewState.IdRef="Sequence_287">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_120">
+                              <Assign.To>
+                                <OutArgument x:TypeArguments="x:Int32">[var_CantidadArchivos]</OutArgument>
+                              </Assign.To>
+                              <Assign.Value>
+                                <InArgument x:TypeArguments="x:Int32">[Directory.GetFiles(var_ruta_Input).Count]</InArgument>
+                              </Assign.Value>
+                            </Assign>
+                            <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_56" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt; &quot; &amp;  &quot;Finalza con éxito. ver Modulo&quot; &amp; &quot; &gt; &quot; &amp; var_Modulo_Proceso3]" UseDefaultEncoding="False" />
+                          </Sequence>
+                        </TryCatch.Try>
+                      </TryCatch>
+                    </Sequence>
+                  </If.Then>
+                  <If.Else>
+                    <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="452,343.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_286">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="452,168.66666666666666" sap2010:WorkflowViewState.IdRef="AppendLine_57" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt;&quot; &amp; var_MensajeDetectarextension &amp; &quot; &gt;&quot; &amp;  &quot;Error en proceso:&quot; +var_Modulo_Proceso3]" UseDefaultEncoding="False" />
+                      <TerminateWorkflow DisplayName="Terminate Workflow" Exception="[New Exception(&quot;Proceso abortado por validación&quot;)]" sap:VirtualizedContainerService.HintSize="452,114.66666666666667" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_26" Reason="[var_MensajeDetectarextension]" />
+                    </Sequence>
+                  </If.Else>
+                </If>
+              </Sequence>
+            </Sequence>
+            <FlowStep.Next>
+              <FlowStep x:Name="__ReferenceID0" sap2010:WorkflowViewState.IdRef="FlowStep_1">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <av:Point x:Key="ShapeLocation">385,365</av:Point>
                     <av:Size x:Key="ShapeSize">110,70</av:Size>
-                    <av:PointCollection x:Key="ConnectorLocation">440,445 440,465</av:PointCollection>
+                    <av:PointCollection x:Key="ConnectorLocation">440,435 440,465</av:PointCollection>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
                 <ufa:FormActivity CreateFormActivityFilePath="{x:Null}" Dismissed="{x:Null}" FormFieldsInputData="{x:Null}" FormTitle="{x:Null}" IconPath="{x:Null}" LocalCSSFilePath="{x:Null}" TimeoutInSeconds="{x:Null}" WindowPositionLeft="{x:Null}" WindowPositionTop="{x:Null}" CreateFormActivityFileName="Convertir Formato" CreateFormId="18c1acf4-707c-4105-a41d-3123f1447ed3" DevTools="False" DisableMaximizeButton="True" DisableMinimizeButton="True" DisableSanitize="False" DisplayName="UI Selección Formato" EnableAccessibility="False" FormFieldsOutputData="[var_formOuput]" FormHeight="268" FormSchema="%[{&quot;label&quot;:&quot;Seleccione formato a Covertir&quot;,&quot;tableView&quot;:true,&quot;defaultValue&quot;:&quot;xlsx&quot;,&quot;data&quot;:{&quot;values&quot;:[{&quot;label&quot;:&quot;xlsx&quot;,&quot;value&quot;:&quot;xlsx&quot;},{&quot;label&quot;:&quot;csv&quot;,&quot;value&quot;:&quot;csv&quot;},{&quot;label&quot;:&quot;txt&quot;,&quot;value&quot;:&quot;txt&quot;},{&quot;label&quot;:&quot;json&quot;,&quot;value&quot;:&quot;json&quot;}]},&quot;validate&quot;:{&quot;onlyAvailableItems&quot;:false},&quot;key&quot;:&quot;formatoArchivo&quot;,&quot;conditional&quot;:{&quot;show&quot;:true},&quot;type&quot;:&quot;select&quot;,&quot;indexeddb&quot;:{&quot;filter&quot;:{}},&quot;input&quot;:true,&quot;keyModified&quot;:true},{&quot;label&quot;:&quot;Enviar&quot;,&quot;disableOnInvalid&quot;:true,&quot;tableView&quot;:false,&quot;key&quot;:&quot;submit&quot;,&quot;type&quot;:&quot;button&quot;,&quot;input&quot;:true,&quot;isResetData&quot;:false}]" FormTheme="{}{&quot;Activities&quot;:[&quot;FORMS&quot;],&quot;Id&quot;:&quot;1758730547094&quot;,&quot;Name&quot;:&quot;s&quot;,&quot;BaseCss&quot;:&quot;./assets/css/themes/lumen.bootstrap.min.css&quot;,&quot;ImageSrc&quot;:&quot;./assets/themeicons/lumen.png&quot;,&quot;OverrideCssUrl&quot;:&quot;&quot;,&quot;UserStyleOverrides&quot;:&quot;&quot;,&quot;Properties&quot;:&quot;&quot;,&quot;IsCustomTheme&quot;:true,&quot;Version&quot;:1,&quot;ThemeVersion&quot;:1}" FormWidth="252" GenerateInputFields="True" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="FormActivity_2" IsReadOnly="False" MaxColumnsForSchemaGeneration="6" RunDoBlockFirst="False" RunInIsolatedMode="True" SelectedButton="[botónseleccionado]" StartAsMinimized="False">
@@ -887,7 +884,7 @@
                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
-                        <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_13" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; -- &quot; &amp;&quot; Finalza con éxito modulo&quot; + var_Modulo_Proceso4]" UseDefaultEncoding="False" />
+                        <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_13" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt; &quot; &amp;&quot; Finalza con éxito modulo&quot; &amp; &quot; &gt;&quot; &amp;  var_Modulo_Proceso4]" UseDefaultEncoding="False" />
                       </Sequence>
                     </ActivityAction>
                   </ufa:FormActivity.Body>
@@ -906,12 +903,12 @@
                   </sap:WorkflowViewStateService.ViewState>
                 </ufa:FormActivity>
                 <FlowStep.Next>
-                  <FlowStep x:Name="__ReferenceID7" sap2010:WorkflowViewState.IdRef="FlowStep_3">
+                  <FlowStep x:Name="__ReferenceID4" sap2010:WorkflowViewState.IdRef="FlowStep_3">
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                         <av:Point x:Key="ShapeLocation">385,465</av:Point>
                         <av:Size x:Key="ShapeSize">110,70</av:Size>
-                        <av:PointCollection x:Key="ConnectorLocation">440,535 440,555</av:PointCollection>
+                        <av:PointCollection x:Key="ConnectorLocation">440,535 440,565</av:PointCollection>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
                     <Sequence DisplayName="Deserialize JSON UI" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_143">
@@ -927,15 +924,15 @@
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
                       </ui:DeserializeJson>
-                      <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_14" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; -- &quot; &amp;&quot; Finalza con éxito&quot; + var_Modulo_Proceso5]" UseDefaultEncoding="False" />
+                      <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_14" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt; &quot; &amp;&quot; Finalza con éxito&quot;  &amp; &quot; &gt; &quot; &amp; var_Modulo_Proceso5]" UseDefaultEncoding="False" />
                     </Sequence>
                     <FlowStep.Next>
-                      <FlowStep x:Name="__ReferenceID8" sap2010:WorkflowViewState.IdRef="FlowStep_1">
+                      <FlowStep x:Name="__ReferenceID5" sap2010:WorkflowViewState.IdRef="FlowStep_1">
                         <sap:WorkflowViewStateService.ViewState>
                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                            <av:Point x:Key="ShapeLocation">385,555</av:Point>
+                            <av:Point x:Key="ShapeLocation">385,565</av:Point>
                             <av:Size x:Key="ShapeSize">110,70</av:Size>
-                            <av:PointCollection x:Key="ConnectorLocation">440,625 440,660</av:PointCollection>
+                            <av:PointCollection x:Key="ConnectorLocation">440,635 440,670</av:PointCollection>
                           </scg:Dictionary>
                         </sap:WorkflowViewStateService.ViewState>
                         <Sequence DisplayName="Resultado Selección UI" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_144">
@@ -960,23 +957,23 @@
                           <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="434,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_15" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; -- &quot; &amp;&quot; Finalza con éxito&quot; + var_Modulo_Proceso6]" UseDefaultEncoding="False" />
                         </Sequence>
                         <FlowStep.Next>
-                          <FlowDecision x:Name="__ReferenceID4" Condition="[var_salidaFormato=var_DepurarCaracter]" DisplayName="¿Selección Formato?" sap:VirtualizedContainerService.HintSize="60,60" sap2010:WorkflowViewState.IdRef="FlowDecision_10">
+                          <FlowDecision x:Name="__ReferenceID2" Condition="[var_salidaFormato=var_DepurarCaracter]" DisplayName="¿Selección Formato?" sap:VirtualizedContainerService.HintSize="60,60" sap2010:WorkflowViewState.IdRef="FlowDecision_10">
                             <sap:WorkflowViewStateService.ViewState>
                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                <av:Point x:Key="ShapeLocation">410,660</av:Point>
+                                <av:Point x:Key="ShapeLocation">410,670</av:Point>
                                 <av:Size x:Key="ShapeSize">60,60</av:Size>
-                                <av:PointCollection x:Key="TrueConnector">470,690 580,690 580,445</av:PointCollection>
-                                <av:PointCollection x:Key="FalseConnector">440,720 440,745</av:PointCollection>
+                                <av:PointCollection x:Key="TrueConnector">470,700 590,700 590,535</av:PointCollection>
+                                <av:PointCollection x:Key="FalseConnector">440,730 440,765</av:PointCollection>
                               </scg:Dictionary>
                             </sap:WorkflowViewStateService.ViewState>
                             <FlowDecision.True>
-                              <FlowStep x:Name="__ReferenceID9" sap2010:WorkflowViewState.IdRef="FlowStep_2">
+                              <FlowStep x:Name="__ReferenceID6" sap2010:WorkflowViewState.IdRef="FlowStep_2">
                                 <sap:WorkflowViewStateService.ViewState>
                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                    <av:Point x:Key="ShapeLocation">525,375</av:Point>
+                                    <av:Point x:Key="ShapeLocation">535,465</av:Point>
                                     <av:Size x:Key="ShapeSize">110,70</av:Size>
-                                    <av:PointCollection x:Key="ConnectorLocation">580,375 580,120 495,120</av:PointCollection>
+                                    <av:PointCollection x:Key="ConnectorLocation">590,465 590,400 495,400</av:PointCollection>
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
                                 <Sequence DisplayName="Msj Formato Duplicado" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_145">
@@ -992,70 +989,45 @@
                                       </scg:Dictionary>
                                     </sap:WorkflowViewStateService.ViewState>
                                   </ui:MessageBox>
-                                  <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_17" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; -- &quot; &amp;&quot; Finalza con éxito&quot; + var_Modulo_Proceso7]" UseDefaultEncoding="False" />
+                                  <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_17" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt; &quot; &amp;&quot; Finalza con éxito&quot; &amp; &quot; &gt;&quot; &amp; var_Modulo_Proceso7]" UseDefaultEncoding="False" />
                                 </Sequence>
                                 <FlowStep.Next>
-                                  <FlowStep x:Name="__ReferenceID2" sap2010:WorkflowViewState.IdRef="FlowStep_2">
-                                    <sap:WorkflowViewStateService.ViewState>
-                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                        <av:Point x:Key="ShapeLocation">385,85</av:Point>
-                                        <av:Size x:Key="ShapeSize">110,70</av:Size>
-                                        <av:PointCollection x:Key="ConnectorLocation">440,155 440,185</av:PointCollection>
-                                      </scg:Dictionary>
-                                    </sap:WorkflowViewStateService.ViewState>
-                                    <Sequence DisplayName="Leer properties" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_30">
-                                      <sap:WorkflowViewStateService.ViewState>
-                                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                        </scg:Dictionary>
-                                      </sap:WorkflowViewStateService.ViewState>
-                                      <ui:ReadTextFile File="{x:Null}" Content="[var_ContenidoArchivo]" DisplayName="Leer properties" FileName="./iarpa-config.properties" sap:VirtualizedContainerService.HintSize="416,114.66666666666667" sap2010:WorkflowViewState.IdRef="ReadTextFile_3">
-                                        <sap:WorkflowViewStateService.ViewState>
-                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                          </scg:Dictionary>
-                                        </sap:WorkflowViewStateService.ViewState>
-                                      </ui:ReadTextFile>
-                                    </Sequence>
-                                    <FlowStep.Next>
-                                      <x:Reference>__ReferenceID0</x:Reference>
-                                    </FlowStep.Next>
-                                  </FlowStep>
+                                  <x:Reference>__ReferenceID0</x:Reference>
                                 </FlowStep.Next>
                               </FlowStep>
                             </FlowDecision.True>
                             <FlowDecision.False>
-                              <FlowStep x:Name="__ReferenceID11">
+                              <FlowStep x:Name="__ReferenceID7" sap2010:WorkflowViewState.IdRef="FlowStep_1">
                                 <sap:WorkflowViewStateService.ViewState>
                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                    <av:Point x:Key="ShapeLocation">385,745</av:Point>
+                                    <av:Point x:Key="ShapeLocation">385,765</av:Point>
                                     <av:Size x:Key="ShapeSize">110,70</av:Size>
-                                    <av:PointCollection x:Key="ConnectorLocation">440,815 440,835</av:PointCollection>
+                                    <av:PointCollection x:Key="ConnectorLocation">440,835 440,855</av:PointCollection>
                                   </scg:Dictionary>
                                 </sap:WorkflowViewStateService.ViewState>
-                                <Sequence DisplayName="prompt IA  Mensajes" sap:VirtualizedContainerService.HintSize="648,3414" sap2010:WorkflowViewState.IdRef="Sequence_190">
+                                <Sequence DisplayName="prompt IA  Mensajes" sap:VirtualizedContainerService.HintSize="630,4470" sap2010:WorkflowViewState.IdRef="Sequence_190">
                                   <sap:WorkflowViewStateService.ViewState>
                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                     </scg:Dictionary>
                                   </sap:WorkflowViewStateService.ViewState>
-                                  <ui:IfElseIfV2 Condition="[var_salidaFormato=&quot;txt&quot;]" DisplayName="Else If" sap:VirtualizedContainerService.HintSize="614,3354" sap2010:WorkflowViewState.IdRef="IfElseIfV2_8">
+                                  <ui:IfElseIfV2 Condition="[var_salidaFormato=&quot;txt&quot;]" DisplayName="Else If" sap:VirtualizedContainerService.HintSize="596,4410" sap2010:WorkflowViewState.IdRef="IfElseIfV2_8">
                                     <ui:IfElseIfV2.Else>
-                                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="612,2242.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_196">
+                                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="594,3064" sap2010:WorkflowViewState.IdRef="Sequence_196">
                                         <sap:WorkflowViewStateService.ViewState>
                                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                           </scg:Dictionary>
                                         </sap:WorkflowViewStateService.ViewState>
-                                        <If Condition="[var_salidaFormato=&quot;xlsx&quot;]" sap:VirtualizedContainerService.HintSize="578,2182.6666666666665" sap2010:WorkflowViewState.IdRef="If_8">
+                                        <If Condition="[var_salidaFormato=&quot;xlsx&quot;]" sap:VirtualizedContainerService.HintSize="560,3004" sap2010:WorkflowViewState.IdRef="If_8">
                                           <If.Then>
-                                            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="576,286.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_192">
+                                            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="558,404" sap2010:WorkflowViewState.IdRef="Sequence_192">
                                               <sap:WorkflowViewStateService.ViewState>
                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                 </scg:Dictionary>
                                               </sap:WorkflowViewStateService.ViewState>
-                                              <Assign sap:VirtualizedContainerService.HintSize="542,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_78">
+                                              <Assign sap:VirtualizedContainerService.HintSize="524,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_78">
                                                 <Assign.To>
                                                   <OutArgument x:TypeArguments="x:String">[var_TextoMensajeIA]</OutArgument>
                                                 </Assign.To>
@@ -1063,7 +1035,7 @@
                                                   <InArgument x:TypeArguments="x:String">[String.Empty]</InArgument>
                                                 </Assign.Value>
                                               </Assign>
-                                              <Assign sap:VirtualizedContainerService.HintSize="542,109.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_79">
+                                              <Assign sap:VirtualizedContainerService.HintSize="524,167.33333333333334" sap2010:WorkflowViewState.IdRef="Assign_79">
                                                 <Assign.To>
                                                   <OutArgument x:TypeArguments="x:String">[var_TextoMensajeIA]</OutArgument>
                                                 </Assign.To>
@@ -1075,7 +1047,7 @@
     "Normalizar los datos durante la conversión. " &amp;
 	"Ajusta la ortografía y ajusta los caracteres no deseadas." &amp;
 	"Deja los encabezados." &amp;
-    "Mantener solo el archivo llamado SALIDA_RESULTADO_CONVERSION.{1}",
+    "Manten un solo archivo descargable y dejalo en la primera linea  llamado SALIDA_RESULTADO_CONVERSION.{1}",
     var_DepurarCaracter, var_salidaFormato
 )]</InArgument>
                                                 </Assign.Value>
@@ -1083,29 +1055,37 @@
                                             </Sequence>
                                           </If.Then>
                                           <If.Else>
-                                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="576,1765.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_195">
+                                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="558,2469.3333333333335" sap2010:WorkflowViewState.IdRef="Sequence_195">
                                               <sap:WorkflowViewStateService.ViewState>
                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                 </scg:Dictionary>
                                               </sap:WorkflowViewStateService.ViewState>
-                                              <If Condition="[var_salidaFormato=&quot;csv&quot;]" sap:VirtualizedContainerService.HintSize="542,1705.3333333333333" sap2010:WorkflowViewState.IdRef="If_7">
+                                              <If Condition="[var_salidaFormato=&quot;csv&quot;]" sap:VirtualizedContainerService.HintSize="524,2409.3333333333335" sap2010:WorkflowViewState.IdRef="If_7">
                                                 <If.Then>
-                                                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="540,646.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_193">
+                                                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="522,998.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_193">
                                                     <sap:WorkflowViewStateService.ViewState>
                                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                       </scg:Dictionary>
                                                     </sap:WorkflowViewStateService.ViewState>
-                                                    <If Condition="[var_delimitarFormatoCSV=&quot;true&quot;]" sap:VirtualizedContainerService.HintSize="506,586.6666666666666" sap2010:WorkflowViewState.IdRef="If_13">
+                                                    <If Condition="[var_delimitarFormatoCSV=&quot;true&quot;]" sap:VirtualizedContainerService.HintSize="488,938.6666666666666" sap2010:WorkflowViewState.IdRef="If_13">
                                                       <If.Then>
-                                                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,169.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_207">
+                                                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,404" sap2010:WorkflowViewState.IdRef="Sequence_207">
                                                           <sap:WorkflowViewStateService.ViewState>
                                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                             </scg:Dictionary>
                                                           </sap:WorkflowViewStateService.ViewState>
-                                                          <Assign sap:VirtualizedContainerService.HintSize="434,109.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_89">
+                                                          <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_138">
+                                                            <Assign.To>
+                                                              <OutArgument x:TypeArguments="x:String">[var_TextoMensajeIA]</OutArgument>
+                                                            </Assign.To>
+                                                            <Assign.Value>
+                                                              <InArgument x:TypeArguments="x:String">[String.Empty]</InArgument>
+                                                            </Assign.Value>
+                                                          </Assign>
+                                                          <Assign sap:VirtualizedContainerService.HintSize="416,167.33333333333334" sap2010:WorkflowViewState.IdRef="Assign_89">
                                                             <Assign.To>
                                                               <OutArgument x:TypeArguments="x:String">[var_TextoMensajeIA]</OutArgument>
                                                             </Assign.To>
@@ -1117,7 +1097,7 @@
     "Normalizar los datos durante la conversión. " &amp;
 	"Guarda en UTF-8 con BOM ajusta ortografía, delimitar en pipe es el carácter de barra vertical |" &amp;
 	"Deja los encabezados." &amp;
-    "Mantener solo el archivo llamado SALIDA_RESULTADO_CONVERSION.{1}",
+    "Manten un solo archivo descargable y dejalo en la primera linea  llamado SALIDA_RESULTADO_CONVERSION.{1}",
     var_DepurarCaracter, var_salidaFormato
 )]</InArgument>
                                                             </Assign.Value>
@@ -1125,13 +1105,13 @@
                                                         </Sequence>
                                                       </If.Then>
                                                       <If.Else>
-                                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,286.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_208">
+                                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,404" sap2010:WorkflowViewState.IdRef="Sequence_208">
                                                           <sap:WorkflowViewStateService.ViewState>
                                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                             </scg:Dictionary>
                                                           </sap:WorkflowViewStateService.ViewState>
-                                                          <Assign sap:VirtualizedContainerService.HintSize="434,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_80">
+                                                          <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_80">
                                                             <Assign.To>
                                                               <OutArgument x:TypeArguments="x:String">[var_TextoMensajeIA]</OutArgument>
                                                             </Assign.To>
@@ -1139,7 +1119,7 @@
                                                               <InArgument x:TypeArguments="x:String">[String.Empty]</InArgument>
                                                             </Assign.Value>
                                                           </Assign>
-                                                          <Assign sap:VirtualizedContainerService.HintSize="434,109.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_81">
+                                                          <Assign sap:VirtualizedContainerService.HintSize="416,167.33333333333334" sap2010:WorkflowViewState.IdRef="Assign_81">
                                                             <Assign.To>
                                                               <OutArgument x:TypeArguments="x:String">[var_TextoMensajeIA]</OutArgument>
                                                             </Assign.To>
@@ -1151,7 +1131,7 @@
     "Normalizar los datos durante la conversión. " &amp;
 	"Ajusta la ortografía, Guarda en UTF-8 con BOM, y ajusta los caracteres no deseados." &amp;
 	"Deja los encabezados." &amp;
-    "Mantener solo el archivo llamado SALIDA_RESULTADO_CONVERSION.{1}",
+    "Manten un solo archivo descargable y dejalo en la primera linea llamado SALIDA_RESULTADO_CONVERSION.{1}",
     var_DepurarCaracter, var_salidaFormato
 )]</InArgument>
                                                             </Assign.Value>
@@ -1162,29 +1142,37 @@
                                                   </Sequence>
                                                 </If.Then>
                                                 <If.Else>
-                                                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="540,928" sap2010:WorkflowViewState.IdRef="Sequence_194">
+                                                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="522,1280" sap2010:WorkflowViewState.IdRef="Sequence_194">
                                                     <sap:WorkflowViewStateService.ViewState>
                                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                       </scg:Dictionary>
                                                     </sap:WorkflowViewStateService.ViewState>
-                                                    <If Condition="[var_salidaFormato=&quot;json&quot;]" sap:VirtualizedContainerService.HintSize="506,868" sap2010:WorkflowViewState.IdRef="If_10">
+                                                    <If Condition="[var_salidaFormato=&quot;json&quot;]" sap:VirtualizedContainerService.HintSize="488,1220" sap2010:WorkflowViewState.IdRef="If_10">
                                                       <If.Then>
-                                                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="504,646.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_200">
+                                                        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="486,998.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_200">
                                                           <sap:WorkflowViewStateService.ViewState>
                                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                             </scg:Dictionary>
                                                           </sap:WorkflowViewStateService.ViewState>
-                                                          <If Condition="[var_delimitarFormatoJSON=&quot;true&quot;]" sap:VirtualizedContainerService.HintSize="470,586.6666666666666" sap2010:WorkflowViewState.IdRef="If_14">
+                                                          <If Condition="[var_delimitarFormatoJSON=&quot;true&quot;]" sap:VirtualizedContainerService.HintSize="452,938.6666666666666" sap2010:WorkflowViewState.IdRef="If_14">
                                                             <If.Then>
-                                                              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,169.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_209">
+                                                              <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,404" sap2010:WorkflowViewState.IdRef="Sequence_209">
                                                                 <sap:WorkflowViewStateService.ViewState>
                                                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                   </scg:Dictionary>
                                                                 </sap:WorkflowViewStateService.ViewState>
-                                                                <Assign sap:VirtualizedContainerService.HintSize="434,109.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_90">
+                                                                <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_139">
+                                                                  <Assign.To>
+                                                                    <OutArgument x:TypeArguments="x:String">[var_TextoMensajeIA]</OutArgument>
+                                                                  </Assign.To>
+                                                                  <Assign.Value>
+                                                                    <InArgument x:TypeArguments="x:String">[String.Empty]</InArgument>
+                                                                  </Assign.Value>
+                                                                </Assign>
+                                                                <Assign sap:VirtualizedContainerService.HintSize="416,167.33333333333334" sap2010:WorkflowViewState.IdRef="Assign_90">
                                                                   <Assign.To>
                                                                     <OutArgument x:TypeArguments="x:String">[var_TextoMensajeIA]</OutArgument>
                                                                   </Assign.To>
@@ -1196,7 +1184,7 @@
     "Normalizar los datos durante la conversión. " &amp;
 	"Ajusta la ortografía, Ajusta el JSON que sea  plano con (array de objetos) y ajusta los caracteres no deseados." &amp;
 	"Deja los encabezados." &amp;
-    "Mantener solo el archivo llamado SALIDA_RESULTADO_CONVERSION.{1}",
+    "Manten un solo archivo descargable y dejalo en la primera linea llamado SALIDA_RESULTADO_CONVERSION.{1}",
     var_DepurarCaracter, var_salidaFormato
 )]</InArgument>
                                                                   </Assign.Value>
@@ -1204,13 +1192,13 @@
                                                               </Sequence>
                                                             </If.Then>
                                                             <If.Else>
-                                                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,286.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_210">
+                                                              <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,404" sap2010:WorkflowViewState.IdRef="Sequence_210">
                                                                 <sap:WorkflowViewStateService.ViewState>
                                                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                                   </scg:Dictionary>
                                                                 </sap:WorkflowViewStateService.ViewState>
-                                                                <Assign sap:VirtualizedContainerService.HintSize="434,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_82">
+                                                                <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_82">
                                                                   <Assign.To>
                                                                     <OutArgument x:TypeArguments="x:String">[var_TextoMensajeIA]</OutArgument>
                                                                   </Assign.To>
@@ -1218,7 +1206,7 @@
                                                                     <InArgument x:TypeArguments="x:String">[String.Empty]</InArgument>
                                                                   </Assign.Value>
                                                                 </Assign>
-                                                                <Assign sap:VirtualizedContainerService.HintSize="434,109.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_84">
+                                                                <Assign sap:VirtualizedContainerService.HintSize="416,167.33333333333334" sap2010:WorkflowViewState.IdRef="Assign_84">
                                                                   <Assign.To>
                                                                     <OutArgument x:TypeArguments="x:String">[var_TextoMensajeIA]</OutArgument>
                                                                   </Assign.To>
@@ -1230,7 +1218,7 @@
     "Normalizar los datos durante la conversión. " &amp;
 	"Ajusta la ortografía  y ajusta los caracteres no deseados." &amp;
 	"Deja los encabezados." &amp;
-    "Mantener solo el archivo llamado SALIDA_RESULTADO_CONVERSION.{1}",
+    "Manten un solo archivo descargable y dejalo en la primera linea llamado SALIDA_RESULTADO_CONVERSION.{1}",
     var_DepurarCaracter, var_salidaFormato
 )]</InArgument>
                                                                   </Assign.Value>
@@ -1241,7 +1229,7 @@
                                                         </Sequence>
                                                       </If.Then>
                                                       <If.Else>
-                                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="504,90.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_201">
+                                                        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="486,90.66666666666667" sap2010:WorkflowViewState.IdRef="Sequence_201">
                                                           <sap:WorkflowViewStateService.ViewState>
                                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1268,21 +1256,21 @@
                                       </scg:Dictionary>
                                     </sap:WorkflowViewStateService.ViewState>
                                     <ui:IfElseIfV2.Then>
-                                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="612,932.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_191">
+                                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="594,1167.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_191">
                                         <sap:WorkflowViewStateService.ViewState>
                                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                             <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                           </scg:Dictionary>
                                         </sap:WorkflowViewStateService.ViewState>
-                                        <If Condition="[var_delimitarFormatoTXT=&quot;true&quot;]" sap:VirtualizedContainerService.HintSize="578,872.6666666666666" sap2010:WorkflowViewState.IdRef="If_15">
+                                        <If Condition="[var_delimitarFormatoTXT=&quot;true&quot;]" sap:VirtualizedContainerService.HintSize="560,1107.3333333333333" sap2010:WorkflowViewState.IdRef="If_15">
                                           <If.Then>
-                                            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="468,455.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_211">
+                                            <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,572.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_211">
                                               <sap:WorkflowViewStateService.ViewState>
                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                 </scg:Dictionary>
                                               </sap:WorkflowViewStateService.ViewState>
-                                              <Assign sap:VirtualizedContainerService.HintSize="434,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_91">
+                                              <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_91">
                                                 <Assign.To>
                                                   <OutArgument x:TypeArguments="x:String">[var_TextoMensajeIA]</OutArgument>
                                                 </Assign.To>
@@ -1290,42 +1278,7 @@
                                                   <InArgument x:TypeArguments="x:String">[String.Empty]</InArgument>
                                                 </Assign.Value>
                                               </Assign>
-                                              <Assign sap:VirtualizedContainerService.HintSize="434,118.66666666666667" sap2010:WorkflowViewState.IdRef="Assign_92">
-                                                <Assign.To>
-                                                  <OutArgument x:TypeArguments="x:String">[var_TextoMensajeIA]</OutArgument>
-                                                </Assign.To>
-                                                <Assign.Value>
-                                                  <InArgument x:TypeArguments="x:String" xml:space="preserve">[String.Format(
-    "Realiza conversión de este archivo adjunto de formato {0} a {1}. " &amp;
-    "Extraer texto de documentos complejos. " &amp;
-    "Clasificar el tipo de archivo si no está claro. " &amp;
-    "Normalizar los datos durante la conversión. " &amp;
-	"Ajusta la ortografía, separa con ; y ajusta los caracteres no deseados." &amp;
-	"Deja los encabezados." &amp;
-    "Mantener solo el archivo llamado SALIDA_RESULTADO_CONVERSION.{1}",
-    var_DepurarCaracter, var_salidaFormato
-)]</InArgument>
-                                                </Assign.Value>
-                                              </Assign>
-                                              <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="434,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_37" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; -- &quot; &amp;&quot; Finalza con éxito&quot; + var_Modulo_Proceso8]" UseDefaultEncoding="False" />
-                                            </Sequence>
-                                          </If.Then>
-                                          <If.Else>
-                                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="468,286.6666666666667" sap2010:WorkflowViewState.IdRef="Sequence_212">
-                                              <sap:WorkflowViewStateService.ViewState>
-                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                </scg:Dictionary>
-                                              </sap:WorkflowViewStateService.ViewState>
-                                              <Assign sap:VirtualizedContainerService.HintSize="434,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_93">
-                                                <Assign.To>
-                                                  <OutArgument x:TypeArguments="x:String">[var_TextoMensajeIA]</OutArgument>
-                                                </Assign.To>
-                                                <Assign.Value>
-                                                  <InArgument x:TypeArguments="x:String">[String.Empty]</InArgument>
-                                                </Assign.Value>
-                                              </Assign>
-                                              <Assign sap:VirtualizedContainerService.HintSize="434,109.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_94">
+                                              <Assign DisplayName="Set Variable Value" sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_142">
                                                 <Assign.To>
                                                   <OutArgument x:TypeArguments="x:String">[var_TextoMensajeIA]</OutArgument>
                                                 </Assign.To>
@@ -1337,7 +1290,42 @@
     "Normalizar los datos durante la conversión. " &amp;
 	"Ajusta la ortografía, delimitar en pipe es el carácter de barra vertical | y ajusta los caracteres no deseados." &amp;
 	"Deja los encabezados." &amp;
-    "Mantener solo el archivo llamado SALIDA_RESULTADO_CONVERSION.{1}",
+    "Manten un solo archivo descargable y dejalo en la primera linea SALIDA_RESULTADO_CONVERSION.{1}",
+    var_DepurarCaracter, var_salidaFormato
+)]</InArgument>
+                                                </Assign.Value>
+                                              </Assign>
+                                              <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_37" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot;&lt;&quot; &amp;&quot; Finalza con éxito&quot;  &amp; &quot; &gt;&quot; &amp; var_Modulo_Proceso8]" UseDefaultEncoding="False" />
+                                            </Sequence>
+                                          </If.Then>
+                                          <If.Else>
+                                            <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,404" sap2010:WorkflowViewState.IdRef="Sequence_212">
+                                              <sap:WorkflowViewStateService.ViewState>
+                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                </scg:Dictionary>
+                                              </sap:WorkflowViewStateService.ViewState>
+                                              <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_93">
+                                                <Assign.To>
+                                                  <OutArgument x:TypeArguments="x:String">[var_TextoMensajeIA]</OutArgument>
+                                                </Assign.To>
+                                                <Assign.Value>
+                                                  <InArgument x:TypeArguments="x:String">[String.Empty]</InArgument>
+                                                </Assign.Value>
+                                              </Assign>
+                                              <Assign DisplayName="Set Variable Value" sap:VirtualizedContainerService.HintSize="416,167.33333333333334" sap2010:WorkflowViewState.IdRef="Assign_141">
+                                                <Assign.To>
+                                                  <OutArgument x:TypeArguments="x:String">[var_TextoMensajeIA]</OutArgument>
+                                                </Assign.To>
+                                                <Assign.Value>
+                                                  <InArgument x:TypeArguments="x:String" xml:space="preserve">[String.Format(
+    "Realiza conversión de este archivo adjunto de formato {0} a {1}. " &amp;
+    "Extraer texto de documentos complejos. " &amp;
+    "Clasificar el tipo de archivo si no está claro. " &amp;
+    "Normalizar los datos durante la conversión. " &amp;
+	"Ajusta la ortografía, separa con ; y ajusta los caracteres no deseados." &amp;
+	"Deja los encabezados." &amp;
+    "Manten un solo archivo descargable y dejalo en la primera linea  llamado SALIDA_RESULTADO_CONVERSION.{1}",
     var_DepurarCaracter, var_salidaFormato
 )]</InArgument>
                                                 </Assign.Value>
@@ -1350,34 +1338,34 @@
                                   </ui:IfElseIfV2>
                                 </Sequence>
                                 <FlowStep.Next>
-                                  <FlowStep x:Name="__ReferenceID5" sap2010:WorkflowViewState.IdRef="FlowStep_1">
+                                  <FlowStep x:Name="__ReferenceID3" sap2010:WorkflowViewState.IdRef="FlowStep_1">
                                     <sap:WorkflowViewStateService.ViewState>
                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                        <av:Point x:Key="ShapeLocation">385,835</av:Point>
+                                        <av:Point x:Key="ShapeLocation">385,855</av:Point>
                                         <av:Size x:Key="ShapeSize">110,70</av:Size>
-                                        <av:PointCollection x:Key="ConnectorLocation">440,905 440,935</av:PointCollection>
+                                        <av:PointCollection x:Key="ConnectorLocation">440,925 440,945</av:PointCollection>
                                       </scg:Dictionary>
                                     </sap:WorkflowViewStateService.ViewState>
-                                    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="logica ChatGPT5" HealingAgentBehavior="RecommendationOnly" sap:VirtualizedContainerService.HintSize="554,3549.333333333334" sap2010:WorkflowViewState.IdRef="NApplicationCard_9" InteractionMode="DebuggerApi" ScopeGuid="630ef48a-a083-402a-9abf-9b652bad824d" Version="V2" WebDriverMode="Disabled">
+                                    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="lógica ChatGPT5" HealingAgentBehavior="RecommendationOnly" sap:VirtualizedContainerService.HintSize="554,3734" sap2010:WorkflowViewState.IdRef="NApplicationCard_9" InteractionMode="DebuggerApi" ScopeGuid="630ef48a-a083-402a-9abf-9b652bad824d" Version="V2" WebDriverMode="Disabled">
                                       <uix:NApplicationCard.Body>
                                         <ActivityAction x:TypeArguments="x:Object">
                                           <ActivityAction.Argument>
                                             <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                                           </ActivityAction.Argument>
-                                          <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="520,3330" sap2010:WorkflowViewState.IdRef="Sequence_71">
+                                          <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="520,3514.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_71">
                                             <sap:WorkflowViewStateService.ViewState>
                                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                               </scg:Dictionary>
                                             </sap:WorkflowViewStateService.ViewState>
-                                            <Sequence DisplayName="chatGPT5" sap:VirtualizedContainerService.HintSize="486,3267.3333333333335" sap2010:WorkflowViewState.IdRef="Sequence_72">
+                                            <Sequence DisplayName="chatGPT5" sap:VirtualizedContainerService.HintSize="486,3452" sap2010:WorkflowViewState.IdRef="Sequence_72">
                                               <sap:WorkflowViewStateService.ViewState>
                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                 </scg:Dictionary>
                                               </sap:WorkflowViewStateService.ViewState>
-                                              <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_18" />
-                                              <uix:NInjectJsScript DisplayName="Mensaje" sap:VirtualizedContainerService.HintSize="452,192" sap2010:WorkflowViewState.IdRef="NInjectJsScript_17" InputParameter="[var_TextoMensajeIA]" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" ScriptCode="[var_rutaJavascriptMensaje]" Version="V5">
+                                              <Delay Duration="00:00:07" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_18" />
+                                              <uix:NInjectJsScript DisplayName="Mensaje" sap:VirtualizedContainerService.HintSize="452,196" sap2010:WorkflowViewState.IdRef="NInjectJsScript_17" InputParameter="[var_TextoMensajeIA]" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" ScriptCode="[var_rutaJavascriptMensaje]" Version="V5">
                                                 <uix:NInjectJsScript.ScriptOutput>
                                                   <OutArgument x:TypeArguments="x:String">[var_SalidaJavaScriptMensaje]</OutArgument>
                                                 </uix:NInjectJsScript.ScriptOutput>
@@ -1439,21 +1427,29 @@
                                                   </uix:VerifyExecutionOptions>
                                                 </uix:NKeyboardShortcuts.VerifyOptions>
                                               </uix:NKeyboardShortcuts>
-                                              <Delay Duration="00:00:28" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_16" />
-                                              <uix:NInjectJsScript InputParameter="{x:Null}" DisplayName="click Print formato" sap:VirtualizedContainerService.HintSize="452,192" sap2010:WorkflowViewState.IdRef="NInjectJsScript_39" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" ScriptCode="function() {&#xA;try {&#xA;     let elemento= document.getElementsByClassName('cursor-pointer')[3];&#xA;&#x9;  if (elemento) {&#xA;  &#x9;&#x9;elemento.click(); &#xA;&#x9;&#x9;} else {&#xA;  &#x9;&#x9;alert('El elemento NO existe');&#xA;&#x9;&#x9;}&#xA;    } catch (error) {&#xA;         return false;&#xA;    } finally {&#xA;        return true;&#xA;    }&#xA;};" Version="V5">
+                                              <Delay Duration="00:05:00" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_16" />
+                                              <uix:NInjectJsScript InputParameter="{x:Null}" DisplayName="click Print formato" sap:VirtualizedContainerService.HintSize="452,196" sap2010:WorkflowViewState.IdRef="NInjectJsScript_58" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" ScriptCode="function() {&#xA;try {&#xA;     let elemento= document.getElementsByClassName('cursor-pointer')[3];&#xA;&#x9;  if (elemento) {&#xA;  &#x9;&#x9;elemento.click(); &#xA;&#x9;&#x9;} else {&#xA;  &#x9;&#x9;alert('El elemento NO existe');&#xA;&#x9;&#x9;}&#xA;    } catch (error) {&#xA;         return false;&#xA;    } finally {&#xA;        return true;&#xA;    }&#xA;};" Version="V5">
                                                 <uix:NInjectJsScript.ScriptOutput>
                                                   <OutArgument x:TypeArguments="x:String">[var_buscarElementPrint]</OutArgument>
                                                 </uix:NInjectJsScript.ScriptOutput>
                                               </uix:NInjectJsScript>
-                                              <If Condition="[var_buscarElementPrint=&quot;true&quot;.ToString]" sap:VirtualizedContainerService.HintSize="452,1243.3333333333333" sap2010:WorkflowViewState.IdRef="If_4">
+                                              <If Condition="[var_buscarElementPrint=&quot;true&quot;.ToString]" sap:VirtualizedContainerService.HintSize="452,1420" sap2010:WorkflowViewState.IdRef="If_4">
                                                 <If.Then>
-                                                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,766.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_95">
+                                                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,943.3333333333334" sap2010:WorkflowViewState.IdRef="Sequence_95">
                                                     <sap:WorkflowViewStateService.ViewState>
                                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                       </scg:Dictionary>
                                                     </sap:WorkflowViewStateService.ViewState>
-                                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" ClipboardMode="Never" DisplayName="Escribir ruta Ouput" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,254.66666666666666" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="HardwareEvents" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Text="[var_ruta_Output +&quot;SALIDA_RESULTADO_CONVERSION.&quot;+var_salidaFormato + &quot;[k(Enter)][k(Enter)][k(Enter)]&quot;]" Version="V5">
+                                                    <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_136">
+                                                      <Assign.To>
+                                                        <OutArgument x:TypeArguments="x:String">[var_horaReplace]</OutArgument>
+                                                      </Assign.To>
+                                                      <Assign.Value>
+                                                        <InArgument x:TypeArguments="x:String">[var_horaInicio.Replace(":", "_")]</InArgument>
+                                                      </Assign.Value>
+                                                    </Assign>
+                                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" ClipboardMode="Never" DisplayName="Escribir ruta Ouput" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,254.66666666666666" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="HardwareEvents" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Text="[var_ruta_Output +&quot;SALIDA_&quot;+ var_DepurarCaracter+ &quot;_&quot;+var_salidaFormato +&quot;_&quot;+&quot;_CONVERSION.&quot;+var_salidaFormato + &quot;[k(Enter)][k(Enter)][k(Enter)]&quot;]" Version="V5">
                                                       <uix:NTypeInto.Target>
                                                         <uix:TargetAnchorable BrowserURL="chatgpt.com/c/68d3446e-e680-832a-a17b-513a4c8da45f" CVScreenId="d49bf84a-8e94-4fff-8c00-d35b1232a62e" CvElementArea="198, 535, 739, 36" CvType="InputBox" DesignTimeRectangle="202, 541, 710, 27" DesignTimeScaleFactor="1.5" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Panel del explorador' cls='DirectUIHWND' /&gt;&lt;wnd aaname='Nombre de archivo:' cls='ComboBox' /&gt;&lt;wnd ctrlid='1001' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Panel del explorador' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd aaname='Nombre de archivo:' cls='ComboBox' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd ctrlid='1001' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;" Guid="284ce515-4c92-424c-8802-0d526d98b472" InformativeScreenshot="9a44b4964a4add93375d49a8b3f60958.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Guardar como' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6">
                                                           <uix:TargetAnchorable.Anchors>
@@ -1469,7 +1465,7 @@
                                                     </uix:NTypeInto>
                                                     <Delay Duration="00:00:10" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_19" />
                                                     <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="416,168.66666666666666" sap2010:WorkflowViewState.IdRef="KillProcess_3" ProcessName="chrome" />
-                                                    <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_19" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; -- &quot; &amp;&quot; Finalza con éxito&quot; + var_Modulo_Proceso10]" UseDefaultEncoding="False" />
+                                                    <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_19" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt; &quot; &amp;&quot; Finalza con éxito&quot; &amp; &quot; &gt;&quot; &amp;  var_Modulo_Proceso10]" UseDefaultEncoding="False" />
                                                   </Sequence>
                                                 </If.Then>
                                                 <If.Else>
@@ -1480,7 +1476,7 @@
                                                       </scg:Dictionary>
                                                     </sap:WorkflowViewStateService.ViewState>
                                                     <TerminateWorkflow DisplayName="Terminate Workflow" Exception="[New Exception(&quot;Proceso abortado por validación&quot;)]" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_10" Reason="Falla JavaScript en buscar Objeto click descargar formato" />
-                                                    <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_20" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; -- &quot; &amp;&quot; Error no encuentra objeto JavaScript&quot; + var_Modulo_Proceso10]" UseDefaultEncoding="False" />
+                                                    <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_20" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt;&quot; &amp;&quot; Error no encuentra objeto JavaScript&quot; &amp; &quot; &gt; &quot; &amp; var_Modulo_Proceso10]" UseDefaultEncoding="False" />
                                                   </Sequence>
                                                 </If.Else>
                                               </If>
@@ -1498,125 +1494,205 @@
                                       </sap:WorkflowViewStateService.ViewState>
                                     </uix:NApplicationCard>
                                     <FlowStep.Next>
-                                      <FlowStep x:Name="__ReferenceID6" sap2010:WorkflowViewState.IdRef="FlowStep_1">
+                                      <FlowStep x:Name="__ReferenceID12" sap2010:WorkflowViewState.IdRef="FlowStep_1">
                                         <sap:WorkflowViewStateService.ViewState>
                                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                            <av:Point x:Key="ShapeLocation">385,935</av:Point>
+                                            <av:Point x:Key="ShapeLocation">385,945</av:Point>
                                             <av:Size x:Key="ShapeSize">110,70</av:Size>
-                                            <av:PointCollection x:Key="ConnectorLocation">440,1005 440,1045</av:PointCollection>
+                                            <av:PointCollection x:Key="ConnectorLocation">440,1015 440,1050</av:PointCollection>
                                           </scg:Dictionary>
                                         </sap:WorkflowViewStateService.ViewState>
-                                        <Sequence DisplayName="Envio Correo Usuario Final" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_106">
+                                        <Sequence DisplayName="contador+1" sap:VirtualizedContainerService.HintSize="450.00000000000006,227.33333333333337" sap2010:WorkflowViewState.IdRef="Sequence_321">
                                           <sap:WorkflowViewStateService.ViewState>
                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
                                             </scg:Dictionary>
                                           </sap:WorkflowViewStateService.ViewState>
-                                          <Assign sap:VirtualizedContainerService.HintSize="434,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_50">
+                                          <Assign sap:VirtualizedContainerService.HintSize="416,167.33333333333334" sap2010:WorkflowViewState.IdRef="Assign_137">
                                             <Assign.To>
-                                              <OutArgument x:TypeArguments="x:String">[var_emailPara]</OutArgument>
+                                              <OutArgument x:TypeArguments="x:Int32">[var_Contador]</OutArgument>
                                             </Assign.To>
                                             <Assign.Value>
-                                              <InArgument x:TypeArguments="x:String">[String.Join(";", var_correosPara)]</InArgument>
+                                              <InArgument x:TypeArguments="x:Int32">[var_Contador +1]</InArgument>
                                             </Assign.Value>
                                           </Assign>
-                                          <Assign sap:VirtualizedContainerService.HintSize="434,117.33333333333333" sap2010:WorkflowViewState.IdRef="Assign_51">
-                                            <Assign.To>
-                                              <OutArgument x:TypeArguments="x:String">[var_emailCC]</OutArgument>
-                                            </Assign.To>
-                                            <Assign.Value>
-                                              <InArgument x:TypeArguments="x:String">[String.Join(";", var_correoCC)]</InArgument>
-                                            </Assign.Value>
-                                          </Assign>
-                                          <Assign sap:VirtualizedContainerService.HintSize="434,118.66666666666667" sap2010:WorkflowViewState.IdRef="Assign_52">
-                                            <Assign.To>
-                                              <OutArgument x:TypeArguments="x:String">[var_bodyCorreo]</OutArgument>
-                                            </Assign.To>
-                                            <Assign.Value>
-                                              <InArgument x:TypeArguments="x:String" xml:space="preserve">[String.Format(
-	"Hola soy ROBOTFormat, ." &amp;  vbCrLf &amp; vbCrLf &amp;
-     "Quiero informarte que el proceso automático de conversión de archivos {0} a {1} se ha ejecutado correctamente. " &amp; vbCrLf &amp;  vbCrLf &amp;
-    "-Fecha inicio ejecución:{4}. " &amp; vbCrLf &amp;
-	 "-Archivo origen:{2}.{0}. " &amp; vbCrLf &amp;
-   "-Archivo convertido: SALIDA_RESULTADO_CONVERSION.{1}. " &amp; vbCrLf &amp;
-    "-Fecha fin ejecución:{3}."&amp; vbCrLf &amp; vbCrLf &amp;
-	"¡Gracias vuelve pronto!.",
-     var_DepurarCaracter,  var_salidaFormato, var_nombre_Archivo,Now.ToString("dd/MM/yyyy HH:mm:ss"),var_horaInicio
-)]</InArgument>
-                                            </Assign.Value>
-                                          </Assign>
-                                          <ui:SendOutlookMail Account="{x:Null}" Bcc="{x:Null}" ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" TimeoutMS="{x:Null}" UseRichTextEditor="{x:Null}" Body="[var_bodyCorreo]" Cc="[var_emailCC]" ConnectionMode="LegacyConfiguration" DisplayName="Send Outlook Desktop Mail Message" sap:VirtualizedContainerService.HintSize="434,229.33333333333334" sap2010:WorkflowViewState.IdRef="SendOutlookMail_4" Importance="Normal" IsBodyHtml="False" IsDraft="False" Sensitivity="Normal" Subject="[var_rutaAsuntoCorreo]" To="[var_emailPara]" UseISConnection="False">
-                                            <ui:SendOutlookMail.ConnectionDetailsBackupSlot>
-                                              <usau:BackupSlot x:TypeArguments="umae:ConnectionDetails" StoredValue="{x:Null}">
-                                                <usau:BackupSlot.BackupValues>
-                                                  <scg:Dictionary x:TypeArguments="umae:ConnectionDetails, scg:List(x:Object)" />
-                                                </usau:BackupSlot.BackupValues>
-                                              </usau:BackupSlot>
-                                            </ui:SendOutlookMail.ConnectionDetailsBackupSlot>
-                                            <ui:SendOutlookMail.Files>
-                                              <scg:List x:TypeArguments="InArgument(x:String)" Capacity="4">
-                                                <InArgument x:TypeArguments="x:String">[var_ruta_Output +"SALIDA_RESULTADO_CONVERSION."+var_salidaFormato]</InArgument>
-                                              </scg:List>
-                                            </ui:SendOutlookMail.Files>
-                                          </ui:SendOutlookMail>
-                                          <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="434,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_21" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; -- &quot; &amp;&quot; Envio de correo con éxito&quot; + var_Modulo_Proceso11]" UseDefaultEncoding="False" />
                                         </Sequence>
                                         <FlowStep.Next>
-                                          <FlowStep x:Name="__ReferenceID10" sap2010:WorkflowViewState.IdRef="FlowStep_4">
+                                          <FlowDecision x:Name="__ReferenceID8" Condition="[var_cantidadArchivoInput=var_Contador]" DisplayName="¿Fin proceso?" sap:VirtualizedContainerService.HintSize="60,60" sap2010:WorkflowViewState.IdRef="FlowDecision_11">
                                             <sap:WorkflowViewStateService.ViewState>
                                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                <av:Point x:Key="ShapeLocation">385,1045</av:Point>
-                                                <av:Size x:Key="ShapeSize">110,70</av:Size>
+                                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                <av:Point x:Key="ShapeLocation">410,1050</av:Point>
+                                                <av:Size x:Key="ShapeSize">60,60</av:Size>
+                                                <av:PointCollection x:Key="TrueConnector">440,1110 440,1155</av:PointCollection>
+                                                <av:PointCollection x:Key="FalseConnector">410,1080 380,1080 380,220 385,220</av:PointCollection>
                                               </scg:Dictionary>
                                             </sap:WorkflowViewStateService.ViewState>
-                                            <Sequence DisplayName="Limpiar ruta input/ouput" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_150">
-                                              <sap:WorkflowViewStateService.ViewState>
-                                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                </scg:Dictionary>
-                                              </sap:WorkflowViewStateService.ViewState>
-                                              <Delay Duration="00:00:03" sap:VirtualizedContainerService.HintSize="534.6666666666666,124" sap2010:WorkflowViewState.IdRef="Delay_20" />
-                                              <ParallelForEach x:TypeArguments="x:String" DisplayName="Parallel For Each" sap:VirtualizedContainerService.HintSize="534.6666666666666,350.6666666666667" sap2010:WorkflowViewState.IdRef="ParallelForEach`1_6" Values="[Directory.GetFiles( &quot;./input&quot;)]">
-                                                <ActivityAction x:TypeArguments="x:String">
-                                                  <ActivityAction.Argument>
-                                                    <DelegateInArgument x:TypeArguments="x:String" Name="item" />
-                                                  </ActivityAction.Argument>
-                                                  <Sequence sap:VirtualizedContainerService.HintSize="450,164.66666666666666" sap2010:WorkflowViewState.IdRef="Sequence_151">
-                                                    <sap:WorkflowViewStateService.ViewState>
-                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                      </scg:Dictionary>
-                                                    </sap:WorkflowViewStateService.ViewState>
-                                                    <ui:DeleteFileX DisplayName="Delete File" sap:VirtualizedContainerService.HintSize="416,104.66666666666667" sap2010:WorkflowViewState.IdRef="DeleteFileX_9" Path="[item]" />
-                                                  </Sequence>
-                                                </ActivityAction>
-                                              </ParallelForEach>
-                                              <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="534.6666666666666,168.66666666666666" sap2010:WorkflowViewState.IdRef="AppendLine_26" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; -- &quot; &amp;&quot; Finalza con éxito&quot; + var_Modulo_Proceso12]" UseDefaultEncoding="False" />
-                                              <Sequence DisplayName="Limpiar ruta Ouput" sap:VirtualizedContainerService.HintSize="534.6666666666666,592.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_154">
+                                            <FlowDecision.True>
+                                              <FlowStep x:Name="__ReferenceID10" sap2010:WorkflowViewState.IdRef="FlowStep_5">
                                                 <sap:WorkflowViewStateService.ViewState>
                                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    <av:Point x:Key="ShapeLocation">385,1155</av:Point>
+                                                    <av:Size x:Key="ShapeSize">110,70</av:Size>
+                                                    <av:PointCollection x:Key="ConnectorLocation">440,1225 440,1255</av:PointCollection>
                                                   </scg:Dictionary>
                                                 </sap:WorkflowViewStateService.ViewState>
-                                                <ParallelForEach x:TypeArguments="x:String" DisplayName="Parallel For Each" sap:VirtualizedContainerService.HintSize="500.6666666666667,350.6666666666667" sap2010:WorkflowViewState.IdRef="ParallelForEach`1_8" Values="[Directory.GetFiles( &quot;./output&quot;)]">
-                                                  <ActivityAction x:TypeArguments="x:String">
-                                                    <ActivityAction.Argument>
-                                                      <DelegateInArgument x:TypeArguments="x:String" Name="item" />
-                                                    </ActivityAction.Argument>
-                                                    <Sequence sap:VirtualizedContainerService.HintSize="450,164.66666666666666" sap2010:WorkflowViewState.IdRef="Sequence_155">
+                                                <Sequence DisplayName="Envio Correo Usuario Final" sap:VirtualizedContainerService.HintSize="450.00000000000006,1986" sap2010:WorkflowViewState.IdRef="Sequence_216">
+                                                  <sap:WorkflowViewStateService.ViewState>
+                                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                    </scg:Dictionary>
+                                                  </sap:WorkflowViewStateService.ViewState>
+                                                  <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_127">
+                                                    <Assign.To>
+                                                      <OutArgument x:TypeArguments="x:String">[var_horaFin]</OutArgument>
+                                                    </Assign.To>
+                                                    <Assign.Value>
+                                                      <InArgument x:TypeArguments="x:String">[Now.ToString("HH:mm:ss")]</InArgument>
+                                                    </Assign.Value>
+                                                  </Assign>
+                                                  <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_96">
+                                                    <Assign.To>
+                                                      <OutArgument x:TypeArguments="x:String">[var_emailPara]</OutArgument>
+                                                    </Assign.To>
+                                                    <Assign.Value>
+                                                      <InArgument x:TypeArguments="x:String">[String.Join(";", var_correosPara)]</InArgument>
+                                                    </Assign.Value>
+                                                  </Assign>
+                                                  <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_97">
+                                                    <Assign.To>
+                                                      <OutArgument x:TypeArguments="x:String">[var_emailCC]</OutArgument>
+                                                    </Assign.To>
+                                                    <Assign.Value>
+                                                      <InArgument x:TypeArguments="x:String">[String.Join(";", var_correoCC)]</InArgument>
+                                                    </Assign.Value>
+                                                  </Assign>
+                                                  <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_125">
+                                                    <Assign.To>
+                                                      <OutArgument x:TypeArguments="s:String[]">[var_rutaArchivosSalida]</OutArgument>
+                                                    </Assign.To>
+                                                    <Assign.Value>
+                                                      <InArgument x:TypeArguments="s:String[]">[Directory.GetFiles( var_ruta_Output)]</InArgument>
+                                                    </Assign.Value>
+                                                  </Assign>
+                                                  <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_132">
+                                                    <Assign.To>
+                                                      <OutArgument x:TypeArguments="x:String">[var_ruta_ArchivoAdjuntoOuput]</OutArgument>
+                                                    </Assign.To>
+                                                    <Assign.Value>
+                                                      <InArgument x:TypeArguments="x:String">[String.Join(", ", var_rutaArchivosSalida)]</InArgument>
+                                                    </Assign.Value>
+                                                  </Assign>
+                                                  <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_130">
+                                                    <Assign.To>
+                                                      <OutArgument x:TypeArguments="s:String[]">[var_rutaArchivosEntrada]</OutArgument>
+                                                    </Assign.To>
+                                                    <Assign.Value>
+                                                      <InArgument x:TypeArguments="s:String[]">[Directory.GetFiles( "./input")]</InArgument>
+                                                    </Assign.Value>
+                                                  </Assign>
+                                                  <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_133">
+                                                    <Assign.To>
+                                                      <OutArgument x:TypeArguments="x:String">[var_rutaArchivoAdjuntoInput]</OutArgument>
+                                                    </Assign.To>
+                                                    <Assign.Value>
+                                                      <InArgument x:TypeArguments="x:String" xml:space="preserve">[String.Join(",",  var_rutaArchivosEntrada)]</InArgument>
+                                                    </Assign.Value>
+                                                  </Assign>
+                                                  <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_98">
+                                                    <Assign.To>
+                                                      <OutArgument x:TypeArguments="x:String">[var_bodyCorreo]</OutArgument>
+                                                    </Assign.To>
+                                                    <Assign.Value>
+                                                      <InArgument x:TypeArguments="x:String" xml:space="preserve">[String.Format(
+	"Hola soy ROBOTFormat, ." &amp;  vbCrLf &amp; vbCrLf &amp;
+     "Quiero informarte que el proceso automático de conversión de archivos se ha ejecutado correctamente. " &amp; vbCrLf &amp;  vbCrLf &amp;
+	 "-Fecha inicio ejecución:{0}. " &amp; vbCrLf &amp;
+    "-Fecha fin ejecución:{1}."&amp; vbCrLf &amp; vbCrLf &amp;
+	"¡Gracias vuelve pronto!.",
+     var_horaInicio,var_horaFin
+)]</InArgument>
+                                                    </Assign.Value>
+                                                  </Assign>
+                                                  <Delay Duration="00:00:10" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_24" />
+                                                  <ui:SendOutlookMail Account="{x:Null}" Bcc="{x:Null}" ContinueOnError="{x:Null}" MailMessage="{x:Null}" ReplyTo="{x:Null}" TimeoutMS="{x:Null}" UseRichTextEditor="{x:Null}" AttachmentsCollection="[var_rutaArchivosSalida]" Body="[var_bodyCorreo]" Cc="[var_emailCC]" ConnectionMode="LegacyConfiguration" DisplayName="Send Outlook Desktop Mail Message" sap:VirtualizedContainerService.HintSize="416,229.33333333333334" sap2010:WorkflowViewState.IdRef="SendOutlookMail_5" Importance="Normal" IsBodyHtml="False" IsDraft="False" Sensitivity="Normal" Subject="[var_rutaAsuntoCorreo]" To="[var_emailPara]" UseISConnection="False">
+                                                    <ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+                                                      <usau:BackupSlot x:TypeArguments="umae:ConnectionDetails" StoredValue="{x:Null}">
+                                                        <usau:BackupSlot.BackupValues>
+                                                          <scg:Dictionary x:TypeArguments="umae:ConnectionDetails, scg:List(x:Object)" />
+                                                        </usau:BackupSlot.BackupValues>
+                                                      </usau:BackupSlot>
+                                                    </ui:SendOutlookMail.ConnectionDetailsBackupSlot>
+                                                    <ui:SendOutlookMail.Files>
+                                                      <scg:List x:TypeArguments="InArgument(x:String)" Capacity="0" />
+                                                    </ui:SendOutlookMail.Files>
+                                                  </ui:SendOutlookMail>
+                                                  <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_40" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt; &quot; &amp;&quot; Envio de correo con éxito&quot; &amp; &quot; &gt; &quot; &amp; var_Modulo_Proceso11]" UseDefaultEncoding="False" />
+                                                </Sequence>
+                                                <FlowStep.Next>
+                                                  <FlowStep x:Name="__ReferenceID13" sap2010:WorkflowViewState.IdRef="FlowStep_1">
+                                                    <sap:WorkflowViewStateService.ViewState>
+                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                        <av:Point x:Key="ShapeLocation">385,1255</av:Point>
+                                                        <av:Size x:Key="ShapeSize">110,70</av:Size>
+                                                        <av:PointCollection x:Key="ConnectorLocation">440,1325 440,1355</av:PointCollection>
+                                                      </scg:Dictionary>
+                                                    </sap:WorkflowViewStateService.ViewState>
+                                                    <Sequence DisplayName="Limpiar ruta input/ouput" sap:VirtualizedContainerService.HintSize="450.00000000000006,1172" sap2010:WorkflowViewState.IdRef="Sequence_326">
                                                       <sap:WorkflowViewStateService.ViewState>
                                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                         </scg:Dictionary>
                                                       </sap:WorkflowViewStateService.ViewState>
-                                                      <ui:DeleteFileX DisplayName="Delete File" sap:VirtualizedContainerService.HintSize="416,104.66666666666667" sap2010:WorkflowViewState.IdRef="DeleteFileX_11" Path="[item]" />
+                                                      <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="416,168.66666666666666" sap2010:WorkflowViewState.IdRef="KillProcess_6" ProcessName="excel" />
+                                                      <Delay Duration="00:00:10" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_32" />
+                                                      <ParallelForEach x:TypeArguments="x:String" DisplayName="Parallel For Each" sap:VirtualizedContainerService.HintSize="416,268" sap2010:WorkflowViewState.IdRef="ParallelForEach`1_20" Values="[Directory.GetFiles(var_ruta_Input)]">
+                                                        <ActivityAction x:TypeArguments="x:String">
+                                                          <ActivityAction.Argument>
+                                                            <DelegateInArgument x:TypeArguments="x:String" Name="item" />
+                                                          </ActivityAction.Argument>
+                                                          <ui:DeleteFileX DisplayName="Delete File" sap:VirtualizedContainerService.HintSize="334,82" sap2010:WorkflowViewState.IdRef="DeleteFileX_25" Path="[item]" />
+                                                        </ActivityAction>
+                                                      </ParallelForEach>
+                                                      <Delay Duration="00:00:10" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_33" />
+                                                      <ParallelForEach x:TypeArguments="x:String" DisplayName="Parallel For Each" sap:VirtualizedContainerService.HintSize="416,268" sap2010:WorkflowViewState.IdRef="ParallelForEach`1_21" Values="[Directory.GetFiles(var_ruta_Output)]">
+                                                        <ActivityAction x:TypeArguments="x:String">
+                                                          <ActivityAction.Argument>
+                                                            <DelegateInArgument x:TypeArguments="x:String" Name="item" />
+                                                          </ActivityAction.Argument>
+                                                          <ui:DeleteFileX DisplayName="Delete File" sap:VirtualizedContainerService.HintSize="334,82" sap2010:WorkflowViewState.IdRef="DeleteFileX_26" Path="[item]" />
+                                                        </ActivityAction>
+                                                      </ParallelForEach>
+                                                      <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_70" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt; &quot; &amp;&quot; Finalza con éxito&quot; &amp; &quot; &gt; &quot; &amp; var_Modulo_Proceso12]" UseDefaultEncoding="False" />
                                                     </Sequence>
-                                                  </ActivityAction>
-                                                </ParallelForEach>
-                                                <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="500.6666666666667,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_27" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; -- &quot; &amp;&quot; Finalza con éxito&quot; + var_Modulo_Proceso9]" UseDefaultEncoding="False" />
-                                              </Sequence>
-                                            </Sequence>
-                                          </FlowStep>
+                                                    <FlowStep.Next>
+                                                      <FlowStep x:Name="__ReferenceID9" sap2010:WorkflowViewState.IdRef="FlowStep_2">
+                                                        <sap:WorkflowViewStateService.ViewState>
+                                                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                            <av:Point x:Key="ShapeLocation">385,1355</av:Point>
+                                                            <av:Size x:Key="ShapeSize">110,70</av:Size>
+                                                          </scg:Dictionary>
+                                                        </sap:WorkflowViewStateService.ViewState>
+                                                        <Sequence DisplayName="Fin proceso" sap:VirtualizedContainerService.HintSize="450.00000000000006,338" sap2010:WorkflowViewState.IdRef="Sequence_213">
+                                                          <sap:WorkflowViewStateService.ViewState>
+                                                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                                            </scg:Dictionary>
+                                                          </sap:WorkflowViewStateService.ViewState>
+                                                          <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:05" Buttons="Ok" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="416,118.66666666666667" sap2010:WorkflowViewState.IdRef="MessageBox_19" Text="[var_MensajefinProceso]" />
+                                                          <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_71" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt; &quot; &amp;&quot; Finalza con éxito&quot; &amp; &quot; &gt; &quot; &amp; var_Modulo_Proceso13]" UseDefaultEncoding="False" />
+                                                        </Sequence>
+                                                      </FlowStep>
+                                                    </FlowStep.Next>
+                                                  </FlowStep>
+                                                </FlowStep.Next>
+                                              </FlowStep>
+                                            </FlowDecision.True>
+                                            <FlowDecision.False>
+                                              <x:Reference>__ReferenceID1</x:Reference>
+                                            </FlowDecision.False>
+                                          </FlowDecision>
                                         </FlowStep.Next>
                                       </FlowStep>
                                     </FlowStep.Next>
@@ -1635,7 +1711,41 @@
           </FlowStep>
         </FlowStep.Next>
       </FlowStep>
-      <x:Reference>__ReferenceID1</x:Reference>
+      <FlowStep x:Name="__ReferenceID14" sap2010:WorkflowViewState.IdRef="FlowStep_2">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <av:Point x:Key="ShapeLocation">385,85</av:Point>
+            <av:Size x:Key="ShapeSize">110,70</av:Size>
+            <av:PointCollection x:Key="ConnectorLocation">440,155 440,185</av:PointCollection>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <Sequence DisplayName="Leer properties" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_30">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_140">
+            <Assign.To>
+              <OutArgument x:TypeArguments="x:Int32">[var_contador]</OutArgument>
+            </Assign.To>
+            <Assign.Value>
+              <InArgument x:TypeArguments="x:Int32">0</InArgument>
+            </Assign.Value>
+          </Assign>
+          <ui:ReadTextFile File="{x:Null}" Content="[var_ContenidoArchivo]" DisplayName="Leer properties" FileName="./iarpa-config.properties" sap:VirtualizedContainerService.HintSize="416,114.66666666666667" sap2010:WorkflowViewState.IdRef="ReadTextFile_3">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+          </ui:ReadTextFile>
+        </Sequence>
+        <FlowStep.Next>
+          <x:Reference>__ReferenceID1</x:Reference>
+        </FlowStep.Next>
+      </FlowStep>
+      <x:Reference>__ReferenceID0</x:Reference>
       <x:Reference>__ReferenceID2</x:Reference>
       <x:Reference>__ReferenceID3</x:Reference>
       <x:Reference>__ReferenceID4</x:Reference>
@@ -1646,6 +1756,8 @@
       <x:Reference>__ReferenceID9</x:Reference>
       <x:Reference>__ReferenceID10</x:Reference>
       <x:Reference>__ReferenceID11</x:Reference>
+      <x:Reference>__ReferenceID12</x:Reference>
+      <x:Reference>__ReferenceID13</x:Reference>
     </Flowchart>
   </Sequence>
 </Activity>
