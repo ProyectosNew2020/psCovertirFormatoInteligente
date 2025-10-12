@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rZA9B3vGZkyNHQPzNtRNkA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="chatgpt.com/c/68ec03dd-129c-8327-bc42-4eae6e7e0826" DesignTimeRectangle="628, 561, 474, 28" DesignTimeScaleFactor="1.3499999046325684" ElementType="Text" FullSelectorArgument="&lt;webctrl parentid='thread' tag='A' /&gt;" Guid="dc344872-457f-4e34-94e2-4d01968a8b11" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Conversión de CSV a XLSX' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="69f0041b5240b35db5f3f938c79916f9.png" xmlns="">0JWoLVr-5LkysHR01pohm6g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">ClickTrigger</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

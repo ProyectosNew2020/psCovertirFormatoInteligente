@@ -1,0 +1,14 @@
+﻿{
+  "Name": "click Print formato",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "qx7RcFX3q06ZAxCxZLEm0g",
+  "Reference": "Ku6UDECC40awjBxDvvOD0A/qx7RcFX3q06ZAxCxZLEm0g",
+  "ParentRef": "Ku6UDECC40awjBxDvvOD0A/GQJ3BsO-C0SMIPAJwGoNXg",
+  "Created": "2025-10-12T04:20:16.8065469Z",
+  "Updated": "2025-10-12T04:20:16.8065469Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
