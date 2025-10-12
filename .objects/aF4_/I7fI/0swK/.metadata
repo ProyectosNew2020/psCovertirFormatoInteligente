@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Conversión de json a txt",
+  "Type": "Screen",
+  "Id": "0swKnEHiAEGKxwmXdDJGlw",
+  "Reference": "Ku6UDECC40awjBxDvvOD0A/0swKnEHiAEGKxwmXdDJGlw",
+  "ParentRef": "Ku6UDECC40awjBxDvvOD0A/I7fIVzhTUkW5rk71WQy2_A",
+  "Created": "2025-10-12T03:27:04.2021614Z",
+  "Updated": "2025-10-12T03:27:04.2021614Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

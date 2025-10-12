@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Descargar SALIDA_RESULT…(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "pjwHj0FOdkG2hgsMTVGGRw",
+  "Reference": "Ku6UDECC40awjBxDvvOD0A/pjwHj0FOdkG2hgsMTVGGRw",
+  "ParentRef": "Ku6UDECC40awjBxDvvOD0A/GQJ3BsO-C0SMIPAJwGoNXg",
+  "Created": "2025-10-11T18:46:17.6637688Z",
+  "Updated": "2025-10-11T18:46:17.6637688Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.15.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

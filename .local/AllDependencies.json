@@ -4911,7 +4911,7 @@
           "lib/netstandard1.3/System.Xml.XDocument.dll": {}
         }
       },
-      "UiPath/25.8.148.18522-preview": {
+      "UiPath/25.8.152.27793": {
         "type": "package",
         "compile": {
           "lib/net6.0-windows7.0/_._": {}
@@ -4940,7 +4940,7 @@
           "lib/net6.0-windows7.0/UiPath.Activities.RuntimeGovernance.dll": {}
         }
       },
-      "UiPath.AppSignatures/25.8.148.18522-preview": {
+      "UiPath.AppSignatures/25.8.152.27793": {
         "type": "package",
         "compile": {
           "lib/net6.0-windows7.0/_._": {}
@@ -5770,7 +5770,7 @@
           }
         }
       },
-      "UiPath.OCR.Activities/3.22.0": {
+      "UiPath.OCR.Activities/3.23.0": {
         "type": "package",
         "dependencies": {
           "Microsoft.Azure.CognitiveServices.Vision.ComputerVision": "7.0.1",
@@ -5783,7 +5783,7 @@
           "System.Text.RegularExpressions": "4.3.1",
           "System.ValueTuple": "4.5.0",
           "UiPath.EmguCVBundle": "1.3.0",
-          "UiPath.OCR.Contracts": "2.17.1",
+          "UiPath.OCR.Contracts": "2.18.0",
           "UiPath.Platform": "23.4.0"
         },
         "compile": {
@@ -5875,7 +5875,7 @@
           }
         }
       },
-      "UiPath.OCR.Contracts/2.17.1": {
+      "UiPath.OCR.Contracts/2.18.0": {
         "type": "package",
         "dependencies": {
           "System.Drawing.Common": "5.0.3"
@@ -6211,11 +6211,11 @@
           "lib/netstandard2.0/TelemetryClient.dll": {}
         }
       },
-      "UiPath.UIAutomation.Activities/25.10.15-preview": {
+      "UiPath.UIAutomation.Activities/25.10.16": {
         "type": "package",
         "dependencies": {
-          "UiPath.UIAutomation.Activities.Runtime": "[25.10.15-preview]",
-          "UiPath.UIAutomation.Design.RecoveryPanel": "[25.10.15-preview]"
+          "UiPath.UIAutomation.Activities.Runtime": "[25.10.16]",
+          "UiPath.UIAutomation.Design.RecoveryPanel": "[25.10.16]"
         },
         "compile": {
           "lib/net6.0-windows7.0/_._": {}
@@ -6380,22 +6380,22 @@
           }
         }
       },
-      "UiPath.UIAutomation.Activities.Runtime/25.10.15-preview": {
+      "UiPath.UIAutomation.Activities.Runtime/25.10.16": {
         "type": "package",
         "dependencies": {
           "Newtonsoft.Json": "13.0.1",
           "System.IO.Abstractions": "3.0.10",
-          "UiPath": "[25.8.148.18522-preview]",
+          "UiPath": "[25.8.152.27793]",
           "UiPath.Activities.RuntimeGovernance": "1.1.7",
-          "UiPath.AppSignatures": "25.8.148.18522-preview",
+          "UiPath.AppSignatures": "25.8.152.27793",
           "UiPath.CodedWorkflows": "24.10.1",
           "UiPath.ImageProcessing": "23.4.0",
-          "UiPath.OCR.Activities": "3.22.0",
-          "UiPath.OCR.Contracts": "2.17.1",
-          "UiPath.Platform": "25.4.0",
+          "UiPath.OCR.Activities": "3.23.0",
+          "UiPath.OCR.Contracts": "2.18.0",
+          "UiPath.Platform": "25.10.0",
           "UiPath.Telemetry.Client": "2.5.26",
-          "UiPath.UIAutomation.Activities.Runtime.Design": "[25.10.15-preview]",
-          "UiPath.Vision": "3.15.0"
+          "UiPath.UIAutomation.Activities.Runtime.Design": "[25.10.16]",
+          "UiPath.Vision": "3.16.0"
         },
         "compile": {
           "lib/net6.0-windows7.0/_._": {}
@@ -6577,7 +6577,7 @@
           }
         }
       },
-      "UiPath.UIAutomation.Activities.Runtime.Design/25.10.15-preview": {
+      "UiPath.UIAutomation.Activities.Runtime.Design/25.10.16": {
         "type": "package",
         "compile": {
           "lib/net6.0-windows7.0/_._": {}
@@ -6586,7 +6586,7 @@
           "lib/net6.0-windows7.0/UiPath.UIAutomation.Activities.Runtime.Design.dll": {}
         }
       },
-      "UiPath.UIAutomation.Design.RecoveryPanel/25.10.15-preview": {
+      "UiPath.UIAutomation.Design.RecoveryPanel/25.10.16": {
         "type": "package",
         "compile": {
           "lib/net6.0/_._": {}
@@ -6595,11 +6595,11 @@
           "lib/net6.0/UiPath.UIAutomation.Design.RecoveryPanel.dll": {}
         }
       },
-      "UiPath.Vision/3.15.0": {
+      "UiPath.Vision/3.16.0": {
         "type": "package",
         "dependencies": {
           "UiPath.EmguCVBundle": "1.3.0",
-          "UiPath.OCR.Contracts": "2.17.1"
+          "UiPath.OCR.Contracts": "2.18.0"
         },
         "compile": {
           "lib/net6.0-windows7.0/_._": {}
@@ -11516,7 +11516,7 @@
           "lib/netstandard1.3/System.Xml.XDocument.dll": {}
         }
       },
-      "UiPath/25.8.148.18522-preview": {
+      "UiPath/25.8.152.27793": {
         "type": "package",
         "compile": {
           "lib/net6.0-windows7.0/_._": {}
@@ -11545,7 +11545,7 @@
           "lib/net6.0-windows7.0/UiPath.Activities.RuntimeGovernance.dll": {}
         }
       },
-      "UiPath.AppSignatures/25.8.148.18522-preview": {
+      "UiPath.AppSignatures/25.8.152.27793": {
         "type": "package",
         "compile": {
           "lib/net6.0-windows7.0/_._": {}
@@ -12375,7 +12375,7 @@
           }
         }
       },
-      "UiPath.OCR.Activities/3.22.0": {
+      "UiPath.OCR.Activities/3.23.0": {
         "type": "package",
         "dependencies": {
           "Microsoft.Azure.CognitiveServices.Vision.ComputerVision": "7.0.1",
@@ -12388,7 +12388,7 @@
           "System.Text.RegularExpressions": "4.3.1",
           "System.ValueTuple": "4.5.0",
           "UiPath.EmguCVBundle": "1.3.0",
-          "UiPath.OCR.Contracts": "2.17.1",
+          "UiPath.OCR.Contracts": "2.18.0",
           "UiPath.Platform": "23.4.0"
         },
         "compile": {
@@ -12480,7 +12480,7 @@
           }
         }
       },
-      "UiPath.OCR.Contracts/2.17.1": {
+      "UiPath.OCR.Contracts/2.18.0": {
         "type": "package",
         "dependencies": {
           "System.Drawing.Common": "5.0.3"
@@ -12816,11 +12816,11 @@
           "lib/netstandard2.0/TelemetryClient.dll": {}
         }
       },
-      "UiPath.UIAutomation.Activities/25.10.15-preview": {
+      "UiPath.UIAutomation.Activities/25.10.16": {
         "type": "package",
         "dependencies": {
-          "UiPath.UIAutomation.Activities.Runtime": "[25.10.15-preview]",
-          "UiPath.UIAutomation.Design.RecoveryPanel": "[25.10.15-preview]"
+          "UiPath.UIAutomation.Activities.Runtime": "[25.10.16]",
+          "UiPath.UIAutomation.Design.RecoveryPanel": "[25.10.16]"
         },
         "compile": {
           "lib/net6.0-windows7.0/_._": {}
@@ -12985,22 +12985,22 @@
           }
         }
       },
-      "UiPath.UIAutomation.Activities.Runtime/25.10.15-preview": {
+      "UiPath.UIAutomation.Activities.Runtime/25.10.16": {
         "type": "package",
         "dependencies": {
           "Newtonsoft.Json": "13.0.1",
           "System.IO.Abstractions": "3.0.10",
-          "UiPath": "[25.8.148.18522-preview]",
+          "UiPath": "[25.8.152.27793]",
           "UiPath.Activities.RuntimeGovernance": "1.1.7",
-          "UiPath.AppSignatures": "25.8.148.18522-preview",
+          "UiPath.AppSignatures": "25.8.152.27793",
           "UiPath.CodedWorkflows": "24.10.1",
           "UiPath.ImageProcessing": "23.4.0",
-          "UiPath.OCR.Activities": "3.22.0",
-          "UiPath.OCR.Contracts": "2.17.1",
-          "UiPath.Platform": "25.4.0",
+          "UiPath.OCR.Activities": "3.23.0",
+          "UiPath.OCR.Contracts": "2.18.0",
+          "UiPath.Platform": "25.10.0",
           "UiPath.Telemetry.Client": "2.5.26",
-          "UiPath.UIAutomation.Activities.Runtime.Design": "[25.10.15-preview]",
-          "UiPath.Vision": "3.15.0"
+          "UiPath.UIAutomation.Activities.Runtime.Design": "[25.10.16]",
+          "UiPath.Vision": "3.16.0"
         },
         "compile": {
           "lib/net6.0-windows7.0/_._": {}
@@ -13182,7 +13182,7 @@
           }
         }
       },
-      "UiPath.UIAutomation.Activities.Runtime.Design/25.10.15-preview": {
+      "UiPath.UIAutomation.Activities.Runtime.Design/25.10.16": {
         "type": "package",
         "compile": {
           "lib/net6.0-windows7.0/_._": {}
@@ -13191,7 +13191,7 @@
           "lib/net6.0-windows7.0/UiPath.UIAutomation.Activities.Runtime.Design.dll": {}
         }
       },
-      "UiPath.UIAutomation.Design.RecoveryPanel/25.10.15-preview": {
+      "UiPath.UIAutomation.Design.RecoveryPanel/25.10.16": {
         "type": "package",
         "compile": {
           "lib/net6.0/_._": {}
@@ -13200,11 +13200,11 @@
           "lib/net6.0/UiPath.UIAutomation.Design.RecoveryPanel.dll": {}
         }
       },
-      "UiPath.Vision/3.15.0": {
+      "UiPath.Vision/3.16.0": {
         "type": "package",
         "dependencies": {
           "UiPath.EmguCVBundle": "1.3.0",
-          "UiPath.OCR.Contracts": "2.17.1"
+          "UiPath.OCR.Contracts": "2.18.0"
         },
         "compile": {
           "lib/net6.0-windows7.0/_._": {}
@@ -22985,10 +22985,10 @@
         "system.xml.xdocument.nuspec"
       ]
     },
-    "UiPath/25.8.148.18522-preview": {
-      "sha512": "a6e5b2VHqjIrJa8tcWs/pR4WsFxaiNsXIeWEhnGBuO33xfj7OR2Jz5QJTytOdlENZXrhbY0MQmfVopvsa0aTjw==",
+    "UiPath/25.8.152.27793": {
+      "sha512": "pnv6HbJZIE7N6Nxmls4U81zUZky71To7QEdZ2zmMTUoJOgvTxjcdyXuL7tgLxxfN/WvXWuOu0wbR1t2CoT8ckw==",
       "type": "package",
-      "path": "uipath/25.8.148.18522-preview",
+      "path": "uipath/25.8.152.27793",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -23067,7 +23067,7 @@
         "build/UiPath/libcurl_x64.dll",
         "build/UiPath/libcurl_x86.dll",
         "build/UiPath/net30/WpfHook.dll",
-        "build/UiPath/net6.0-windows/ManagedDotNetCoreHook_25_8_148_18522.dll",
+        "build/UiPath/net6.0-windows/ManagedDotNetCoreHook_25_8_152_27793.dll",
         "build/UiPath/slinject.exe",
         "build/net461/SapAutomationConnectivitySdk.dll",
         "build/net461/SapAutomationLogger.dll",
@@ -23088,7 +23088,7 @@
         "lib/net6.0-windows7.0/UiPath.Driver.ComInterop.dll",
         "lib/net6.0-windows7.0/UiPath.Interop.dll",
         "lib/net6.0/UiPath.Locator.dll",
-        "uipath.25.8.148.18522-preview.nupkg.sha512",
+        "uipath.25.8.152.27793.nupkg.sha512",
         "uipath.nuspec"
       ]
     },
@@ -23106,10 +23106,10 @@
         "uipath.activities.runtimegovernance.nuspec"
       ]
     },
-    "UiPath.AppSignatures/25.8.148.18522-preview": {
-      "sha512": "E7Pj1otCQU6/ZBgIdOEzYbx4PtLLsEeWchclAUAqpxSfHh5qKamxBYFFR5/QOq3TDgfi1KEBiV3f01PxxDHlJA==",
+    "UiPath.AppSignatures/25.8.152.27793": {
+      "sha512": "TbKvm0yH/dA5XSLI9kpdtzKbETt+8E6DwtlNeHiqjNKJiU1j6mMWDrZgqzzdjlQpFruHvG/f2xXsdwe39V85vg==",
       "type": "package",
-      "path": "uipath.appsignatures/25.8.148.18522-preview",
+      "path": "uipath.appsignatures/25.8.152.27793",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -23120,7 +23120,7 @@
         "build/UiPath.AppSignatures.targets",
         "lib/net461/AppSignatures.Locator.dll",
         "lib/net6.0-windows7.0/AppSignatures.Locator.dll",
-        "uipath.appsignatures.25.8.148.18522-preview.nupkg.sha512",
+        "uipath.appsignatures.25.8.152.27793.nupkg.sha512",
         "uipath.appsignatures.nuspec"
       ]
     },
@@ -24424,10 +24424,10 @@
         "uipath.microsoftoffice365.activities.nuspec"
       ]
     },
-    "UiPath.OCR.Activities/3.22.0": {
-      "sha512": "AGdvIXW5cUkTMoo4YuFZ39vfaKkeHDfJl4QBn+kXE2ODZ5wJe8RiDSCFdAf6J4InXxOwbjGeM6VNVohZRhTZfQ==",
+    "UiPath.OCR.Activities/3.23.0": {
+      "sha512": "ElzVaEfxKy3TKza98Lm1zqdROvWGbNHBguWQQrW5j7SULU+oAcuxj6jpUUeuZ3LsvnE7VjOayLcB/tUsq0fyoQ==",
       "type": "package",
-      "path": "uipath.ocr.activities/3.22.0",
+      "path": "uipath.ocr.activities/3.23.0",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -24742,14 +24742,14 @@
         "lib/net6.0/zh-CN/UiPath.OCR.Activities.resources.dll",
         "lib/net6.0/zh-TW/UiPath.OCR.Activities.resources.dll",
         "lib/net6.0/zu/UiPath.OCR.Activities.resources.dll",
-        "uipath.ocr.activities.3.22.0.nupkg.sha512",
+        "uipath.ocr.activities.3.23.0.nupkg.sha512",
         "uipath.ocr.activities.nuspec"
       ]
     },
-    "UiPath.OCR.Contracts/2.17.1": {
-      "sha512": "FzdfistHGCM1Y/oB/tXC1SqCzWAfe9J7leHtws7npeb061n2iqhaMZasyPJUU2h6x/BSkSw0SYVyzrExqt+vSg==",
+    "UiPath.OCR.Contracts/2.18.0": {
+      "sha512": "R7uh7NBcOWRLwIDc7T1qem7FN28pQNbBqlARrmJzCSxDIfyd3vf1MgUhghUc7qmFOiP2aZb9vYcumbT6pcte8w==",
       "type": "package",
-      "path": "uipath.ocr.contracts/2.17.1",
+      "path": "uipath.ocr.contracts/2.18.0",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -24759,7 +24759,7 @@
         "lib/net6.0-windows7.0/UiPath.OCR.Contracts.xml",
         "lib/net6.0/UiPath.OCR.Contracts.dll",
         "lib/net6.0/UiPath.OCR.Contracts.xml",
-        "uipath.ocr.contracts.2.17.1.nupkg.sha512",
+        "uipath.ocr.contracts.2.18.0.nupkg.sha512",
         "uipath.ocr.contracts.nuspec"
       ]
     },
@@ -25020,10 +25020,10 @@
         "uipath.telemetry.client.nuspec"
       ]
     },
-    "UiPath.UIAutomation.Activities/25.10.15-preview": {
-      "sha512": "xB3AD/et9qaLlCmPIapCenj+5UOlZ1DOBbrBWI3aJSSVL5yxlELqiTwmEJ9Kg0bqVkWi+5QuKXrDSbeLTrGeuA==",
+    "UiPath.UIAutomation.Activities/25.10.16": {
+      "sha512": "BP2qBLuUm0/wSEKalOE8oNZE2P0LiXIJSUr7tQ3USDTxrKXYjSOsv6lc0V+0fgo0qizm7YuwzInG4JLDj8c+og==",
       "type": "package",
-      "path": "uipath.uiautomation.activities/25.10.15-preview",
+      "path": "uipath.uiautomation.activities/25.10.16",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -25150,14 +25150,14 @@
         "lib/net6.0/ru/UiPath.UIAutomationNext.Activities.Design.resources.dll",
         "lib/net6.0/tr/UiPath.UIAutomationNext.Activities.Design.resources.dll",
         "lib/net6.0/zh-CN/UiPath.UIAutomationNext.Activities.Design.resources.dll",
-        "uipath.uiautomation.activities.25.10.15-preview.nupkg.sha512",
+        "uipath.uiautomation.activities.25.10.16.nupkg.sha512",
         "uipath.uiautomation.activities.nuspec"
       ]
     },
-    "UiPath.UIAutomation.Activities.Runtime/25.10.15-preview": {
-      "sha512": "8TqSjOQV54aI01RZW0nHSDs5mVqg1GqnhHv2Puq8vZg/8+i1T4FPfLZNejwVloPnuglyunSo6+RSPmGrIaMrzw==",
+    "UiPath.UIAutomation.Activities.Runtime/25.10.16": {
+      "sha512": "KWt7AF2TJEMK0/KjxmHdGDnHVtjSuxGACp5iETisvJJbm08HUSRL0d3bVR0T8xVZRQ+6zAmXJNbZpGloq7dG2Q==",
       "type": "package",
-      "path": "uipath.uiautomation.activities.runtime/25.10.15-preview",
+      "path": "uipath.uiautomation.activities.runtime/25.10.16",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -25285,14 +25285,14 @@
         "lib/net6.0-windows7.0/zu/UiPath.CV.resources.dll",
         "lib/net6.0-windows7.0/zu/UiPath.UIAutomationNext.resources.dll",
         "lib/net6.0-windows7.0/zu/UiPath.UiAutomation.Activities.resources.dll",
-        "uipath.uiautomation.activities.runtime.25.10.15-preview.nupkg.sha512",
+        "uipath.uiautomation.activities.runtime.25.10.16.nupkg.sha512",
         "uipath.uiautomation.activities.runtime.nuspec"
       ]
     },
-    "UiPath.UIAutomation.Activities.Runtime.Design/25.10.15-preview": {
-      "sha512": "2sFK7LOB861XHSX/t1L53zf0qzZUf7lsSut9+LyeuaDBQcrghcTAO9/DKV9aDDPr2zu0Uvg3y9c5TdO60wIu3g==",
+    "UiPath.UIAutomation.Activities.Runtime.Design/25.10.16": {
+      "sha512": "SqHRGYH3byaC5wYprBFOWGnVA6QfyFvfR0Ydjhguz23m2hgUevCPnJfT2iQZQ4IBePoFUPoCqE6OXg0EpSECsA==",
       "type": "package",
-      "path": "uipath.uiautomation.activities.runtime.design/25.10.15-preview",
+      "path": "uipath.uiautomation.activities.runtime.design/25.10.16",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -25496,6 +25496,7 @@
         "build/net6.0/UiPath.Platform.dll",
         "build/net6.0/UiPath.Studio.Activities.Api.dll",
         "build/net6.0/UiPath.Studio.Api.Base.dll",
+        "build/net6.0/UiPath.UIAutomation",
         "build/net6.0/UiPath.UIAutomation.dll",
         "build/net6.0/UiPath.UIAutomation.exe",
         "build/net6.0/UiPath.UIAutomation.runtimeconfig.json",
@@ -25529,14 +25530,14 @@
         "lib/net461/UiPath.UIAutomation.Activities.Runtime.Design.dll",
         "lib/net6.0-windows7.0/UiPath.UIAutomation.Activities.Runtime.Design.dll",
         "lib/net6.0/UiPath.UIAutomation.Activities.Runtime.Design.dll",
-        "uipath.uiautomation.activities.runtime.design.25.10.15-preview.nupkg.sha512",
+        "uipath.uiautomation.activities.runtime.design.25.10.16.nupkg.sha512",
         "uipath.uiautomation.activities.runtime.design.nuspec"
       ]
     },
-    "UiPath.UIAutomation.Design.RecoveryPanel/25.10.15-preview": {
-      "sha512": "8jdCWQ/IQFQHWAKwk2RWlm68Z6v7Qn0mA6HGbOaFTP9UTxfArS7uXsL4FZfE8SVA6WvliDBCEnS/xVdow/gOAQ==",
+    "UiPath.UIAutomation.Design.RecoveryPanel/25.10.16": {
+      "sha512": "atnb4myj7AfHSBMEK8zdteoSPHBo8JXIQyjQi4jNXtNob9hvOvYlhej3hZ9J1fWP9jWSjyDnSeQoLsQXyMk1JQ==",
       "type": "package",
-      "path": "uipath.uiautomation.design.recoverypanel/25.10.15-preview",
+      "path": "uipath.uiautomation.design.recoverypanel/25.10.16",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -25662,14 +25663,14 @@
         "content/runtime.js",
         "content/styles.css",
         "lib/net6.0/UiPath.UIAutomation.Design.RecoveryPanel.dll",
-        "uipath.uiautomation.design.recoverypanel.25.10.15-preview.nupkg.sha512",
+        "uipath.uiautomation.design.recoverypanel.25.10.16.nupkg.sha512",
         "uipath.uiautomation.design.recoverypanel.nuspec"
       ]
     },
-    "UiPath.Vision/3.15.0": {
-      "sha512": "L2PorIsQAnrbVUBnztJyhzSZst0qceEhfKKcIFQhm7vPRcs+r4PiYQAg4ON/M1ZWx39k16DwNAOxyxsHCG9STw==",
+    "UiPath.Vision/3.16.0": {
+      "sha512": "aTZQsCud1D6myxSqBCKeKmuP5OHU0NBV2SOW9eP24LH6TEZali/SIrSpDyrV1MXWPo6otyzh5f3DoiuDrQzJvw==",
       "type": "package",
-      "path": "uipath.vision/3.15.0",
+      "path": "uipath.vision/3.16.0",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -25904,7 +25905,7 @@
         "lib/net6.0/UiPath.Vision.Host.dll",
         "lib/net6.0/UiPath.Vision.Package.dll",
         "lib/net6.0/UiPath.Vision.dll",
-        "uipath.vision.3.15.0.nupkg.sha512",
+        "uipath.vision.3.16.0.nupkg.sha512",
         "uipath.vision.nuspec"
       ]
     },
@@ -26174,7 +26175,7 @@
       "UiPath.MicrosoftOffice365.Activities >= 3.4.10 <= 3.4.10",
       "UiPath.Persistence.Activities >= 1.7.2 <= 1.7.2",
       "UiPath.System.Activities >= 25.10.0 <= 25.10.0",
-      "UiPath.UIAutomation.Activities >= 25.10.15-preview <= 25.10.15-preview",
+      "UiPath.UIAutomation.Activities >= 25.10.16 <= 25.10.16",
       "UiPath.WebAPI.Activities >= 2.3.0 <= 2.3.0"
     ]
   },
@@ -26249,7 +26250,7 @@
           "UiPath.UIAutomation.Activities": {
             "include": "Runtime",
             "target": "Package",
-            "version": "[25.10.15-preview, 25.10.15-preview]"
+            "version": "[25.10.16, 25.10.16]"
           },
           "UiPath.WebAPI.Activities": {
             "include": "Runtime",

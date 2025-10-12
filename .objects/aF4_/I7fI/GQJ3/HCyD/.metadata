@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Etiqueta 'SALIDA_RESULTADO_CONVER…'(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "HCyDBPt6wUC8O8S-WptStw",
+  "Reference": "Ku6UDECC40awjBxDvvOD0A/HCyDBPt6wUC8O8S-WptStw",
+  "ParentRef": "Ku6UDECC40awjBxDvvOD0A/GQJ3BsO-C0SMIPAJwGoNXg",
+  "Created": "2025-10-11T01:21:18.3051332Z",
+  "Updated": "2025-10-11T01:21:18.3051332Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.15.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

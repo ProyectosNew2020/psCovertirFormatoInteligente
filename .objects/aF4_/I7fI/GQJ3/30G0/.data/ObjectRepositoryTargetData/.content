@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ZrQToYekOU2EBlaIL0zsyg" Reference="Ku6UDECC40awjBxDvvOD0A/30G0JKO9l0CELGbLiee1-g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="chatgpt.com/c/68e9a045-45f8-832a-a435-bd5a8a4b8b3e" CVScreenId="f7d4f34e-57bf-4301-8bc7-bdb9ea3160ea" CvTextArea="725, 579, 393, 24" CvTextArgument="SALIDA_RESULTADO_CONVERSION.xlsx" CvType="Text" DesignTimeRectangle="729, 575, 386, 28" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='STRONG' /&gt;" Guid="7d8ef153-b361-455e-b082-e03ba0461268" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Conversión de archivo csv' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1e6df676ecac0d35f6dfd14edee2b98d.png" xmlns="">0nRyjITnKv0m4OE_WGtiaxA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">KeyboardShortcut</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

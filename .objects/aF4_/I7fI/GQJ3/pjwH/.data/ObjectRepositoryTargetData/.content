@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-Pky2T4vBkKrF89gtX4E8Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="chatgpt.com/c/68eaa4be-68a4-832a-a466-da74ceb20165" CVScreenId="1bfab83a-6716-40b5-8166-eb3f83d77af0" CvType="AnyWordGroup" DesignTimeRectangle="628, 550, 483, 28" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='STRONG' /&gt;" Guid="7e7aeeb5-c748-4097-9084-81c860f42a4e" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Conversión xlsx a csv' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="dc3552e95ce96ce33f6a9e38a772f165.png" xmlns="">0QyfcQsDV6kC2JHZg9GiBLQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

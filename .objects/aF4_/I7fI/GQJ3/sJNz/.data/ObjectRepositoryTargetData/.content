@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="04muvsKP6kGc-3VWiv0w9A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="chatgpt.com/c/68e9b35b-2688-832b-bfa2-3284635a1eeb" DesignTimeRectangle="628, 438, 474, 28" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='thread' tag='A' /&gt;" Guid="316b5f29-fb9f-470f-af14-687912a10978" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Conversión de csv a xlsx' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="fa6145b8f9bd6981782d6871625e296f.png" xmlns="">0iXs_An0v5kOBlPBO86fvrw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">InjectJsScript</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

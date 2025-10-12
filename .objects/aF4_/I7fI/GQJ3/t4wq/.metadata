@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Keypress Event Trigger",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "t4wqlG9AnkuUj_d77ZoE0g",
+  "Reference": "Ku6UDECC40awjBxDvvOD0A/t4wqlG9AnkuUj_d77ZoE0g",
+  "ParentRef": "Ku6UDECC40awjBxDvvOD0A/GQJ3BsO-C0SMIPAJwGoNXg",
+  "Created": "2025-10-11T01:20:40.5471464Z",
+  "Updated": "2025-10-11T01:20:40.5471464Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.15.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -220,7 +220,7 @@
       <x:Boolean x:Key="ShouldExpandAll">True</x:Boolean>
     </scg:Dictionary>
   </sap:WorkflowViewStateService.ViewState>
-  <Sequence sap:VirtualizedContainerService.HintSize="858.6666666666666,670.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_68">
+  <Sequence sap:VirtualizedContainerService.HintSize="621.3333333333333,670.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_68">
     <Sequence.Variables>
       <Variable x:TypeArguments="x:String" Name="var_escribirRuta" />
       <Variable x:TypeArguments="x:String" Name="var_buscarElementPrint" />
@@ -246,10 +246,18 @@
       <Variable x:TypeArguments="x:String" Name="var_delimitarFormatoCSV" />
       <Variable x:TypeArguments="x:String" Name="var_delimitarFormatoJSON" />
       <Variable x:TypeArguments="x:String" Name="var_delimitarFormatoTXT" />
-      <Variable x:TypeArguments="x:Int32" Name="var_contador" />
+      <Variable x:TypeArguments="x:Int32" Name="var_contador">
+        <Variable.Default>
+          <Literal x:TypeArguments="x:Int32" />
+        </Variable.Default>
+      </Variable>
       <Variable x:TypeArguments="x:String" Name="var_horaFin" />
       <Variable x:TypeArguments="x:String" Name="var_FolderPathOutput" />
-      <Variable x:TypeArguments="x:Int32" Name="var_cantidadArchivoInput" />
+      <Variable x:TypeArguments="x:Int32" Name="var_cantidadArchivoInput">
+        <Variable.Default>
+          <Literal x:TypeArguments="x:Int32" />
+        </Variable.Default>
+      </Variable>
       <Variable x:TypeArguments="s:String[]" Name="var_rutaArchivosEntrada" />
       <Variable x:TypeArguments="x:String" Name="var_horaReplace" />
       <Variable x:TypeArguments="x:String" Name="var_buscarElementClick" />
@@ -260,9 +268,13 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Flowchart DisplayName="Main" sap:VirtualizedContainerService.HintSize="864.6666666666666,375.65666666666664" sap2010:WorkflowViewState.IdRef="Flowchart_1">
+    <Flowchart DisplayName="Main" sap:VirtualizedContainerService.HintSize="627.3333333333334,337.65666666666664" sap2010:WorkflowViewState.IdRef="Flowchart_1">
       <Flowchart.Variables>
-        <Variable x:TypeArguments="x:Int32" Default="0" Name="var_Pos" />
+        <Variable x:TypeArguments="x:Int32" Name="var_Pos">
+          <Variable.Default>
+            <Literal x:TypeArguments="x:Int32" />
+          </Variable.Default>
+        </Variable>
         <Variable x:TypeArguments="x:String" Name="var_ContenidoArchivo" />
         <Variable x:TypeArguments="x:Int32" Default="0" Name="var_Contador" />
         <Variable x:TypeArguments="x:String" Name="var_Rutas" />
@@ -271,7 +283,11 @@
         <Variable x:TypeArguments="x:String" Name="var_nombre_Archivo" />
         <Variable x:TypeArguments="x:String" Name="var_ruta_Log" />
         <Variable x:TypeArguments="s:String[]" Name="var_FolderPath" />
-        <Variable x:TypeArguments="x:Int32" Default="0" Name="var_ExisteFolder" />
+        <Variable x:TypeArguments="x:Int32" Name="var_ExisteFolder">
+          <Variable.Default>
+            <Literal x:TypeArguments="x:Int32" />
+          </Variable.Default>
+        </Variable>
         <Variable x:TypeArguments="x:String" Name="var_MensajeDetectarextension" />
         <Variable x:TypeArguments="x:String" Name="var_MensajeEntradaArchivo" />
         <Variable x:TypeArguments="x:String" Name="var_MensajeFileNoExiste" />
@@ -284,9 +300,21 @@
         <Variable x:TypeArguments="x:String" Name="var_DepurarCaracter" />
         <Variable x:TypeArguments="x:String" Name="var_rutaRelativa" />
         <Variable x:TypeArguments="x:String" Name="var_NombreArchivoLog" />
-        <Variable x:TypeArguments="x:Int32" Default="0" Name="var_CantidadArchivos" />
-        <Variable x:TypeArguments="x:Int32" Default="0" Name="var_CantidadArchivoConvertir" />
-        <Variable x:TypeArguments="x:Int32" Default="0" Name="var_CantidadArchivosV2" />
+        <Variable x:TypeArguments="x:Int32" Name="var_CantidadArchivos">
+          <Variable.Default>
+            <Literal x:TypeArguments="x:Int32" />
+          </Variable.Default>
+        </Variable>
+        <Variable x:TypeArguments="x:Int32" Name="var_CantidadArchivoConvertir">
+          <Variable.Default>
+            <Literal x:TypeArguments="x:Int32" />
+          </Variable.Default>
+        </Variable>
+        <Variable x:TypeArguments="x:Int32" Name="var_CantidadArchivosV2">
+          <Variable.Default>
+            <Literal x:TypeArguments="x:Int32" />
+          </Variable.Default>
+        </Variable>
         <Variable x:TypeArguments="x:String" Name="var_Modulo_Proceso4" />
         <Variable x:TypeArguments="x:String" Name="var_MensajeLimiteArchivo" />
         <Variable x:TypeArguments="x:String" Name="var_TituloConvFormato" />
@@ -329,7 +357,11 @@
         <Variable x:TypeArguments="x:String" Name="var_emailCC" />
         <Variable x:TypeArguments="x:String" Name="var_bodyCorreo" />
         <Variable x:TypeArguments="s:String[]" Name="var_FolderPath_1" />
-        <Variable x:TypeArguments="x:Int32" Default="0" Name="var_ExisteFolder_1" />
+        <Variable x:TypeArguments="x:Int32" Name="var_ExisteFolder_1">
+          <Variable.Default>
+            <Literal x:TypeArguments="x:Int32" />
+          </Variable.Default>
+        </Variable>
         <Variable x:TypeArguments="s:String[]" Name="var_rutaArchivosSalida" />
         <Variable x:TypeArguments="x:String" Name="var_resultArchivoEntrada" />
         <Variable x:TypeArguments="x:String" Name="var_resultArchivoSalida" />
@@ -337,6 +369,10 @@
         <Variable x:TypeArguments="x:String" Name="var_buscarElementClick" />
         <Variable x:TypeArguments="x:String" Name="var_rutaArchivoAdjuntoInput" />
         <Variable x:TypeArguments="x:String" Name="var_ruta_ArchivoAdjuntoOuput" />
+        <Variable x:TypeArguments="x:String" Name="var_guardarRutaOutput" />
+        <Variable x:TypeArguments="x:String" Name="var_getDescarga" />
+        <Variable x:TypeArguments="x:String" Name="varSalidaClick" />
+        <Variable x:TypeArguments="x:String" Name="varSalidaClickV" />
       </Flowchart.Variables>
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -349,7 +385,7 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
       <Flowchart.StartNode>
-        <x:Reference>__ReferenceID14</x:Reference>
+        <x:Reference>__ReferenceID15</x:Reference>
       </Flowchart.StartNode>
       <FlowStep x:Name="__ReferenceID1" sap2010:WorkflowViewState.IdRef="FlowStep_2">
         <sap:WorkflowViewStateService.ViewState>
@@ -738,7 +774,7 @@
                 <av:PointCollection x:Key="ConnectorLocation">440,345 440,365</av:PointCollection>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <Sequence DisplayName="Validación de carpetas/Ext." sap:VirtualizedContainerService.HintSize="556,2746.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_250">
+            <Sequence DisplayName="Validación de carpetas/Ext." sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_250">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1047,7 +1083,7 @@
     "Normalizar los datos durante la conversión. " &amp;
 	"Ajusta la ortografía y ajusta los caracteres no deseadas." &amp;
 	"Deja los encabezados." &amp;
-    "Manten un solo archivo descargable y dejalo en la primera linea  llamado SALIDA_RESULTADO_CONVERSION.{1}",
+    "Manten un solo archivo descargable y dejalo en la primera linea  llamado Descargar SALIDA_RESULTADO_CONVERSION.{1}",
     var_DepurarCaracter, var_salidaFormato
 )]</InArgument>
                                                 </Assign.Value>
@@ -1097,7 +1133,7 @@
     "Normalizar los datos durante la conversión. " &amp;
 	"Guarda en UTF-8 con BOM ajusta ortografía, delimitar en pipe es el carácter de barra vertical |" &amp;
 	"Deja los encabezados." &amp;
-    "Manten un solo archivo descargable y dejalo en la primera linea  llamado SALIDA_RESULTADO_CONVERSION.{1}",
+    "Manten un solo archivo descargable y dejalo en la primera linea  llamado Descargar SALIDA_RESULTADO_CONVERSION.{1}",
     var_DepurarCaracter, var_salidaFormato
 )]</InArgument>
                                                             </Assign.Value>
@@ -1131,7 +1167,7 @@
     "Normalizar los datos durante la conversión. " &amp;
 	"Ajusta la ortografía, Guarda en UTF-8 con BOM, y ajusta los caracteres no deseados." &amp;
 	"Deja los encabezados." &amp;
-    "Manten un solo archivo descargable y dejalo en la primera linea llamado SALIDA_RESULTADO_CONVERSION.{1}",
+    "Manten un solo archivo descargable y dejalo en la primera linea llamado Descargar SALIDA_RESULTADO_CONVERSION.{1}",
     var_DepurarCaracter, var_salidaFormato
 )]</InArgument>
                                                             </Assign.Value>
@@ -1184,7 +1220,7 @@
     "Normalizar los datos durante la conversión. " &amp;
 	"Ajusta la ortografía, Ajusta el JSON que sea  plano con (array de objetos) y ajusta los caracteres no deseados." &amp;
 	"Deja los encabezados." &amp;
-    "Manten un solo archivo descargable y dejalo en la primera linea llamado SALIDA_RESULTADO_CONVERSION.{1}",
+    "Manten un solo archivo descargable y dejalo en la primera linea llamado Descargar SALIDA_RESULTADO_CONVERSION.{1}",
     var_DepurarCaracter, var_salidaFormato
 )]</InArgument>
                                                                   </Assign.Value>
@@ -1218,7 +1254,7 @@
     "Normalizar los datos durante la conversión. " &amp;
 	"Ajusta la ortografía  y ajusta los caracteres no deseados." &amp;
 	"Deja los encabezados." &amp;
-    "Manten un solo archivo descargable y dejalo en la primera linea llamado SALIDA_RESULTADO_CONVERSION.{1}",
+    "Manten un solo archivo descargable y dejalo en la primera linea llamado Descargar SALIDA_RESULTADO_CONVERSION.{1}",
     var_DepurarCaracter, var_salidaFormato
 )]</InArgument>
                                                                   </Assign.Value>
@@ -1290,7 +1326,7 @@
     "Normalizar los datos durante la conversión. " &amp;
 	"Ajusta la ortografía, delimitar en pipe es el carácter de barra vertical | y ajusta los caracteres no deseados." &amp;
 	"Deja los encabezados." &amp;
-    "Manten un solo archivo descargable y dejalo en la primera linea SALIDA_RESULTADO_CONVERSION.{1}",
+    "Manten un solo archivo descargable y dejalo en la primera linea Descargar SALIDA_RESULTADO_CONVERSION.{1}",
     var_DepurarCaracter, var_salidaFormato
 )]</InArgument>
                                                 </Assign.Value>
@@ -1325,7 +1361,7 @@
     "Normalizar los datos durante la conversión. " &amp;
 	"Ajusta la ortografía, separa con ; y ajusta los caracteres no deseados." &amp;
 	"Deja los encabezados." &amp;
-    "Manten un solo archivo descargable y dejalo en la primera linea  llamado SALIDA_RESULTADO_CONVERSION.{1}",
+    "Manten un solo archivo descargable y dejalo en la primera linea  llamado Descargar SALIDA_RESULTADO_CONVERSION.{1}",
     var_DepurarCaracter, var_salidaFormato
 )]</InArgument>
                                                 </Assign.Value>
@@ -1346,31 +1382,31 @@
                                         <av:PointCollection x:Key="ConnectorLocation">440,925 440,945</av:PointCollection>
                                       </scg:Dictionary>
                                     </sap:WorkflowViewStateService.ViewState>
-                                    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="lógica ChatGPT5" HealingAgentBehavior="RecommendationOnly" sap:VirtualizedContainerService.HintSize="554,3734" sap2010:WorkflowViewState.IdRef="NApplicationCard_9" InteractionMode="DebuggerApi" ScopeGuid="630ef48a-a083-402a-9abf-9b652bad824d" Version="V2" WebDriverMode="Disabled">
+                                    <uix:NApplicationCard AttachMode="SingleWindow" CloseMode="Never" DisplayName="Chrome ChatGPT(2)" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="518,3056" sap2010:WorkflowViewState.IdRef="NApplicationCard_9" InteractionMode="DebuggerApi" OpenMode="Always" ScopeGuid="630ef48a-a083-402a-9abf-9b652bad824d" Version="V2" WebDriverMode="Disabled">
                                       <uix:NApplicationCard.Body>
                                         <ActivityAction x:TypeArguments="x:Object">
                                           <ActivityAction.Argument>
                                             <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                                           </ActivityAction.Argument>
-                                          <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="520,3514.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_71">
+                                          <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="484,2836.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_71">
                                             <sap:WorkflowViewStateService.ViewState>
                                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                               </scg:Dictionary>
                                             </sap:WorkflowViewStateService.ViewState>
-                                            <Sequence DisplayName="chatGPT5" sap:VirtualizedContainerService.HintSize="486,3452" sap2010:WorkflowViewState.IdRef="Sequence_72">
+                                            <Sequence DisplayName="chatGPT5" sap:VirtualizedContainerService.HintSize="450,2774" sap2010:WorkflowViewState.IdRef="Sequence_72">
                                               <sap:WorkflowViewStateService.ViewState>
                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                 </scg:Dictionary>
                                               </sap:WorkflowViewStateService.ViewState>
-                                              <Delay Duration="00:00:07" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_18" />
-                                              <uix:NInjectJsScript DisplayName="Mensaje" sap:VirtualizedContainerService.HintSize="452,196" sap2010:WorkflowViewState.IdRef="NInjectJsScript_17" InputParameter="[var_TextoMensajeIA]" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" ScriptCode="[var_rutaJavascriptMensaje]" Version="V5">
+                                              <Delay Duration="00:00:07" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_18" />
+                                              <uix:NInjectJsScript DisplayName="Mensaje" sap:VirtualizedContainerService.HintSize="416,196" sap2010:WorkflowViewState.IdRef="NInjectJsScript_17" InputParameter="[var_TextoMensajeIA]" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" ScriptCode="[var_rutaJavascriptMensaje]" Version="V5">
                                                 <uix:NInjectJsScript.ScriptOutput>
                                                   <OutArgument x:TypeArguments="x:String">[var_SalidaJavaScriptMensaje]</OutArgument>
                                                 </uix:NInjectJsScript.ScriptOutput>
                                               </uix:NInjectJsScript>
-                                              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Ctrl+U" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,253.33333333333334" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_13" InteractionMode="HardwareEvents" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Shortcuts="[d(hk)][d(ctrl)]u[u(ctrl)][u(hk)]" Version="V5">
+                                              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Ctrl+U" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,253.33333333333334" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_13" InteractionMode="HardwareEvents" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Shortcuts="[d(hk)][d(ctrl)]u[u(ctrl)][u(hk)]" Version="V5">
                                                 <uix:NKeyboardShortcuts.VerifyOptions>
                                                   <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
                                                     <uix:VerifyExecutionOptions.Retry>
@@ -1382,10 +1418,10 @@
                                                   </uix:VerifyExecutionOptions>
                                                 </uix:NKeyboardShortcuts.VerifyOptions>
                                               </uix:NKeyboardShortcuts>
-                                              <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_10" />
-                                              <uix:NSetText DisplayName="Escribir ruta Input" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,196" sap2010:WorkflowViewState.IdRef="NSetText_2" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Text="[var_ruta_Input + &quot;\&quot; +var_nombre_Archivo+ var_DepurarCaracter]" Version="V5">
+                                              <Delay Duration="00:00:03" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_10" />
+                                              <uix:NSetText DisplayName="Escribir ruta Input" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,196" sap2010:WorkflowViewState.IdRef="NSetText_2" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Text="[var_ruta_Input + &quot;\&quot; +var_nombre_Archivo+ var_DepurarCaracter]" Version="V5">
                                                 <uix:NSetText.Target>
-                                                  <uix:TargetAnchorable BrowserURL="chatgpt.com/c/68cde5ac-86a8-8327-aef3-fc1f019453b1" CVScreenId="07044aa8-fc23-4d28-904b-7dd62c2f9c7a" ContentHash="UzpB85M6u0STWYEBaULKCw" CvElementArea="358, 607, 266, 37" CvType="InputBox" DesignTimeRectangle="365, 615, 229, 25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd ctrlid='1148' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;&lt;wnd ctrlid='1148' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;&lt;wnd ctrlid='1148' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;" Guid="dd62b364-53b2-4ea6-a46c-606b79015d89" InformativeScreenshot="c29f8c72c296512822c9deefdf0922bf.png" IsResponsive="True" Reference="Ku6UDECC40awjBxDvvOD0A/YsQxSw9rREu2sqGKG8VwrA" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Abrir' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                  <uix:TargetAnchorable BrowserURL="chatgpt.com/c/68cde5ac-86a8-8327-aef3-fc1f019453b1" CVScreenId="07044aa8-fc23-4d28-904b-7dd62c2f9c7a" ContentHash="h7biRUeFvUuYLkKC_4fT7w" CvElementArea="358, 607, 266, 37" CvType="InputBox" DesignTimeRectangle="365, 615, 229, 25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd ctrlid='1148' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;&lt;wnd ctrlid='1148' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;&lt;wnd ctrlid='1148' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;" Guid="dd62b364-53b2-4ea6-a46c-606b79015d89" InformativeScreenshot="c29f8c72c296512822c9deefdf0922bf.png" IsResponsive="True" Reference="Ku6UDECC40awjBxDvvOD0A/YsQxSw9rREu2sqGKG8VwrA" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Abrir' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                                                     <uix:TargetAnchorable.Anchors>
                                                       <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
                                                         <uix:Target CVScreenId="07044aa8-fc23-4d28-904b-7dd62c2f9c7a" CvTextArea="194, 616, 159, 19" CvTextArgument="Nombre de archivo:" CvType="Text" DesignTimeRectangle="196, 614, 157, 25" ElementType="Text" FuzzySelectorArgument="&lt;wnd ctrlid='1090' title='&amp;amp;Nombre de archivo:' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='&amp;amp;Nombre de archivo:' /&gt;" Guid="2140e406-0071-475a-b0c1-20ecef43116f" SearchSteps="FuzzySelector, CV" />
@@ -1394,8 +1430,8 @@
                                                   </uix:TargetAnchorable>
                                                 </uix:NSetText.Target>
                                               </uix:NSetText>
-                                              <Delay Duration="00:00:01" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_5" />
-                                              <uix:NClick ActivateBefore="True" ClickType="Double" DisplayName="Abrir ruta ouput" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_9" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Version="V5">
+                                              <Delay Duration="00:00:01" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_5" />
+                                              <uix:NClick ActivateBefore="True" ClickType="Double" DisplayName="Abrir ruta ouput" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_9" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Version="V5">
                                                 <uix:NClick.Target>
                                                   <uix:TargetAnchorable BrowserURL="chatgpt.com/c/68cdeb89-dc84-832c-a4fc-94e7ebfbe19f" CVScreenId="a749d195-f233-4c67-a63c-722573168dd8" CvElementArea="639, 649, 134, 40" CvTextArea="683, 661, 42, 18" CvTextArgument="Abrir" CvType="Button" DesignTimeRectangle="641, 652, 132, 39" DesignTimeScaleFactor="1.5" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Abrir' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Abrir' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='&amp;amp;Abrir' /&gt;" Guid="4ef77e43-9b58-46c5-ad44-1c126aa0c26c" InformativeScreenshot="ff9476f2e6021bedd6236011b9d477b7.png" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Abrir' /&gt;" SearchSteps="Selector, CV" Version="V6">
                                                     <uix:TargetAnchorable.PointOffset>
@@ -1414,8 +1450,8 @@
                                                   </uix:VerifyExecutionOptions>
                                                 </uix:NClick.VerifyOptions>
                                               </uix:NClick>
-                                              <Delay Duration="00:00:28" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_8" />
-                                              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Enter" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,253.33333333333334" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_12" InteractionMode="HardwareEvents" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V5">
+                                              <Delay Duration="00:00:28" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_8" />
+                                              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Enter" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,253.33333333333334" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_12" InteractionMode="HardwareEvents" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V5">
                                                 <uix:NKeyboardShortcuts.VerifyOptions>
                                                   <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
                                                     <uix:VerifyExecutionOptions.Retry>
@@ -1427,65 +1463,64 @@
                                                   </uix:VerifyExecutionOptions>
                                                 </uix:NKeyboardShortcuts.VerifyOptions>
                                               </uix:NKeyboardShortcuts>
-                                              <Delay Duration="00:05:00" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_16" />
-                                              <uix:NInjectJsScript InputParameter="{x:Null}" DisplayName="click Print formato" sap:VirtualizedContainerService.HintSize="452,196" sap2010:WorkflowViewState.IdRef="NInjectJsScript_58" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" ScriptCode="function() {&#xA;try {&#xA;     let elemento= document.getElementsByClassName('cursor-pointer')[3];&#xA;&#x9;  if (elemento) {&#xA;  &#x9;&#x9;elemento.click(); &#xA;&#x9;&#x9;} else {&#xA;  &#x9;&#x9;alert('El elemento NO existe');&#xA;&#x9;&#x9;}&#xA;    } catch (error) {&#xA;         return false;&#xA;    } finally {&#xA;        return true;&#xA;    }&#xA;};" Version="V5">
-                                                <uix:NInjectJsScript.ScriptOutput>
-                                                  <OutArgument x:TypeArguments="x:String">[var_buscarElementPrint]</OutArgument>
-                                                </uix:NInjectJsScript.ScriptOutput>
-                                              </uix:NInjectJsScript>
-                                              <If Condition="[var_buscarElementPrint=&quot;true&quot;.ToString]" sap:VirtualizedContainerService.HintSize="452,1420" sap2010:WorkflowViewState.IdRef="If_4">
-                                                <If.Then>
-                                                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,943.3333333333334" sap2010:WorkflowViewState.IdRef="Sequence_95">
-                                                    <sap:WorkflowViewStateService.ViewState>
-                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                      </scg:Dictionary>
-                                                    </sap:WorkflowViewStateService.ViewState>
-                                                    <Assign sap:VirtualizedContainerService.HintSize="416,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_136">
-                                                      <Assign.To>
-                                                        <OutArgument x:TypeArguments="x:String">[var_horaReplace]</OutArgument>
-                                                      </Assign.To>
-                                                      <Assign.Value>
-                                                        <InArgument x:TypeArguments="x:String">[var_horaInicio.Replace(":", "_")]</InArgument>
-                                                      </Assign.Value>
-                                                    </Assign>
-                                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" ClipboardMode="Never" DisplayName="Escribir ruta Ouput" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,254.66666666666666" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="HardwareEvents" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Text="[var_ruta_Output +&quot;SALIDA_&quot;+ var_DepurarCaracter+ &quot;_&quot;+var_salidaFormato +&quot;_&quot;+&quot;_CONVERSION.&quot;+var_salidaFormato + &quot;[k(Enter)][k(Enter)][k(Enter)]&quot;]" Version="V5">
-                                                      <uix:NTypeInto.Target>
-                                                        <uix:TargetAnchorable BrowserURL="chatgpt.com/c/68d3446e-e680-832a-a17b-513a4c8da45f" CVScreenId="d49bf84a-8e94-4fff-8c00-d35b1232a62e" CvElementArea="198, 535, 739, 36" CvType="InputBox" DesignTimeRectangle="202, 541, 710, 27" DesignTimeScaleFactor="1.5" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd aaname='Panel del explorador' cls='DirectUIHWND' /&gt;&lt;wnd aaname='Nombre de archivo:' cls='ComboBox' /&gt;&lt;wnd ctrlid='1001' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Panel del explorador' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd aaname='Nombre de archivo:' cls='ComboBox' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd ctrlid='1001' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;" Guid="284ce515-4c92-424c-8802-0d526d98b472" InformativeScreenshot="9a44b4964a4add93375d49a8b3f60958.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Guardar como' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6">
-                                                          <uix:TargetAnchorable.Anchors>
-                                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
-                                                              <uix:Target CVScreenId="d49bf84a-8e94-4fff-8c00-d35b1232a62e" CvTextArea="32, 546, 159, 16" CvTextArgument="Nombre de archivo:" CvType="Text" DesignTimeRectangle="26, 538, 173, 33" ElementType="Text" FullSelectorArgument="&lt;wnd aaname='Panel del explorador' cls='DirectUIHWND' /&gt;&lt;ctrl name='Panel del explorador' role='pane' /&gt;&lt;ctrl name='Panel de diseño de carpeta' role='pane' /&gt;&lt;ctrl name='Panel de detalles' role='pane' /&gt;&lt;ctrl name='Nombre de archivo:' role='text' /&gt;" FuzzySelectorArgument="&lt;wnd aaname='Panel del explorador' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;ctrl name='Panel del explorador' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Panel de diseño de carpeta' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Panel de detalles' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Nombre de archivo:' role='text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Nombre de archivo:' /&gt;" Guid="9a3efa14-62fb-4c10-8a6a-9c2f7a6c62d0" SearchSteps="FuzzySelector, CV" />
-                                                            </scg:List>
-                                                          </uix:TargetAnchorable.Anchors>
-                                                          <uix:TargetAnchorable.PointOffset>
-                                                            <uix:PointOffset />
-                                                          </uix:TargetAnchorable.PointOffset>
-                                                        </uix:TargetAnchorable>
-                                                      </uix:NTypeInto.Target>
-                                                    </uix:NTypeInto>
-                                                    <Delay Duration="00:00:10" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_19" />
-                                                    <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="416,168.66666666666666" sap2010:WorkflowViewState.IdRef="KillProcess_3" ProcessName="chrome" />
-                                                    <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_19" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt; &quot; &amp;&quot; Finalza con éxito&quot; &amp; &quot; &gt;&quot; &amp;  var_Modulo_Proceso10]" UseDefaultEncoding="False" />
-                                                  </Sequence>
-                                                </If.Then>
-                                                <If.Else>
-                                                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,343.3333333333333" sap2010:WorkflowViewState.IdRef="Sequence_96">
-                                                    <sap:WorkflowViewStateService.ViewState>
-                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                      </scg:Dictionary>
-                                                    </sap:WorkflowViewStateService.ViewState>
-                                                    <TerminateWorkflow DisplayName="Terminate Workflow" Exception="[New Exception(&quot;Proceso abortado por validación&quot;)]" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_10" Reason="Falla JavaScript en buscar Objeto click descargar formato" />
-                                                    <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_20" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt;&quot; &amp;&quot; Error no encuentra objeto JavaScript&quot; &amp; &quot; &gt; &quot; &amp; var_Modulo_Proceso10]" UseDefaultEncoding="False" />
-                                                  </Sequence>
-                                                </If.Else>
-                                              </If>
+                                              <Delay Duration="00:01:20" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_53" />
+                                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''Descargar SALIDA_RESULT…''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_30" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable BrowserURL="chatgpt.com/c/68eb1bec-99c4-8326-9438-4fd42f4c4b66" CVScreenId="5d833bed-0e56-4716-b1bb-12e43abe8e2f" CvTextArea="626, 788, 478, 25" CvTextArgument="Descargar SALIDA_RESULTADO_CONVERSION.xlsx" CvType="Text" DesignTimeRectangle="628, 783, 474, 28" DesignTimeScaleFactor="1.3499999046325684" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='thread' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='thread' tag='A' type='' class='cursor-pointer' aaname='Descargar SALIDA_RESULTADO_CONVERSION.xlsx' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Descargar SALIDA_RESULTADO_CONVERSION.xlsx' /&gt;" Guid="0d2535a2-edc0-4469-b978-de35a326a8e7" InformativeScreenshot="83b4c4a07db57682114350b3c851c7b2.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Conversión de csv a xlsx' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                                                    <uix:TargetAnchorable.PointOffset>
+                                                      <uix:PointOffset />
+                                                    </uix:TargetAnchorable.PointOffset>
+                                                  </uix:TargetAnchorable>
+                                                </uix:NClick.Target>
+                                                <uix:NClick.VerifyOptions>
+                                                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                                    <uix:VerifyExecutionOptions.Retry>
+                                                      <InArgument x:TypeArguments="x:Boolean" />
+                                                    </uix:VerifyExecutionOptions.Retry>
+                                                    <uix:VerifyExecutionOptions.Timeout>
+                                                      <InArgument x:TypeArguments="x:Double" />
+                                                    </uix:VerifyExecutionOptions.Timeout>
+                                                  </uix:VerifyExecutionOptions>
+                                                </uix:NClick.VerifyOptions>
+                                              </uix:NClick>
+                                              <uix:NSetText DisplayName="Set Text 'Nombre de archivo'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,196" sap2010:WorkflowViewState.IdRef="NSetText_6" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Text="[var_ruta_Output +&quot;SALIDA_&quot;+ var_DepurarCaracter+ &quot;_&quot;+var_salidaFormato +&quot;_&quot;+&quot;_CONVERSION.&quot;+var_salidaFormato]" Version="V5">
+                                                <uix:NSetText.Target>
+                                                  <uix:TargetAnchorable BrowserURL="chatgpt.com/c/68ea90eb-5268-8325-bb1e-d7cb8089eaa0" CVScreenId="27d573c7-befa-4390-82fa-7e0bda501ac8" ContentHash="ocrou2DmL0ivZDwsTFDXvA" CvElementArea="197, 532, 743, 35" CvType="InputBox" DesignTimeRectangle="202, 538, 710, 27" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd aaname='Panel del explorador' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd aaname='Nombre de archivo:' cls='ComboBox' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd ctrlid='1001' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;" Guid="0a16f731-e81d-4771-b863-f5e55d393437" InformativeScreenshot="c2be098fbdd683e54abb849a2a20d14c.png" IsResponsive="True" Reference="Ku6UDECC40awjBxDvvOD0A/Jhqzpcoif06ut91OlJCnew" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Guardar como' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                                                    <uix:TargetAnchorable.Anchors>
+                                                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                                        <uix:Target CVScreenId="27d573c7-befa-4390-82fa-7e0bda501ac8" CvTextArea="32, 543, 159, 16" CvTextArgument="Nombre de archivo:" CvType="Text" DesignTimeRectangle="26, 535, 173, 33" ElementType="Text" FuzzySelectorArgument="&lt;wnd aaname='Panel del explorador' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;ctrl name='Panel del explorador' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Panel de diseño de carpeta' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Panel de detalles' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Nombre de archivo:' role='text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Nombre de archivo:' /&gt;" Guid="983f94de-7c02-45a4-993b-8c5d27cf40ce" SearchSteps="FuzzySelector, CV" />
+                                                      </scg:List>
+                                                    </uix:TargetAnchorable.Anchors>
+                                                  </uix:TargetAnchorable>
+                                                </uix:NSetText.Target>
+                                              </uix:NSetText>
+                                              <uix:NClick ActivateBefore="True" ClickType="Double" DisplayName="Click ''&amp;Guardar''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_28" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Version="V5">
+                                                <uix:NClick.Target>
+                                                  <uix:TargetAnchorable CVScreenId="e173f4d0-15aa-4465-8ffd-2ba6663051a1" CvElementArea="639, 647, 134, 40" CvTextArea="671, 660, 66, 18" CvTextArgument="Guardar" CvType="Button" DesignTimeRectangle="641, 649, 132, 39" DesignTimeScaleFactor="1.5" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Guardar' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Guardar' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='&amp;amp;Guardar' /&gt;" Guid="833aec66-c66d-4eac-88d2-64da3465b4e3" InformativeScreenshot="fcd6e33eb128f28e0ad9533641b72708.png" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Guardar como' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                                                    <uix:TargetAnchorable.PointOffset>
+                                                      <uix:PointOffset />
+                                                    </uix:TargetAnchorable.PointOffset>
+                                                  </uix:TargetAnchorable>
+                                                </uix:NClick.Target>
+                                                <uix:NClick.VerifyOptions>
+                                                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                                                    <uix:VerifyExecutionOptions.Retry>
+                                                      <InArgument x:TypeArguments="x:Boolean" />
+                                                    </uix:VerifyExecutionOptions.Retry>
+                                                    <uix:VerifyExecutionOptions.Timeout>
+                                                      <InArgument x:TypeArguments="x:Double" />
+                                                    </uix:VerifyExecutionOptions.Timeout>
+                                                  </uix:VerifyExecutionOptions>
+                                                </uix:NClick.VerifyOptions>
+                                              </uix:NClick>
+                                              <Delay Duration="00:00:10" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_54" />
+                                              <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="416,159.33333333333334" sap2010:WorkflowViewState.IdRef="KillProcess_13" ProcessName="chrome" />
                                             </Sequence>
                                           </Sequence>
                                         </ActivityAction>
                                       </uix:NApplicationCard.Body>
                                       <uix:NApplicationCard.TargetApp>
-                                        <uix:TargetApp Area="-11, -11, 1942, 1042" BrowserType="Chrome" ContentHash="YJDBGC4FxUGQWX4AubmIpQ" IconBase64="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" InformativeScreenshot="bd562b368ca3b297cf1935e3f4047d5c.jpg" Reference="Ku6UDECC40awjBxDvvOD0A/GQJ3BsO-C0SMIPAJwGoNXg" Selector="&lt;html app='chrome.exe' title='ChatGPT' /&gt;" Url="[var_UrlWeb]" Version="V2" />
+                                        <uix:TargetApp Area="-11, -11, 1942, 1042" BrowserType="Chrome" ContentHash="f9_MawUCQEOs1LaGzJeHxQ" IconBase64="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" InformativeScreenshot="bd562b368ca3b297cf1935e3f4047d5c.jpg" Reference="Ku6UDECC40awjBxDvvOD0A/GQJ3BsO-C0SMIPAJwGoNXg" Selector="&lt;html app='chrome.exe' title='ChatGPT' /&gt;" Url="[var_UrlWeb]" Version="V2" />
                                       </uix:NApplicationCard.TargetApp>
                                       <sap:WorkflowViewStateService.ViewState>
                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -1499,10 +1534,10 @@
                                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                             <av:Point x:Key="ShapeLocation">385,945</av:Point>
                                             <av:Size x:Key="ShapeSize">110,70</av:Size>
-                                            <av:PointCollection x:Key="ConnectorLocation">440,1015 440,1050</av:PointCollection>
+                                            <av:PointCollection x:Key="ConnectorLocation">440,1015 440,1045 450,1045 450,1050</av:PointCollection>
                                           </scg:Dictionary>
                                         </sap:WorkflowViewStateService.ViewState>
-                                        <Sequence DisplayName="contador+1" sap:VirtualizedContainerService.HintSize="450.00000000000006,227.33333333333337" sap2010:WorkflowViewState.IdRef="Sequence_321">
+                                        <Sequence DisplayName="contador+1" sap:VirtualizedContainerService.HintSize="450,227.33333333333337" sap2010:WorkflowViewState.IdRef="Sequence_321">
                                           <sap:WorkflowViewStateService.ViewState>
                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1523,22 +1558,22 @@
                                             <sap:WorkflowViewStateService.ViewState>
                                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                <av:Point x:Key="ShapeLocation">410,1050</av:Point>
+                                                <av:Point x:Key="ShapeLocation">420,1050</av:Point>
                                                 <av:Size x:Key="ShapeSize">60,60</av:Size>
-                                                <av:PointCollection x:Key="TrueConnector">440,1110 440,1155</av:PointCollection>
-                                                <av:PointCollection x:Key="FalseConnector">410,1080 380,1080 380,220 385,220</av:PointCollection>
+                                                <av:PointCollection x:Key="TrueConnector">450,1110 450,1140 440,1140 440,1145</av:PointCollection>
+                                                <av:PointCollection x:Key="FalseConnector">420,1080 355,1080 355,220 385,220</av:PointCollection>
                                               </scg:Dictionary>
                                             </sap:WorkflowViewStateService.ViewState>
                                             <FlowDecision.True>
                                               <FlowStep x:Name="__ReferenceID10" sap2010:WorkflowViewState.IdRef="FlowStep_5">
                                                 <sap:WorkflowViewStateService.ViewState>
                                                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                    <av:Point x:Key="ShapeLocation">385,1155</av:Point>
+                                                    <av:Point x:Key="ShapeLocation">385,1145</av:Point>
                                                     <av:Size x:Key="ShapeSize">110,70</av:Size>
-                                                    <av:PointCollection x:Key="ConnectorLocation">440,1225 440,1255</av:PointCollection>
+                                                    <av:PointCollection x:Key="ConnectorLocation">440,1215 440,1235</av:PointCollection>
                                                   </scg:Dictionary>
                                                 </sap:WorkflowViewStateService.ViewState>
-                                                <Sequence DisplayName="Envio Correo Usuario Final" sap:VirtualizedContainerService.HintSize="450.00000000000006,1986" sap2010:WorkflowViewState.IdRef="Sequence_216">
+                                                <Sequence DisplayName="Envio Correo Usuario Final" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_216">
                                                   <sap:WorkflowViewStateService.ViewState>
                                                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1634,12 +1669,12 @@
                                                   <FlowStep x:Name="__ReferenceID13" sap2010:WorkflowViewState.IdRef="FlowStep_1">
                                                     <sap:WorkflowViewStateService.ViewState>
                                                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                        <av:Point x:Key="ShapeLocation">385,1255</av:Point>
+                                                        <av:Point x:Key="ShapeLocation">385,1235</av:Point>
                                                         <av:Size x:Key="ShapeSize">110,70</av:Size>
-                                                        <av:PointCollection x:Key="ConnectorLocation">440,1325 440,1355</av:PointCollection>
+                                                        <av:PointCollection x:Key="ConnectorLocation">440,1305 440,1345</av:PointCollection>
                                                       </scg:Dictionary>
                                                     </sap:WorkflowViewStateService.ViewState>
-                                                    <Sequence DisplayName="Limpiar ruta input/ouput" sap:VirtualizedContainerService.HintSize="450.00000000000006,1172" sap2010:WorkflowViewState.IdRef="Sequence_326">
+                                                    <Sequence DisplayName="Limpiar ruta input/ouput" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_326">
                                                       <sap:WorkflowViewStateService.ViewState>
                                                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1670,11 +1705,11 @@
                                                       <FlowStep x:Name="__ReferenceID9" sap2010:WorkflowViewState.IdRef="FlowStep_2">
                                                         <sap:WorkflowViewStateService.ViewState>
                                                           <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                            <av:Point x:Key="ShapeLocation">385,1355</av:Point>
+                                                            <av:Point x:Key="ShapeLocation">385,1345</av:Point>
                                                             <av:Size x:Key="ShapeSize">110,70</av:Size>
                                                           </scg:Dictionary>
                                                         </sap:WorkflowViewStateService.ViewState>
-                                                        <Sequence DisplayName="Fin proceso" sap:VirtualizedContainerService.HintSize="450.00000000000006,338" sap2010:WorkflowViewState.IdRef="Sequence_213">
+                                                        <Sequence DisplayName="Fin proceso" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_213">
                                                           <sap:WorkflowViewStateService.ViewState>
                                                             <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -1711,7 +1746,7 @@
           </FlowStep>
         </FlowStep.Next>
       </FlowStep>
-      <FlowStep x:Name="__ReferenceID14" sap2010:WorkflowViewState.IdRef="FlowStep_2">
+      <FlowStep x:Name="__ReferenceID15" sap2010:WorkflowViewState.IdRef="FlowStep_2">
         <sap:WorkflowViewStateService.ViewState>
           <scg:Dictionary x:TypeArguments="x:String, x:Object">
             <av:Point x:Key="ShapeLocation">385,85</av:Point>
@@ -1758,6 +1793,183 @@
       <x:Reference>__ReferenceID11</x:Reference>
       <x:Reference>__ReferenceID12</x:Reference>
       <x:Reference>__ReferenceID13</x:Reference>
+      <FlowStep x:Name="__ReferenceID14" sap2010:WorkflowViewState.IdRef="FlowStep_2">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <av:Point x:Key="ShapeLocation">155,1115</av:Point>
+            <av:Size x:Key="ShapeSize">110,70</av:Size>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <Sequence sap:VirtualizedContainerService.HintSize="450,169.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_391">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="416,109.33333333333333" sap2010:WorkflowViewState.IdRef="MessageBox_29" Text="[&quot;Si Existe&quot;]" />
+        </Sequence>
+      </FlowStep>
+      <FlowDecision Condition="[varSalidaClickV=&quot;true&quot;]" DisplayName="Flow Decision" sap:VirtualizedContainerService.HintSize="60,60" sap2010:WorkflowViewState.IdRef="FlowDecision_14" True="{x:Reference __ReferenceID14}">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            <av:Point x:Key="ShapeLocation">200,1010</av:Point>
+            <av:Size x:Key="ShapeSize">60,60</av:Size>
+            <av:PointCollection x:Key="TrueConnector">230,1070 230,1100 210,1100 210,1115</av:PointCollection>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </FlowDecision>
+      <FlowStep sap2010:WorkflowViewState.IdRef="FlowStep_1">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <av:Point x:Key="ShapeLocation">195,875</av:Point>
+            <av:Size x:Key="ShapeSize">110,70</av:Size>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Conversión de CSV a XLSX(2)" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="518,3078.6666666666665" sap2010:WorkflowViewState.IdRef="NApplicationCard_12" InteractionMode="DebuggerApi" ScopeGuid="2a5ab797-649a-4571-bad5-e67cd3fe3ab9" Version="V2">
+          <uix:NApplicationCard.Body>
+            <ActivityAction x:TypeArguments="x:Object">
+              <ActivityAction.Argument>
+                <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+              </ActivityAction.Argument>
+              <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="484,2839.3333333333335" sap2010:WorkflowViewState.IdRef="Sequence_399">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <Sequence DisplayName="chatGPT5" sap:VirtualizedContainerService.HintSize="450,2776.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_400">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Delay Duration="00:00:07" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_67" />
+                  <uix:NInjectJsScript DisplayName="Mensaje" sap:VirtualizedContainerService.HintSize="416,196" sap2010:WorkflowViewState.IdRef="NInjectJsScript_20" InputParameter="[var_TextoMensajeIA]" ScopeIdentifier="2a5ab797-649a-4571-bad5-e67cd3fe3ab9" ScriptCode="[var_rutaJavascriptMensaje]" Version="V5">
+                    <uix:NInjectJsScript.ScriptOutput>
+                      <OutArgument x:TypeArguments="x:String">[var_SalidaJavaScriptMensaje]</OutArgument>
+                    </uix:NInjectJsScript.ScriptOutput>
+                  </uix:NInjectJsScript>
+                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Ctrl+U" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,253.33333333333334" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_18" InteractionMode="HardwareEvents" ScopeIdentifier="2a5ab797-649a-4571-bad5-e67cd3fe3ab9" Shortcuts="[d(hk)][d(ctrl)]u[u(ctrl)][u(hk)]" Version="V5">
+                    <uix:NKeyboardShortcuts.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NKeyboardShortcuts.VerifyOptions>
+                  </uix:NKeyboardShortcuts>
+                  <Delay Duration="00:00:03" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_68" />
+                  <uix:NSetText DisplayName="Escribir ruta Input" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,196" sap2010:WorkflowViewState.IdRef="NSetText_11" ScopeIdentifier="2a5ab797-649a-4571-bad5-e67cd3fe3ab9" Text="[var_ruta_Input + &quot;\&quot; +var_nombre_Archivo+ var_DepurarCaracter]" Version="V5">
+                    <uix:NSetText.Target>
+                      <uix:TargetAnchorable BrowserURL="chatgpt.com/c/68cde5ac-86a8-8327-aef3-fc1f019453b1" CVScreenId="07044aa8-fc23-4d28-904b-7dd62c2f9c7a" ContentHash="UzpB85M6u0STWYEBaULKCw" CvElementArea="358, 607, 266, 37" CvType="InputBox" DesignTimeRectangle="365, 615, 229, 25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd ctrlid='1148' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;&lt;wnd ctrlid='1148' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;&lt;wnd ctrlid='1148' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;" Guid="dd62b364-53b2-4ea6-a46c-606b79015d89" InformativeScreenshot="c29f8c72c296512822c9deefdf0922bf.png" IsResponsive="True" Reference="Ku6UDECC40awjBxDvvOD0A/YsQxSw9rREu2sqGKG8VwrA" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Abrir' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="07044aa8-fc23-4d28-904b-7dd62c2f9c7a" CvTextArea="194, 616, 159, 19" CvTextArgument="Nombre de archivo:" CvType="Text" DesignTimeRectangle="196, 614, 157, 25" ElementType="Text" FuzzySelectorArgument="&lt;wnd ctrlid='1090' title='&amp;amp;Nombre de archivo:' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='&amp;amp;Nombre de archivo:' /&gt;" Guid="2140e406-0071-475a-b0c1-20ecef43116f" SearchSteps="FuzzySelector, CV" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NSetText.Target>
+                  </uix:NSetText>
+                  <Delay Duration="00:00:01" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_69" />
+                  <uix:NClick ActivateBefore="True" ClickType="Double" DisplayName="Abrir ruta ouput" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_37" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="2a5ab797-649a-4571-bad5-e67cd3fe3ab9" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="chatgpt.com/c/68cdeb89-dc84-832c-a4fc-94e7ebfbe19f" CVScreenId="a749d195-f233-4c67-a63c-722573168dd8" CvElementArea="639, 649, 134, 40" CvTextArea="683, 661, 42, 18" CvTextArgument="Abrir" CvType="Button" DesignTimeRectangle="641, 652, 132, 39" DesignTimeScaleFactor="1.5" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Abrir' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Abrir' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='&amp;amp;Abrir' /&gt;" Guid="4ef77e43-9b58-46c5-ad44-1c126aa0c26c" InformativeScreenshot="ff9476f2e6021bedd6236011b9d477b7.png" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Abrir' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                        <uix:TargetAnchorable.PointOffset>
+                          <uix:PointOffset />
+                        </uix:TargetAnchorable.PointOffset>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                  </uix:NClick>
+                  <Delay Duration="00:00:28" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_70" />
+                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Enter" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,253.33333333333334" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_19" InteractionMode="HardwareEvents" ScopeIdentifier="2a5ab797-649a-4571-bad5-e67cd3fe3ab9" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V5">
+                    <uix:NKeyboardShortcuts.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NKeyboardShortcuts.VerifyOptions>
+                  </uix:NKeyboardShortcuts>
+                  <Delay Duration="00:01:20" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_71" />
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click ''Descargar SALIDA_RESULT…''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_38" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="chatgpt.com/c/68eb1bec-99c4-8326-9438-4fd42f4c4b66" CVScreenId="5d833bed-0e56-4716-b1bb-12e43abe8e2f" CvTextArea="626, 788, 478, 25" CvTextArgument="Descargar SALIDA_RESULTADO_CONVERSION.xlsx" CvType="Text" DesignTimeRectangle="628, 783, 474, 28" DesignTimeScaleFactor="1.3499999046325684" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='thread' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl parentid='thread' tag='A' type='' class='cursor-pointer' aaname='Descargar SALIDA_RESULTADO_CONVERSION.xlsx' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Descargar SALIDA_RESULTADO_CONVERSION.xlsx' /&gt;" Guid="0d2535a2-edc0-4469-b978-de35a326a8e7" InformativeScreenshot="83b4c4a07db57682114350b3c851c7b2.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Conversión de csv a xlsx' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                        <uix:TargetAnchorable.PointOffset>
+                          <uix:PointOffset />
+                        </uix:TargetAnchorable.PointOffset>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                  </uix:NClick>
+                  <uix:NSetText DisplayName="Set Text 'Nombre de archivo'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,196" sap2010:WorkflowViewState.IdRef="NSetText_12" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Text="[var_ruta_Output +&quot;SALIDA_&quot;+ var_DepurarCaracter+ &quot;_&quot;+var_salidaFormato +&quot;_&quot;+&quot;_CONVERSION.&quot;+var_salidaFormato]" Version="V5">
+                    <uix:NSetText.Target>
+                      <uix:TargetAnchorable BrowserURL="chatgpt.com/c/68ea90eb-5268-8325-bb1e-d7cb8089eaa0" CVScreenId="27d573c7-befa-4390-82fa-7e0bda501ac8" ContentHash="ocrou2DmL0ivZDwsTFDXvA" CvElementArea="197, 532, 743, 35" CvType="InputBox" DesignTimeRectangle="202, 538, 710, 27" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd aaname='Panel del explorador' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd aaname='Nombre de archivo:' cls='ComboBox' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd ctrlid='1001' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;" Guid="0a16f731-e81d-4771-b863-f5e55d393437" InformativeScreenshot="c2be098fbdd683e54abb849a2a20d14c.png" IsResponsive="True" Reference="Ku6UDECC40awjBxDvvOD0A/Jhqzpcoif06ut91OlJCnew" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Guardar como' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target CVScreenId="27d573c7-befa-4390-82fa-7e0bda501ac8" CvTextArea="32, 543, 159, 16" CvTextArgument="Nombre de archivo:" CvType="Text" DesignTimeRectangle="26, 535, 173, 33" ElementType="Text" FuzzySelectorArgument="&lt;wnd aaname='Panel del explorador' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;ctrl name='Panel del explorador' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Panel de diseño de carpeta' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Panel de detalles' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Nombre de archivo:' role='text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='Nombre de archivo:' /&gt;" Guid="983f94de-7c02-45a4-993b-8c5d27cf40ce" SearchSteps="FuzzySelector, CV" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NSetText.Target>
+                  </uix:NSetText>
+                  <uix:NClick ActivateBefore="True" ClickType="Double" DisplayName="Click ''&amp;Guardar''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_39" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable CVScreenId="e173f4d0-15aa-4465-8ffd-2ba6663051a1" CvElementArea="639, 647, 134, 40" CvTextArea="671, 660, 66, 18" CvTextArgument="Guardar" CvType="Button" DesignTimeRectangle="641, 649, 132, 39" DesignTimeScaleFactor="1.5" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Guardar' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Guardar' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='&amp;amp;Guardar' /&gt;" Guid="833aec66-c66d-4eac-88d2-64da3465b4e3" InformativeScreenshot="fcd6e33eb128f28e0ad9533641b72708.png" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Guardar como' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                        <uix:TargetAnchorable.PointOffset>
+                          <uix:PointOffset />
+                        </uix:TargetAnchorable.PointOffset>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                        <uix:VerifyExecutionOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionOptions.Retry>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                  </uix:NClick>
+                  <Delay Duration="00:00:10" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_72" />
+                  <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="416,162" sap2010:WorkflowViewState.IdRef="KillProcess_16" ProcessName="chrome" />
+                </Sequence>
+              </Sequence>
+            </ActivityAction>
+          </uix:NApplicationCard.Body>
+          <uix:NApplicationCard.TargetApp>
+            <uix:TargetApp Area="-11, -11, 1942, 1042" BrowserType="Chrome" ContentHash="NYvUDeetSU6kyxhVq6PEHQ" IconBase64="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" InformativeScreenshot="9b23e24ce7bc511210ec0ee55422d35f.jpg" Reference="Ku6UDECC40awjBxDvvOD0A/UgdEDEtrzUqZJEVtsExWlQ" Selector="&lt;html app='chrome.exe' title='Conversión de CSV a XLSX' /&gt;" Url="[var_UrlWeb]" Version="V2" />
+          </uix:NApplicationCard.TargetApp>
+        </uix:NApplicationCard>
+      </FlowStep>
     </Flowchart>
   </Sequence>
 </Activity>
