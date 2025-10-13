@@ -1382,7 +1382,7 @@
                                         <av:PointCollection x:Key="ConnectorLocation">440,925 440,955</av:PointCollection>
                                       </scg:Dictionary>
                                     </sap:WorkflowViewStateService.ViewState>
-                                    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Chrome ChatGPT(2)" HealingAgentBehavior="RecommendationOnly" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="NApplicationCard_13" InteractionMode="DebuggerApi" ScopeGuid="630ef48a-a083-402a-9abf-9b652bad824d" Version="V2" WebDriverMode="Disabled">
+                                    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Chrome ChatGPT5" HealingAgentBehavior="RecommendationOnly" sap:VirtualizedContainerService.HintSize="554,3462.6666666666665" sap2010:WorkflowViewState.IdRef="NApplicationCard_13" InteractionMode="DebuggerApi" ScopeGuid="630ef48a-a083-402a-9abf-9b652bad824d" Version="V2" WebDriverMode="Disabled">
                                       <uix:NApplicationCard.Body>
                                         <ActivityAction x:TypeArguments="x:Object">
                                           <ActivityAction.Argument>
@@ -1463,7 +1463,7 @@
                                                   </uix:VerifyExecutionOptions>
                                                 </uix:NKeyboardShortcuts.VerifyOptions>
                                               </uix:NKeyboardShortcuts>
-                                              <Delay Duration="00:02:00" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_77" />
+                                              <Delay Duration="00:02:10" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_77" />
                                               <If Condition="[var_Contador=0]" sap:VirtualizedContainerService.HintSize="452,633.3333333333334" sap2010:WorkflowViewState.IdRef="If_38">
                                                 <If.Then>
                                                   <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,246.66666666666666" sap2010:WorkflowViewState.IdRef="Sequence_404">
