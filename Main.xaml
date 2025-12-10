@@ -109,6 +109,9 @@
       <x:String>UiPath.Core.Activities.Storage</x:String>
       <x:String>UiPath.Core.Activities.Orchestrator</x:String>
       <x:String>System.Web.Services.Description</x:String>
+      <x:String>Org.BouncyCastle.Asn1.X509</x:String>
+      <x:String>Org.BouncyCastle.Asn1</x:String>
+      <x:String>CsvHelper.TypeConversion</x:String>
     </sco:Collection>
   </TextExpression.NamespacesForImplementation>
   <TextExpression.ReferencesForImplementation>
@@ -213,6 +216,7 @@
       <AssemblyReference>DocumentFormat.OpenXml</AssemblyReference>
       <AssemblyReference>DocumentFormat.OpenXml.Framework</AssemblyReference>
       <AssemblyReference>System.Web.Services.Description</AssemblyReference>
+      <AssemblyReference>CsvHelper</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
   <sap:WorkflowViewStateService.ViewState>
@@ -246,18 +250,10 @@
       <Variable x:TypeArguments="x:String" Name="var_delimitarFormatoCSV" />
       <Variable x:TypeArguments="x:String" Name="var_delimitarFormatoJSON" />
       <Variable x:TypeArguments="x:String" Name="var_delimitarFormatoTXT" />
-      <Variable x:TypeArguments="x:Int32" Name="var_contador">
-        <Variable.Default>
-          <Literal x:TypeArguments="x:Int32" />
-        </Variable.Default>
-      </Variable>
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="var_contador" />
       <Variable x:TypeArguments="x:String" Name="var_horaFin" />
       <Variable x:TypeArguments="x:String" Name="var_FolderPathOutput" />
-      <Variable x:TypeArguments="x:Int32" Name="var_cantidadArchivoInput">
-        <Variable.Default>
-          <Literal x:TypeArguments="x:Int32" />
-        </Variable.Default>
-      </Variable>
+      <Variable x:TypeArguments="x:Int32" Default="0" Name="var_cantidadArchivoInput" />
       <Variable x:TypeArguments="s:String[]" Name="var_rutaArchivosEntrada" />
       <Variable x:TypeArguments="x:String" Name="var_horaReplace" />
       <Variable x:TypeArguments="x:String" Name="var_buscarElementClick" />
@@ -270,11 +266,7 @@
     </sap:WorkflowViewStateService.ViewState>
     <Flowchart DisplayName="Main" sap:VirtualizedContainerService.HintSize="627.3333333333334,337.65666666666664" sap2010:WorkflowViewState.IdRef="Flowchart_1">
       <Flowchart.Variables>
-        <Variable x:TypeArguments="x:Int32" Name="var_Pos">
-          <Variable.Default>
-            <Literal x:TypeArguments="x:Int32" />
-          </Variable.Default>
-        </Variable>
+        <Variable x:TypeArguments="x:Int32" Default="0" Name="var_Pos" />
         <Variable x:TypeArguments="x:String" Name="var_ContenidoArchivo" />
         <Variable x:TypeArguments="x:Int32" Default="0" Name="var_Contador" />
         <Variable x:TypeArguments="x:String" Name="var_Rutas" />
@@ -283,11 +275,7 @@
         <Variable x:TypeArguments="x:String" Name="var_nombre_Archivo" />
         <Variable x:TypeArguments="x:String" Name="var_ruta_Log" />
         <Variable x:TypeArguments="s:String[]" Name="var_FolderPath" />
-        <Variable x:TypeArguments="x:Int32" Name="var_ExisteFolder">
-          <Variable.Default>
-            <Literal x:TypeArguments="x:Int32" />
-          </Variable.Default>
-        </Variable>
+        <Variable x:TypeArguments="x:Int32" Default="0" Name="var_ExisteFolder" />
         <Variable x:TypeArguments="x:String" Name="var_MensajeDetectarextension" />
         <Variable x:TypeArguments="x:String" Name="var_MensajeEntradaArchivo" />
         <Variable x:TypeArguments="x:String" Name="var_MensajeFileNoExiste" />
@@ -300,21 +288,9 @@
         <Variable x:TypeArguments="x:String" Name="var_DepurarCaracter" />
         <Variable x:TypeArguments="x:String" Name="var_rutaRelativa" />
         <Variable x:TypeArguments="x:String" Name="var_NombreArchivoLog" />
-        <Variable x:TypeArguments="x:Int32" Name="var_CantidadArchivos">
-          <Variable.Default>
-            <Literal x:TypeArguments="x:Int32" />
-          </Variable.Default>
-        </Variable>
-        <Variable x:TypeArguments="x:Int32" Name="var_CantidadArchivoConvertir">
-          <Variable.Default>
-            <Literal x:TypeArguments="x:Int32" />
-          </Variable.Default>
-        </Variable>
-        <Variable x:TypeArguments="x:Int32" Name="var_CantidadArchivosV2">
-          <Variable.Default>
-            <Literal x:TypeArguments="x:Int32" />
-          </Variable.Default>
-        </Variable>
+        <Variable x:TypeArguments="x:Int32" Default="0" Name="var_CantidadArchivos" />
+        <Variable x:TypeArguments="x:Int32" Default="0" Name="var_CantidadArchivoConvertir" />
+        <Variable x:TypeArguments="x:Int32" Default="0" Name="var_CantidadArchivosV2" />
         <Variable x:TypeArguments="x:String" Name="var_Modulo_Proceso4" />
         <Variable x:TypeArguments="x:String" Name="var_MensajeLimiteArchivo" />
         <Variable x:TypeArguments="x:String" Name="var_TituloConvFormato" />
@@ -357,11 +333,7 @@
         <Variable x:TypeArguments="x:String" Name="var_emailCC" />
         <Variable x:TypeArguments="x:String" Name="var_bodyCorreo" />
         <Variable x:TypeArguments="s:String[]" Name="var_FolderPath_1" />
-        <Variable x:TypeArguments="x:Int32" Name="var_ExisteFolder_1">
-          <Variable.Default>
-            <Literal x:TypeArguments="x:Int32" />
-          </Variable.Default>
-        </Variable>
+        <Variable x:TypeArguments="x:Int32" Default="0" Name="var_ExisteFolder_1" />
         <Variable x:TypeArguments="s:String[]" Name="var_rutaArchivosSalida" />
         <Variable x:TypeArguments="x:String" Name="var_resultArchivoEntrada" />
         <Variable x:TypeArguments="x:String" Name="var_resultArchivoSalida" />
@@ -373,6 +345,9 @@
         <Variable x:TypeArguments="x:String" Name="var_getDescarga" />
         <Variable x:TypeArguments="x:String" Name="varSalidaClick" />
         <Variable x:TypeArguments="x:String" Name="varSalidaClickV" />
+        <Variable x:TypeArguments="x:String" Name="var_clickDescargaFormato" />
+        <Variable x:TypeArguments="x:String" Name="var_elementDescarga" />
+        <Variable x:TypeArguments="x:TimeSpan" Name="var_deleyClicDescarga" />
       </Flowchart.Variables>
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
@@ -395,9 +370,9 @@
             <av:PointCollection x:Key="ConnectorLocation">440,255 440,275</av:PointCollection>
           </scg:Dictionary>
         </sap:WorkflowViewStateService.ViewState>
-        <TryCatch DisplayName="Leer Variable" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="TryCatch_6">
+        <TryCatch DisplayName="Leer Variable" sap:VirtualizedContainerService.HintSize="480.66666666666674,2052.6666666666665" sap2010:WorkflowViewState.IdRef="TryCatch_6">
           <TryCatch.Try>
-            <ui:MultipleAssign DisplayName="Leer Variables" sap:VirtualizedContainerService.HintSize="477.3333333333333,1344" sap2010:WorkflowViewState.IdRef="MultipleAssign_2">
+            <ui:MultipleAssign DisplayName="Leer Variables" sap:VirtualizedContainerService.HintSize="478.6666666666667,1436" sap2010:WorkflowViewState.IdRef="MultipleAssign_2">
               <ui:MultipleAssign.AssignOperations>
                 <scg:List x:TypeArguments="ui:AssignOperation" Capacity="64">
                   <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_2">
@@ -728,6 +703,36 @@
                       <InArgument x:TypeArguments="x:String" xml:space="preserve">[System.Text.RegularExpressions.Regex.Match(  var_ContenidoArchivo, "modulo\.proceso\.13=""([^""]+)""").Groups(1).Value]</InArgument>
                     </ui:AssignOperation.Value>
                   </ui:AssignOperation>
+                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_51">
+                    <ui:AssignOperation.To>
+                      <OutArgument x:TypeArguments="x:String">[var_clickDescargaFormato]</OutArgument>
+                    </ui:AssignOperation.To>
+                    <ui:AssignOperation.Value>
+                      <InArgument x:TypeArguments="x:String" xml:space="preserve">[System.Text.RegularExpressions.Regex.Match(  var_ContenidoArchivo, "indice\.descarga\.click=""([^""]+)""").Groups(1).Value]</InArgument>
+                    </ui:AssignOperation.Value>
+                  </ui:AssignOperation>
+                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_52">
+                    <ui:AssignOperation.To>
+                      <OutArgument x:TypeArguments="x:String">[var_elementDescarga]</OutArgument>
+                    </ui:AssignOperation.To>
+                    <ui:AssignOperation.Value>
+                      <InArgument x:TypeArguments="x:String" xml:space="preserve">[System.Text.RegularExpressions.Regex.Match(  var_ContenidoArchivo, "elemento\.descarga\.formato=""([^""]+)""").Groups(1).Value]</InArgument>
+                    </ui:AssignOperation.Value>
+                  </ui:AssignOperation>
+                  <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_53">
+                    <ui:AssignOperation.To>
+                      <OutArgument x:TypeArguments="x:TimeSpan">[var_deleyClicDescarga]</OutArgument>
+                    </ui:AssignOperation.To>
+                    <ui:AssignOperation.Value>
+                      <InArgument x:TypeArguments="x:TimeSpan" xml:space="preserve">[TimeSpan.Parse(
+    Regex.Replace(
+        Regex.Match(var_ContenidoArchivo, "deley\.click\.DescargaFormato=""([^""]+)""").Groups(1).Value,
+        "(\d{2})h\s+(\d{2})m\s+(\d{2}\.\d{3})s",
+        "$1:$2:$3"
+    )
+)]</InArgument>
+                    </ui:AssignOperation.Value>
+                  </ui:AssignOperation>
                 </scg:List>
               </ui:MultipleAssign.AssignOperations>
               <sap:WorkflowViewStateService.ViewState>
@@ -743,25 +748,25 @@
                 <ActivityAction.Argument>
                   <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
                 </ActivityAction.Argument>
-                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="477.3333333333333,219.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_119">
+                <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="478.6666666666667,227.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_119">
                   <sap:WorkflowViewStateService.ViewState>
                     <scg:Dictionary x:TypeArguments="x:String, x:Object">
                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     </scg:Dictionary>
                   </sap:WorkflowViewStateService.ViewState>
-                  <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="443.3333333333333,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_10" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt; &quot; &amp;  &quot;Falla validar proceso:&gt;Validar&quot; &amp; &quot;Leer Variables&quot;]" UseDefaultEncoding="False" />
+                  <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="444.6666666666667,163.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_10" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt; &quot; &amp;  &quot;Falla validar proceso:&gt;Validar&quot; &amp; &quot;Leer Variables&quot;]" UseDefaultEncoding="False" />
                 </Sequence>
               </ActivityAction>
             </Catch>
           </TryCatch.Catches>
           <TryCatch.Finally>
-            <Sequence DisplayName="Finalmente" sap:VirtualizedContainerService.HintSize="477.3333333333333,219.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_117">
+            <Sequence DisplayName="Finalmente" sap:VirtualizedContainerService.HintSize="478.6666666666667,227.33333333333334" sap2010:WorkflowViewState.IdRef="Sequence_117">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="443.3333333333333,159.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_11" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt; &quot; &amp;  &quot;Finalza con éxito.  Modulo&quot; &amp; &quot; &gt; &quot; &amp; var_ModuloProceso2]" UseDefaultEncoding="False" />
+              <ui:AppendLine File="{x:Null}" DisplayName="Append Line" FileName="[var_ruta_Log + &quot;/&quot; +  var_NombreArchivoLog]" sap:VirtualizedContainerService.HintSize="444.6666666666667,163.33333333333334" sap2010:WorkflowViewState.IdRef="AppendLine_11" Text="[Now.ToString(&quot;yyyy-MM-dd HH:mm:ss&quot;) &amp; &quot; &lt; &quot; &amp;  &quot;Finalza con éxito.  Modulo&quot; &amp; &quot; &gt; &quot; &amp; var_ModuloProceso2]" UseDefaultEncoding="False" />
             </Sequence>
           </TryCatch.Finally>
         </TryCatch>
@@ -780,13 +785,15 @@
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <Sequence DisplayName="Entrada de archivo " sap:VirtualizedContainerService.HintSize="522,2686.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_251">
+              <Sequence DisplayName="Entrada de archivo " sap:VirtualizedContainerService.HintSize="522,2974" sap2010:WorkflowViewState.IdRef="Sequence_251">
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
                     <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     <x:Boolean x:Key="IsPinned">False</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
+                <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Bandeja de mensajes" sap:VirtualizedContainerService.HintSize="488,118.66666666666667" sap2010:WorkflowViewState.IdRef="MessageBox_20" Text="[var_deleyClicDescarga]" />
+                <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="488,168.66666666666666" sap2010:WorkflowViewState.IdRef="KillProcess_18" ProcessName="chrome" />
                 <Assign sap:VirtualizedContainerService.HintSize="488,176.66666666666666" sap2010:WorkflowViewState.IdRef="Assign_107">
                   <Assign.To>
                     <OutArgument x:TypeArguments="s:String[]">[var_FolderPath]</OutArgument>
@@ -1382,31 +1389,31 @@
                                         <av:PointCollection x:Key="ConnectorLocation">440,925 440,955</av:PointCollection>
                                       </scg:Dictionary>
                                     </sap:WorkflowViewStateService.ViewState>
-                                    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Chrome ChatGPT5" HealingAgentBehavior="RecommendationOnly" sap:VirtualizedContainerService.HintSize="554,3462.6666666666665" sap2010:WorkflowViewState.IdRef="NApplicationCard_13" InteractionMode="DebuggerApi" ScopeGuid="630ef48a-a083-402a-9abf-9b652bad824d" Version="V2" WebDriverMode="Disabled">
+                                    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Chrome ChatGPT5" HealingAgentBehavior="RecommendationOnly" sap:VirtualizedContainerService.HintSize="518,3221.3333333333335" sap2010:WorkflowViewState.IdRef="NApplicationCard_13" InteractionMode="DebuggerApi" ScopeGuid="630ef48a-a083-402a-9abf-9b652bad824d" Version="V2" WebDriverMode="Disabled">
                                       <uix:NApplicationCard.Body>
                                         <ActivityAction x:TypeArguments="x:Object">
                                           <ActivityAction.Argument>
                                             <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
                                           </ActivityAction.Argument>
-                                          <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="520,3243.3333333333335" sap2010:WorkflowViewState.IdRef="Sequence_402">
+                                          <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="484,2998" sap2010:WorkflowViewState.IdRef="Sequence_402">
                                             <sap:WorkflowViewStateService.ViewState>
                                               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                               </scg:Dictionary>
                                             </sap:WorkflowViewStateService.ViewState>
-                                            <Sequence DisplayName="chatGPT5" sap:VirtualizedContainerService.HintSize="486,3180.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_401">
+                                            <Sequence DisplayName="chatGPT5" sap:VirtualizedContainerService.HintSize="450,2931.3333333333335" sap2010:WorkflowViewState.IdRef="Sequence_401">
                                               <sap:WorkflowViewStateService.ViewState>
                                                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                                 </scg:Dictionary>
                                               </sap:WorkflowViewStateService.ViewState>
-                                              <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_73" />
-                                              <uix:NInjectJsScript DisplayName="Mensaje" sap:VirtualizedContainerService.HintSize="452,196" sap2010:WorkflowViewState.IdRef="NInjectJsScript_21" InputParameter="[var_TextoMensajeIA]" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" ScriptCode="[var_rutaJavascriptMensaje]" Version="V5">
+                                              <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="416,128" sap2010:WorkflowViewState.IdRef="Delay_73" />
+                                              <uix:NInjectJsScript DisplayName="Mensaje" sap:VirtualizedContainerService.HintSize="416,200" sap2010:WorkflowViewState.IdRef="NInjectJsScript_21" InputParameter="[var_TextoMensajeIA]" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" ScriptCode="[var_rutaJavascriptMensaje]" Version="V5">
                                                 <uix:NInjectJsScript.ScriptOutput>
                                                   <OutArgument x:TypeArguments="x:String">[var_SalidaJavaScriptMensaje]</OutArgument>
                                                 </uix:NInjectJsScript.ScriptOutput>
                                               </uix:NInjectJsScript>
-                                              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Ctrl+U" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,253.33333333333334" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_20" InteractionMode="HardwareEvents" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Shortcuts="[d(hk)][d(ctrl)]u[u(ctrl)][u(hk)]" Version="V5">
+                                              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Ctrl+U" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,262.6666666666667" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_20" InteractionMode="HardwareEvents" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Shortcuts="[d(hk)][d(ctrl)]u[u(ctrl)][u(hk)]" Version="V5">
                                                 <uix:NKeyboardShortcuts.VerifyOptions>
                                                   <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
                                                     <uix:VerifyExecutionOptions.Retry>
@@ -1418,8 +1425,8 @@
                                                   </uix:VerifyExecutionOptions>
                                                 </uix:NKeyboardShortcuts.VerifyOptions>
                                               </uix:NKeyboardShortcuts>
-                                              <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_74" />
-                                              <uix:NSetText DisplayName="Escribir ruta Input" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,196" sap2010:WorkflowViewState.IdRef="NSetText_14" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Text="[var_ruta_Input + &quot;\&quot; +var_nombre_Archivo+ var_DepurarCaracter]" Version="V5">
+                                              <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="416,128" sap2010:WorkflowViewState.IdRef="Delay_74" />
+                                              <uix:NSetText DisplayName="Escribir ruta Input" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,200" sap2010:WorkflowViewState.IdRef="NSetText_14" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Text="[var_ruta_Input + &quot;\&quot; +var_nombre_Archivo+ var_DepurarCaracter]" Version="V5">
                                                 <uix:NSetText.Target>
                                                   <uix:TargetAnchorable BrowserURL="chatgpt.com/c/68cde5ac-86a8-8327-aef3-fc1f019453b1" CVScreenId="07044aa8-fc23-4d28-904b-7dd62c2f9c7a" ContentHash="MvK_LrxlXkSOyJd4iDupQg" CvElementArea="358, 607, 266, 37" CvType="InputBox" DesignTimeRectangle="365, 615, 229, 25" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd ctrlid='1148' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;&lt;wnd ctrlid='1148' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;&lt;wnd ctrlid='1148' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;" Guid="dd62b364-53b2-4ea6-a46c-606b79015d89" InformativeScreenshot="c29f8c72c296512822c9deefdf0922bf.png" IsResponsive="True" Reference="Ku6UDECC40awjBxDvvOD0A/YsQxSw9rREu2sqGKG8VwrA" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Abrir' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                                                     <uix:TargetAnchorable.Anchors>
@@ -1430,8 +1437,8 @@
                                                   </uix:TargetAnchorable>
                                                 </uix:NSetText.Target>
                                               </uix:NSetText>
-                                              <Delay Duration="00:00:01" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_75" />
-                                              <uix:NClick ActivateBefore="True" ClickType="Double" DisplayName="Abrir ruta ouput" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_42" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Version="V5">
+                                              <Delay Duration="00:00:01" sap:VirtualizedContainerService.HintSize="416,128" sap2010:WorkflowViewState.IdRef="Delay_75" />
+                                              <uix:NClick ActivateBefore="True" ClickType="Double" DisplayName="Abrir ruta ouput" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,234.66666666666666" sap2010:WorkflowViewState.IdRef="NClick_42" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Version="V5">
                                                 <uix:NClick.Target>
                                                   <uix:TargetAnchorable BrowserURL="chatgpt.com/c/68cdeb89-dc84-832c-a4fc-94e7ebfbe19f" CVScreenId="a749d195-f233-4c67-a63c-722573168dd8" CvElementArea="639, 649, 134, 40" CvTextArea="683, 661, 42, 18" CvTextArgument="Abrir" CvType="Button" DesignTimeRectangle="641, 652, 132, 39" DesignTimeScaleFactor="1.5" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Abrir' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Abrir' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='&amp;amp;Abrir' /&gt;" Guid="4ef77e43-9b58-46c5-ad44-1c126aa0c26c" InformativeScreenshot="ff9476f2e6021bedd6236011b9d477b7.png" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Abrir' /&gt;" SearchSteps="Selector, CV" Version="V6">
                                                     <uix:TargetAnchorable.PointOffset>
@@ -1450,8 +1457,8 @@
                                                   </uix:VerifyExecutionOptions>
                                                 </uix:NClick.VerifyOptions>
                                               </uix:NClick>
-                                              <Delay Duration="00:00:28" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_76" />
-                                              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Enter" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,253.33333333333334" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_21" InteractionMode="HardwareEvents" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V5">
+                                              <Delay Duration="00:00:28" sap:VirtualizedContainerService.HintSize="416,128" sap2010:WorkflowViewState.IdRef="Delay_76" />
+                                              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Enter" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,262.6666666666667" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_21" InteractionMode="HardwareEvents" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V5">
                                                 <uix:NKeyboardShortcuts.VerifyOptions>
                                                   <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
                                                     <uix:VerifyExecutionOptions.Retry>
@@ -1463,30 +1470,10 @@
                                                   </uix:VerifyExecutionOptions>
                                                 </uix:NKeyboardShortcuts.VerifyOptions>
                                               </uix:NKeyboardShortcuts>
-                                              <Delay Duration="00:02:10" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_77" />
-                                              <If Condition="[var_Contador=0]" sap:VirtualizedContainerService.HintSize="452,633.3333333333334" sap2010:WorkflowViewState.IdRef="If_38">
-                                                <If.Then>
-                                                  <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,246.66666666666666" sap2010:WorkflowViewState.IdRef="Sequence_404">
-                                                    <sap:WorkflowViewStateService.ViewState>
-                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                      </scg:Dictionary>
-                                                    </sap:WorkflowViewStateService.ViewState>
-                                                    <uix:NInjectJsScript InputParameter="{x:Null}" ScriptOutput="{x:Null}" DisplayName="Inject Js Script" sap:VirtualizedContainerService.HintSize="416,186.66666666666666" sap2010:WorkflowViewState.IdRef="NInjectJsScript_26" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" ScriptCode="function() {&#xD;&#xA;try {&#xD;&#xA;     let elemento= document.getElementsByClassName('cursor-pointer')[2];&#xD;&#xA;&#x9;  if (elemento) {&#xD;&#xA;  &#x9;&#x9;elemento.click(); &#xD;&#xA;&#x9;&#x9;return true&#xD;&#xA;&#x9;&#x9;} else {&#xD;&#xA;&#x9;&#x9;return false;&#xD;&#xA;&#x9;&#x9;}&#xD;&#xA;&#x9;&#x9;&#xD;&#xA;    } catch (error) {&#xD;&#xA;         return false;&#xD;&#xA;    } finally {&#xD;&#xA;        return false;&#xD;&#xA;    }&#xD;&#xA;};" Version="V5" />
-                                                  </Sequence>
-                                                </If.Then>
-                                                <If.Else>
-                                                  <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,246.66666666666666" sap2010:WorkflowViewState.IdRef="Sequence_405">
-                                                    <sap:WorkflowViewStateService.ViewState>
-                                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                                                      </scg:Dictionary>
-                                                    </sap:WorkflowViewStateService.ViewState>
-                                                    <uix:NInjectJsScript InputParameter="{x:Null}" ScriptOutput="{x:Null}" DisplayName="Inject Js Script" sap:VirtualizedContainerService.HintSize="416,186.66666666666666" sap2010:WorkflowViewState.IdRef="NInjectJsScript_27" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" ScriptCode="function() {&#xD;&#xA;try {&#xD;&#xA;     let elemento= document.getElementsByClassName('cursor-pointer')[3];&#xD;&#xA;&#x9;  if (elemento) {&#xD;&#xA;  &#x9;&#x9;elemento.click(); &#xD;&#xA;&#x9;&#x9;return true&#xD;&#xA;&#x9;&#x9;} else {&#xD;&#xA;&#x9;&#x9;return false;&#xD;&#xA;&#x9;&#x9;}&#xD;&#xA;&#x9;&#x9;&#xD;&#xA;    } catch (error) {&#xD;&#xA;         return false;&#xD;&#xA;    } finally {&#xD;&#xA;        return false;&#xD;&#xA;    }&#xD;&#xA;};" Version="V5" />
-                                                  </Sequence>
-                                                </If.Else>
-                                              </If>
-                                              <uix:NSetText DisplayName="Set Text 'Nombre de archivo'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,196" sap2010:WorkflowViewState.IdRef="NSetText_13" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Text="[var_ruta_Output +&quot;SALIDA_&quot;+ var_DepurarCaracter+ &quot;_&quot;+var_salidaFormato +&quot;_&quot;+&quot;_CONVERSION.&quot;+var_salidaFormato]" Version="V5">
+                                              <Delay Duration="[var_deleyClicDescarga]" sap:VirtualizedContainerService.HintSize="416,128" sap2010:WorkflowViewState.IdRef="Delay_77" />
+                                              <uix:NInjectJsScript ScriptOutput="{x:Null}" DisplayName="Inject Js Script" sap:VirtualizedContainerService.HintSize="416,200" sap2010:WorkflowViewState.IdRef="NInjectJsScript_31" InputParameter="[var_clickDescargaFormato]" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" ScriptCode="[var_rutajavaScriptClick]" Version="V5" />
+                                              <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_79" />
+                                              <uix:NSetText DisplayName="Set Text 'Nombre de archivo'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,196" sap2010:WorkflowViewState.IdRef="NSetText_13" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Text="[var_ruta_Output +&quot;SALIDA_&quot;+ var_DepurarCaracter+ &quot;_&quot;+var_salidaFormato +&quot;_&quot;+&quot;_CONVERSION.&quot;+var_salidaFormato]" Version="V5">
                                                 <uix:NSetText.Target>
                                                   <uix:TargetAnchorable BrowserURL="chatgpt.com/c/68ea90eb-5268-8325-bb1e-d7cb8089eaa0" CVScreenId="27d573c7-befa-4390-82fa-7e0bda501ac8" ContentHash="ocrou2DmL0ivZDwsTFDXvA" CvElementArea="197, 532, 743, 35" CvType="InputBox" DesignTimeRectangle="202, 538, 710, 27" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd aaname='Panel del explorador' cls='DirectUIHWND' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd aaname='Nombre de archivo:' cls='ComboBox' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;&lt;wnd ctrlid='1001' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' /&gt;" Guid="0a16f731-e81d-4771-b863-f5e55d393437" InformativeScreenshot="c2be098fbdd683e54abb849a2a20d14c.png" IsResponsive="True" Reference="Ku6UDECC40awjBxDvvOD0A/Jhqzpcoif06ut91OlJCnew" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Guardar como' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
                                                     <uix:TargetAnchorable.Anchors>
@@ -1497,7 +1484,7 @@
                                                   </uix:TargetAnchorable>
                                                 </uix:NSetText.Target>
                                               </uix:NSetText>
-                                              <uix:NClick ActivateBefore="True" ClickType="Double" DisplayName="Click ''&amp;Guardar''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_41" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Version="V5">
+                                              <uix:NClick ActivateBefore="True" ClickType="Double" DisplayName="Click ''&amp;Guardar''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_41" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="630ef48a-a083-402a-9abf-9b652bad824d" Version="V5">
                                                 <uix:NClick.Target>
                                                   <uix:TargetAnchorable CVScreenId="e173f4d0-15aa-4465-8ffd-2ba6663051a1" CvElementArea="639, 647, 134, 40" CvTextArea="671, 660, 66, 18" CvTextArgument="Guardar" CvType="Button" DesignTimeRectangle="641, 649, 132, 39" DesignTimeScaleFactor="1.5" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Guardar' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='1' title='&amp;amp;Guardar' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='&amp;amp;Guardar' /&gt;" Guid="833aec66-c66d-4eac-88d2-64da3465b4e3" InformativeScreenshot="fcd6e33eb128f28e0ad9533641b72708.png" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='#32770' title='Guardar como' /&gt;" SearchSteps="Selector, CV" Version="V6">
                                                     <uix:TargetAnchorable.PointOffset>
@@ -1516,8 +1503,8 @@
                                                   </uix:VerifyExecutionOptions>
                                                 </uix:NClick.VerifyOptions>
                                               </uix:NClick>
-                                              <Delay Duration="00:00:10" sap:VirtualizedContainerService.HintSize="452,124" sap2010:WorkflowViewState.IdRef="Delay_78" />
-                                              <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="452,162" sap2010:WorkflowViewState.IdRef="KillProcess_17" ProcessName="chrome" />
+                                              <Delay Duration="00:00:10" sap:VirtualizedContainerService.HintSize="416,124" sap2010:WorkflowViewState.IdRef="Delay_78" />
+                                              <ui:KillProcess AppliesTo="{x:Null}" ContinueOnError="{x:Null}" Process="{x:Null}" DisplayName="Kill Process" sap:VirtualizedContainerService.HintSize="416,162" sap2010:WorkflowViewState.IdRef="KillProcess_17" ProcessName="chrome" />
                                             </Sequence>
                                           </Sequence>
                                         </ActivityAction>

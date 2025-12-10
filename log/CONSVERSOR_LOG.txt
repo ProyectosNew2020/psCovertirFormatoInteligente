@@ -1136,3 +1136,541 @@
 2025-10-12 19:06:00 <  Envio de correo con éxito > Envio Correo Usuario Final
 2025-10-12 19:06:21 <  Finalza con éxito > Limpiar ruta input/ouput
 2025-10-12 19:06:23 <  Finalza con éxito > Fin proceso
+2025-10-13 12:32:09 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 12:32:09 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 12:32:16 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 12:32:16 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 12:32:16 --  Finalza con éxitoResultado Selección UI
+2025-10-13 12:35:26 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 12:35:26 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 12:36:33 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 12:36:33 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 12:36:33 --  Finalza con éxitoResultado Selección UI
+2025-10-13 12:36:36 <  Finalza con éxito >msj formato Duplicado
+2025-10-13 12:36:41 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 12:36:41 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 12:36:41 --  Finalza con éxitoResultado Selección UI
+2025-10-13 12:46:25 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 12:46:25 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 12:46:28 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 12:46:28 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 12:46:28 --  Finalza con éxitoResultado Selección UI
+2025-10-13 12:49:35 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 12:49:35 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 12:49:41 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 12:49:41 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 12:49:41 --  Finalza con éxitoResultado Selección UI
+2025-10-13 12:49:43 <  Finalza con éxito >msj formato Duplicado
+2025-10-13 12:49:46 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 12:49:46 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 12:49:46 --  Finalza con éxitoResultado Selección UI
+2025-10-13 12:54:52 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 12:54:52 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 12:54:56 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 12:54:56 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 12:54:56 --  Finalza con éxitoResultado Selección UI
+2025-10-13 12:58:04 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 12:58:04 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 12:58:45 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 12:58:45 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 12:58:45 --  Finalza con éxitoResultado Selección UI
+2025-10-13 13:07:00 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 13:07:00 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 13:07:03 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 13:07:03 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 13:07:03 --  Finalza con éxitoResultado Selección UI
+2025-10-13 13:10:11 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 13:10:11 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 13:10:49 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 13:10:49 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 13:10:49 --  Finalza con éxitoResultado Selección UI
+2025-10-13 13:14:06 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-13 13:14:26 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-13 13:14:31 <  Finalza con éxito > Fin proceso
+2025-10-13 13:39:44 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 13:39:44 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 13:42:31 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 13:42:31 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 13:42:34 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 13:42:35 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 13:42:35 --  Finalza con éxitoResultado Selección UI
+2025-10-13 13:45:52 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 13:45:52 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 13:45:56 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 13:45:56 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 13:45:56 --  Finalza con éxitoResultado Selección UI
+2025-10-13 13:49:23 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-13 13:49:43 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-13 13:49:48 <  Finalza con éxito > Fin proceso
+2025-10-13 14:33:47 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 14:33:47 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 14:34:44 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 14:34:44 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 14:35:30 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 14:35:30 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 14:35:30 --  Finalza con éxitoResultado Selección UI
+2025-10-13 14:42:08 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 14:42:08 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 14:42:23 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 14:42:23 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 14:42:23 --  Finalza con éxitoResultado Selección UI
+2025-10-13 14:46:47 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 14:46:47 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 14:46:51 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 14:46:51 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 14:46:51 --  Finalza con éxitoResultado Selección UI
+2025-10-13 14:52:36 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 14:52:36 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 14:52:45 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 14:52:45 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 14:52:45 --  Finalza con éxitoResultado Selección UI
+2025-10-13 14:57:56 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 14:57:56 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 14:58:48 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 14:58:48 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 14:58:48 --  Finalza con éxitoResultado Selección UI
+2025-10-13 15:03:51 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 15:03:51 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 15:03:54 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 15:03:54 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 15:03:54 --  Finalza con éxitoResultado Selección UI
+2025-10-13 15:07:41 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 15:07:41 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 15:07:45 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 15:07:45 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 15:07:45 --  Finalza con éxitoResultado Selección UI
+2025-10-13 15:11:17 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 15:11:18 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 15:11:24 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 15:11:24 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 15:11:24 --  Finalza con éxitoResultado Selección UI
+2025-10-13 15:15:44 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 15:15:44 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 15:15:48 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 15:15:48 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 15:15:48 --  Finalza con éxitoResultado Selección UI
+2025-10-13 15:29:12 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 15:29:13 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 15:29:20 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 15:29:20 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 15:29:20 --  Finalza con éxitoResultado Selección UI
+2025-10-13 15:34:38 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 15:34:38 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 15:34:42 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 15:34:42 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 15:34:42 --  Finalza con éxitoResultado Selección UI
+2025-10-13 15:39:13 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 15:39:13 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 15:39:55 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 15:39:55 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 15:39:55 --  Finalza con éxitoResultado Selección UI
+2025-10-13 15:44:20 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 15:44:20 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 15:44:36 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 15:44:36 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 15:44:36 --  Finalza con éxitoResultado Selección UI
+2025-10-13 15:49:26 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 15:49:26 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 15:49:36 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 15:49:36 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 15:49:37 --  Finalza con éxitoResultado Selección UI
+2025-10-13 15:53:21 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 15:53:21 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 15:53:26 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 15:53:26 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 15:53:26 --  Finalza con éxitoResultado Selección UI
+2025-10-13 15:56:51 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 15:56:51 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 15:56:55 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 15:56:55 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 15:56:55 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:00:13 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 16:00:13 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 16:00:18 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 16:00:18 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 16:00:18 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:00:20 <  Finalza con éxito >msj formato Duplicado
+2025-10-13 16:00:24 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 16:00:24 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 16:00:24 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:03:54 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-13 16:04:14 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-13 16:04:18 <  Finalza con éxito > Fin proceso
+2025-10-13 16:05:45 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 16:05:46 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 16:06:22 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 16:06:22 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 16:06:22 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:09:32 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 16:09:32 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 16:09:36 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 16:09:36 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 16:09:36 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:09:38 <  Finalza con éxito >msj formato Duplicado
+2025-10-13 16:09:42 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 16:09:42 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 16:09:42 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:13:01 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-13 16:13:21 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-13 16:13:26 <  Finalza con éxito > Fin proceso
+2025-10-13 16:17:46 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 16:17:46 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 16:20:14 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 16:20:14 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 16:20:22 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 16:20:22 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 16:20:22 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:23:33 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 16:23:33 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 16:23:39 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 16:23:39 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 16:23:40 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:28:59 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 16:28:59 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 16:29:44 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 16:29:44 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 16:29:51 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 16:29:51 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 16:29:51 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:29:56 <  Finalza con éxito >msj formato Duplicado
+2025-10-13 16:30:01 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 16:30:01 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 16:30:01 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:33:11 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 16:33:11 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 16:33:16 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 16:33:16 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 16:33:16 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:33:19 <  Finalza con éxito >msj formato Duplicado
+2025-10-13 16:33:24 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 16:33:24 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 16:33:25 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:40:25 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 16:40:25 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 16:40:30 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 16:40:30 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 16:40:30 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:43:38 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 16:43:38 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 16:43:49 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 16:43:49 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 16:43:49 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:50:14 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 16:50:14 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 16:50:20 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 16:50:20 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 16:50:20 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:50:24 <  Finalza con éxito >msj formato Duplicado
+2025-10-13 16:50:29 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 16:50:30 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 16:50:30 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:53:41 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 16:53:41 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 16:53:46 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 16:53:46 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 16:53:46 --  Finalza con éxitoResultado Selección UI
+2025-10-13 16:57:05 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-13 16:57:26 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-13 16:57:31 <  Finalza con éxito > Fin proceso
+2025-10-13 21:10:40 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 21:10:40 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 21:10:47 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 21:10:47 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 21:10:47 --  Finalza con éxitoResultado Selección UI
+2025-10-13 21:13:56 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-13 21:13:56 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-13 21:14:00 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 21:14:00 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 21:14:00 --  Finalza con éxitoResultado Selección UI
+2025-10-13 21:14:02 <  Finalza con éxito >msj formato Duplicado
+2025-10-13 21:14:06 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-13 21:14:06 <  Finalza con éxito > Deserialize JSON UI
+2025-10-13 21:14:06 --  Finalza con éxitoResultado Selección UI
+2025-10-13 21:17:24 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-13 21:17:44 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-13 21:17:49 <  Finalza con éxito > Fin proceso
+2025-10-14 20:11:57 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-14 20:11:57 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-14 20:12:03 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-14 20:12:03 <  Finalza con éxito > Deserialize JSON UI
+2025-10-14 20:12:03 --  Finalza con éxitoResultado Selección UI
+2025-10-14 20:15:15 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-14 20:15:15 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-14 20:15:46 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-14 20:15:46 <  Finalza con éxito > Deserialize JSON UI
+2025-10-14 20:15:46 --  Finalza con éxitoResultado Selección UI
+2025-10-14 20:18:53 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-14 20:18:53 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-14 20:19:10 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-14 20:19:10 <  Finalza con éxito > Deserialize JSON UI
+2025-10-14 20:19:10 --  Finalza con éxitoResultado Selección UI
+2025-10-15 10:36:22 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-15 10:36:22 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-15 10:36:30 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-15 10:36:30 <  Finalza con éxito > Deserialize JSON UI
+2025-10-15 10:36:30 --  Finalza con éxitoResultado Selección UI
+2025-10-15 10:39:41 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-15 10:39:41 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-15 10:40:00 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-15 10:40:00 <  Finalza con éxito > Deserialize JSON UI
+2025-10-15 10:40:00 --  Finalza con éxitoResultado Selección UI
+2025-10-15 10:44:24 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-15 10:44:24 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-15 10:44:35 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-15 10:44:35 <  Finalza con éxito > Deserialize JSON UI
+2025-10-15 10:44:35 --  Finalza con éxitoResultado Selección UI
+2025-10-15 10:47:44 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-15 10:47:44 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-15 10:47:53 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-15 10:47:53 <  Finalza con éxito > Deserialize JSON UI
+2025-10-15 10:47:53 --  Finalza con éxitoResultado Selección UI
+2025-10-15 10:47:56 <  Finalza con éxito >msj formato Duplicado
+2025-10-15 10:47:59 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-15 10:47:59 <  Finalza con éxito > Deserialize JSON UI
+2025-10-15 10:47:59 --  Finalza con éxitoResultado Selección UI
+2025-10-15 10:51:09 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-15 10:51:09 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-15 10:51:14 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-15 10:51:14 <  Finalza con éxito > Deserialize JSON UI
+2025-10-15 10:51:14 --  Finalza con éxitoResultado Selección UI
+2025-10-15 15:48:34 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-15 15:48:34 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-15 15:48:42 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-15 15:48:42 <  Finalza con éxito > Deserialize JSON UI
+2025-10-15 15:48:42 --  Finalza con éxitoResultado Selección UI
+2025-10-15 15:51:52 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-15 15:51:52 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-17 21:41:30 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-17 21:41:30 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-17 21:41:36 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-17 21:41:36 <  Finalza con éxito > Deserialize JSON UI
+2025-10-17 21:41:36 --  Finalza con éxitoResultado Selección UI
+2025-10-17 21:44:47 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-17 21:44:47 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-17 21:44:52 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-17 21:44:52 <  Finalza con éxito > Deserialize JSON UI
+2025-10-17 21:44:52 --  Finalza con éxitoResultado Selección UI
+2025-10-17 21:44:54 <  Finalza con éxito >msj formato Duplicado
+2025-10-17 21:44:58 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-17 21:44:58 <  Finalza con éxito > Deserialize JSON UI
+2025-10-17 21:44:58 --  Finalza con éxitoResultado Selección UI
+2025-10-17 21:48:05 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-17 21:48:05 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-17 21:48:46 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-17 21:48:46 <  Finalza con éxito > Deserialize JSON UI
+2025-10-17 21:48:46 --  Finalza con éxitoResultado Selección UI
+2025-10-17 21:52:04 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-17 21:52:25 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-17 21:52:30 <  Finalza con éxito > Fin proceso
+2025-10-24 12:43:55 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-24 12:43:55 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-24 12:44:03 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-24 12:44:03 <  Finalza con éxito > Deserialize JSON UI
+2025-10-24 12:44:03 --  Finalza con éxitoResultado Selección UI
+2025-10-24 13:01:49 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-24 13:01:49 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-24 13:01:52 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-24 13:01:52 <  Finalza con éxito > Deserialize JSON UI
+2025-10-24 13:01:52 --  Finalza con éxitoResultado Selección UI
+2025-10-24 13:06:30 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-24 13:06:30 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-24 13:06:33 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-24 13:06:33 <  Finalza con éxito > Deserialize JSON UI
+2025-10-24 13:06:33 --  Finalza con éxitoResultado Selección UI
+2025-10-24 13:09:53 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-24 13:10:13 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-24 13:10:18 <  Finalza con éxito > Fin proceso
+2025-10-24 13:17:30 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-24 13:17:30 <Archivo no existe en la ruta::C:\Users\Dell\Documents\UiPath\psConvertir\input>Valida Modulo:Validación de carpetas/Ext.
+2025-10-24 13:18:12 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-24 13:18:12 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-24 13:18:16 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-24 13:18:16 <  Finalza con éxito > Deserialize JSON UI
+2025-10-24 13:18:16 --  Finalza con éxitoResultado Selección UI
+2025-10-24 13:22:50 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-24 13:22:50 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-24 13:22:54 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-24 13:22:54 <  Finalza con éxito > Deserialize JSON UI
+2025-10-24 13:22:54 --  Finalza con éxitoResultado Selección UI
+2025-10-24 13:22:56 <  Finalza con éxito >msj formato Duplicado
+2025-10-24 13:22:59 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-24 13:22:59 <  Finalza con éxito > Deserialize JSON UI
+2025-10-24 13:22:59 --  Finalza con éxitoResultado Selección UI
+2025-10-24 13:26:21 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-24 13:26:41 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-24 13:26:46 <  Finalza con éxito > Fin proceso
+2025-10-24 13:27:29 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-24 13:27:29 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-24 13:27:32 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-24 13:27:32 <  Finalza con éxito > Deserialize JSON UI
+2025-10-24 13:27:32 --  Finalza con éxitoResultado Selección UI
+2025-10-24 13:30:53 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-24 13:31:13 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-24 13:31:18 <  Finalza con éxito > Fin proceso
+2025-10-24 17:28:57 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-24 17:28:58 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-24 17:29:14 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-24 17:29:14 <  Finalza con éxito > Deserialize JSON UI
+2025-10-24 17:29:14 --  Finalza con éxitoResultado Selección UI
+2025-10-24 17:32:40 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-24 17:33:00 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-24 17:33:05 <  Finalza con éxito > Fin proceso
+2025-10-27 17:54:21 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-27 17:54:21 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-27 17:54:36 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-27 17:54:36 <  Finalza con éxito > Deserialize JSON UI
+2025-10-27 17:54:36 --  Finalza con éxitoResultado Selección UI
+2025-10-27 17:58:06 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-27 17:58:26 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-27 17:58:31 <  Finalza con éxito > Fin proceso
+2025-10-27 18:09:26 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-27 18:09:26 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-27 18:09:34 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-27 18:09:34 <  Finalza con éxito > Deserialize JSON UI
+2025-10-27 18:09:34 --  Finalza con éxitoResultado Selección UI
+2025-10-27 18:12:57 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-27 18:13:17 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-27 18:13:22 <  Finalza con éxito > Fin proceso
+2025-10-28 08:53:07 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-28 08:53:08 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-28 08:53:13 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-28 08:53:13 <  Finalza con éxito > Deserialize JSON UI
+2025-10-28 08:53:13 --  Finalza con éxitoResultado Selección UI
+2025-10-28 08:56:41 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-28 08:57:01 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-28 08:57:06 <  Finalza con éxito > Fin proceso
+2025-10-30 11:16:24 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-30 11:16:25 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-30 11:16:35 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-30 11:16:35 <  Finalza con éxito > Deserialize JSON UI
+2025-10-30 11:16:35 --  Finalza con éxitoResultado Selección UI
+2025-10-30 11:22:40 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-30 11:22:40 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-30 11:22:46 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-30 11:22:46 <  Finalza con éxito > Deserialize JSON UI
+2025-10-30 11:22:46 --  Finalza con éxitoResultado Selección UI
+2025-10-30 11:22:50 <  Finalza con éxito >msj formato Duplicado
+2025-10-30 11:22:56 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-30 11:22:56 <  Finalza con éxito > Deserialize JSON UI
+2025-10-30 11:22:56 --  Finalza con éxitoResultado Selección UI
+2025-10-30 11:26:19 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-30 11:26:39 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-30 11:26:44 <  Finalza con éxito > Fin proceso
+2025-10-30 11:44:14 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-30 11:44:15 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-30 11:44:24 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-30 11:44:24 <  Finalza con éxito > Deserialize JSON UI
+2025-10-30 11:44:24 --  Finalza con éxitoResultado Selección UI
+2025-10-30 15:05:49 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-30 15:05:49 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-30 15:16:42 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-30 15:16:42 <  Finalza con éxito > Deserialize JSON UI
+2025-10-30 15:16:42 --  Finalza con éxitoResultado Selección UI
+2025-10-30 15:18:20 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-30 15:18:20 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-30 15:18:24 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-30 15:18:24 <  Finalza con éxito > Deserialize JSON UI
+2025-10-30 15:18:24 --  Finalza con éxitoResultado Selección UI
+2025-10-30 15:40:55 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-30 15:40:55 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-30 15:41:46 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-30 15:41:46 <  Finalza con éxito > Deserialize JSON UI
+2025-10-30 15:41:46 --  Finalza con éxitoResultado Selección UI
+2025-10-30 15:45:07 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-30 15:45:27 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-30 15:45:32 <  Finalza con éxito > Fin proceso
+2025-10-30 19:14:19 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-30 19:14:19 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-30 19:14:25 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-30 19:14:25 <  Finalza con éxito > Deserialize JSON UI
+2025-10-30 19:14:25 --  Finalza con éxitoResultado Selección UI
+2025-10-30 19:20:19 < Finalza con éxito.  Modulo > Leer Variables
+2025-10-30 19:20:19 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-10-30 19:20:29 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-30 19:20:29 <  Finalza con éxito > Deserialize JSON UI
+2025-10-30 19:20:29 --  Finalza con éxitoResultado Selección UI
+2025-10-30 19:20:35 <  Finalza con éxito >msj formato Duplicado
+2025-10-30 19:20:41 <  Finalza con éxito modulo >UI Selección Formato
+2025-10-30 19:20:41 <  Finalza con éxito > Deserialize JSON UI
+2025-10-30 19:20:41 --  Finalza con éxitoResultado Selección UI
+2025-10-30 19:24:00 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-10-30 19:24:20 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-10-30 19:24:25 <  Finalza con éxito > Fin proceso
+2025-11-10 20:54:58 < Finalza con éxito.  Modulo > Leer Variables
+2025-11-10 20:54:59 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-11-10 20:55:07 <  Finalza con éxito modulo >UI Selección Formato
+2025-11-10 20:55:07 <  Finalza con éxito > Deserialize JSON UI
+2025-11-10 20:55:07 --  Finalza con éxitoResultado Selección UI
+2025-11-10 20:58:30 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-11-10 20:58:50 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-11-10 20:58:55 <  Finalza con éxito > Fin proceso
+2025-11-11 21:05:30 < Finalza con éxito.  Modulo > Leer Variables
+2025-11-11 21:05:30 <Archivo no existe en la ruta::C:\Users\Dell\Documents\UiPath\psConvertir\input>Valida Modulo:Validación de carpetas/Ext.
+2025-11-11 21:05:51 < Finalza con éxito.  Modulo > Leer Variables
+2025-11-11 21:05:51 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-11-11 21:05:58 <  Finalza con éxito modulo >UI Selección Formato
+2025-11-11 21:05:59 <  Finalza con éxito > Deserialize JSON UI
+2025-11-11 21:05:59 --  Finalza con éxitoResultado Selección UI
+2025-11-11 21:09:26 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-11-11 21:09:46 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-11-11 21:09:51 <  Finalza con éxito > Fin proceso
+2025-11-12 12:56:26 < Finalza con éxito.  Modulo > Leer Variables
+2025-11-12 12:56:26 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-11-12 12:56:37 <  Finalza con éxito modulo >UI Selección Formato
+2025-11-12 12:56:37 <  Finalza con éxito > Deserialize JSON UI
+2025-11-12 12:56:37 --  Finalza con éxitoResultado Selección UI
+2025-11-12 12:56:40 <  Finalza con éxito >msj formato Duplicado
+2025-11-12 12:56:47 <  Finalza con éxito modulo >UI Selección Formato
+2025-11-12 12:56:47 <  Finalza con éxito > Deserialize JSON UI
+2025-11-12 12:56:47 --  Finalza con éxitoResultado Selección UI
+2025-11-12 13:00:12 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-11-12 13:00:32 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-11-12 13:00:37 <  Finalza con éxito > Fin proceso
+2025-11-27 15:02:27 < Finalza con éxito.  Modulo > Leer Variables
+2025-11-27 15:02:27 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-11-27 15:02:38 <  Finalza con éxito modulo >UI Selección Formato
+2025-11-27 15:02:38 <  Finalza con éxito > Deserialize JSON UI
+2025-11-27 15:02:38 --  Finalza con éxitoResultado Selección UI
+2025-11-27 15:07:26 < Finalza con éxito.  Modulo > Leer Variables
+2025-11-27 15:07:26 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-11-27 15:07:38 <  Finalza con éxito modulo >UI Selección Formato
+2025-11-27 15:07:38 <  Finalza con éxito > Deserialize JSON UI
+2025-11-27 15:07:38 --  Finalza con éxitoResultado Selección UI
+2025-11-27 15:10:58 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-11-27 15:11:18 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-11-27 15:11:23 <  Finalza con éxito > Fin proceso
+2025-12-09 22:21:29 < Finalza con éxito.  Modulo > Leer Variables
+2025-12-09 22:21:29 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-12-09 22:21:39 <  Finalza con éxito modulo >UI Selección Formato
+2025-12-09 22:21:39 <  Finalza con éxito > Deserialize JSON UI
+2025-12-09 22:21:39 --  Finalza con éxitoResultado Selección UI
+2025-12-09 22:25:02 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-12-09 22:25:22 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-12-09 22:25:28 <  Finalza con éxito > Fin proceso
+2025-12-09 22:25:52 < Finalza con éxito.  Modulo > Leer Variables
+2025-12-09 22:25:52 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-12-09 22:25:57 <  Finalza con éxito modulo >UI Selección Formato
+2025-12-09 22:25:57 <  Finalza con éxito > Deserialize JSON UI
+2025-12-09 22:25:57 --  Finalza con éxitoResultado Selección UI
+2025-12-09 22:29:20 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-12-09 22:29:40 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-12-09 22:29:45 <  Finalza con éxito > Fin proceso
+2025-12-09 22:53:42 < Finalza con éxito.  Modulo > Leer Variables
+2025-12-09 22:53:58 <Archivo no existe en la ruta::C:\Users\Dell\Documents\UiPath\psConvertir\input>Valida Modulo:Validación de carpetas/Ext.
+2025-12-09 22:54:27 < Finalza con éxito.  Modulo > Leer Variables
+2025-12-09 22:54:30 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-12-09 22:54:36 <  Finalza con éxito modulo >UI Selección Formato
+2025-12-09 22:54:36 <  Finalza con éxito > Deserialize JSON UI
+2025-12-09 22:54:36 --  Finalza con éxitoResultado Selección UI
+2025-12-09 23:01:43 < Finalza con éxito.  Modulo > Leer Variables
+2025-12-09 23:01:45 < Finalza con éxito. ver Modulo > Validación de carpetas/Ext.
+2025-12-09 23:01:51 <  Finalza con éxito modulo >UI Selección Formato
+2025-12-09 23:01:51 <  Finalza con éxito > Deserialize JSON UI
+2025-12-09 23:01:51 --  Finalza con éxitoResultado Selección UI
+2025-12-09 23:01:53 <  Finalza con éxito >msj formato Duplicado
+2025-12-09 23:01:58 <  Finalza con éxito modulo >UI Selección Formato
+2025-12-09 23:01:58 <  Finalza con éxito > Deserialize JSON UI
+2025-12-09 23:01:58 --  Finalza con éxitoResultado Selección UI
+2025-12-09 23:04:49 <  Envio de correo con éxito > Envio Correo Usuario Final
+2025-12-09 23:05:09 <  Finalza con éxito > Limpiar ruta input/ouput
+2025-12-09 23:05:14 <  Finalza con éxito > Fin proceso

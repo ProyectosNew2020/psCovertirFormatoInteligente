@@ -1,9 +1,18 @@
-function() {
+function(element, var_clickDescargaFormato) {
 try {
-      document.getElementsByClassName('cursor-pointer')[3].click();
+     let elemento= document.getElementsByClassName('cursor-pointer')[var_clickDescargaFormato];
+	  if (elemento) {
+	    elemento.focus();
+  		elemento.click(); 
+		return true
+		} else {
+		return false;
+		}
     } catch (error) {
          return false;
     } finally {
-        return true;
+        return false;
     }
 };
+
+

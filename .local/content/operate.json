@@ -24,6 +24,7 @@
     "robotVersion": "25.10.0"
   },
   "designOptions": {
+    "projectProfile": "Development",
     "fileInfoCollection": []
   }
 }
